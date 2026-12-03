@@ -1,7 +1,7 @@
 # Amala
 
 Workspace for **Amala** — a study dashboard of prop-firm traders' playbooks (Denny, D-Money,
-Lucas, Zarb, Daniel Holmes, FitMomTrader), built from their public blogs and YouTube channels.
+Lucas, Zarb, Daniel Holmes, FitMomTrader, Yush, TMade Alex, Faiz SMC), built from their public blogs and YouTube channels.
 
 ## Layout
 
@@ -19,7 +19,7 @@ STANDARD.md   ← data spec: how trader data is stored, normalized, and queried
 ## Working here
 
 - **Run the app**: `cd amala && npm install && npm run dev` — details in [`amala/README.md`](amala/README.md).
-- **Add a trader**: run `/add-trader <youtube-handle>` (see [STANDARD.md](STANDARD.md)).
+- **Add a trader**: run `/add-trader <youtube-handle>` in Claude Code or OpenCode (see [STANDARD.md](STANDARD.md)).
 - **Ask the library**: run `/ask <trading question>`.
 - **Deploy**: `git push` auto-deploys `amala/` to Vercel (project name `amala`).
 

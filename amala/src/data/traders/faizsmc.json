@@ -1,0 +1,421 @@
+{
+  "slug": "faizsmc",
+  "name": "Faiz SMC",
+  "show": "Smart Money Cartel",
+  "streamSlot": "Tue & Thu live · NQ · 9:30 AM New York (paid community)",
+  "accent": "#fb923c",
+  "accentSoft": "rgba(251, 146, 60, 0.12)",
+  "tagline": "ICT educator turned NQ gamma and orderflow trader — dealer levels say where, absorption says when.",
+  "summary": "Faiz runs the Faiz SMC YouTube channel and the Smart Money Cartel community. He spent years teaching ICT and smart-money models on forex, gold and indices, then shifted to Nasdaq futures with options gamma exposure, volume profile and orderflow. The current method reads the gamma regime to choose between fading and breakouts, marks gamma levels against value-area edges, and enters only after absorption and follow-through. Win rates, payouts and funded totals are self-reported.",
+  "oneLiner": "Read the gamma regime, wait at a gamma level beyond value, and enter only when orderflow shows who won — fade in positive gamma, break out in negative.",
+  "keyQuote": "It's simply just having a key level and seeing who's winning the battle.",
+  "keyQuoteSource": "Faiz SMC, volume profile and orderflow video",
+  "stats": [
+    {
+      "label": "Videos captioned",
+      "value": "222"
+    },
+    {
+      "label": "Videos distilled",
+      "value": "157"
+    },
+    {
+      "label": "Hours of captions",
+      "value": "~58"
+    },
+    {
+      "label": "Rules",
+      "value": "54"
+    },
+    {
+      "label": "Current core models",
+      "value": "5"
+    },
+    {
+      "label": "Experience (self-stated)",
+      "value": "~10 yrs"
+    }
+  ],
+  "highlights": [
+    "Gamma regime first: positive means fade, negative means breakout",
+    "No level, no trade — gamma level beyond a value-area edge is the best location",
+    "Aggressors in the candle body are follow-through; in the wick they were absorbed",
+    "In positive gamma take profit at the point of control",
+    "Opening range breakouts only in negative gamma, with big trades in the break",
+    "One to two trades a day; when the plan fails, stop"
+  ],
+  "sections": [
+    {
+      "id": "strategy",
+      "title": "Strategy Playbook",
+      "file": "strategy",
+      "lead": "Gamma regime, levels, volume profile, orderflow triggers, five current models and the older ICT playbook."
+    },
+    {
+      "id": "rules",
+      "title": "Trading Rules",
+      "file": "rules",
+      "lead": "Preparation, location, entry, management, risk and prop-firm rules."
+    },
+    {
+      "id": "psychology",
+      "title": "Psychology & Mindset",
+      "file": "psychology",
+      "lead": "Overtrading, losses, strategy hopping, routine — and how to read the claims."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Volume Profile + GEX = Profit",
+      "url": "https://www.youtube.com/watch?v=UPswlMU2XlE",
+      "date": "2026-11-30",
+      "type": "video",
+      "takeaway": "Overnight volume profile plus gamma: failed auction in positive regime, acceptance breakout in negative; one to two trades a day."
+    },
+    {
+      "title": "Once You Add This Filter to the ORB, Trading Becomes EASY",
+      "url": "https://www.youtube.com/watch?v=dUE3ujzF78A",
+      "date": "2026-11-17",
+      "type": "video",
+      "takeaway": "5-minute opening range breakout, negative gamma only, big trades required inside the breakout candle body."
+    },
+    {
+      "title": "Simple GEX + Orderflow Trading Strategy That Prints Everyday",
+      "url": "https://www.youtube.com/watch?v=F5peRxnZKM8",
+      "date": "2026-11-05",
+      "type": "video",
+      "takeaway": "Regime-based gamma playbook; break-retest-absorption in negative gamma; base hits because of prop consistency rules."
+    },
+    {
+      "title": "Live Trading & Winning (Orderflow & GEX)",
+      "url": "https://www.youtube.com/watch?v=HKxBxqOW1dg",
+      "date": "2026-11-04",
+      "type": "live",
+      "takeaway": "Live orderflow and gamma long on a retest, with breakeven handling."
+    },
+    {
+      "title": "Best GEX + Orderflow Trading Strategy! (Super Easy)",
+      "url": "https://www.youtube.com/watch?v=2wGsjOLDFSQ",
+      "date": "2026-10-22",
+      "type": "video",
+      "takeaway": "Level fade versus level flip; closes beyond a level before flipping bias; wide stops in negative gamma."
+    },
+    {
+      "title": "My Favourite Orderflow + Gex Trading Setup! (Stupid Simple)",
+      "url": "https://www.youtube.com/watch?v=AivXB-fG_3w",
+      "date": "2026-10-13",
+      "type": "video",
+      "takeaway": "Opening range breakout validation: aggressors in body versus wick."
+    },
+    {
+      "title": "1 Min Scalping Trading Strategy That Works!",
+      "url": "https://www.youtube.com/watch?v=W4BSZMkAgf4",
+      "date": "2026-10-11",
+      "type": "video",
+      "takeaway": "8 AM hourly candle sweep scalp: structure shift, breaker retest, 1:2, half risk before the open."
+    },
+    {
+      "title": "trading with gex + orderflow is easy, actually",
+      "url": "https://www.youtube.com/watch?v=OG_yiJIsqf0",
+      "date": "2026-10-02",
+      "type": "video",
+      "takeaway": "Choosing gamma levels by sign and size, pinning, and writing the daily game plan."
+    },
+    {
+      "title": "Use This Orderflow Trading Strategy To Get Payouts! (Consistently)",
+      "url": "https://www.youtube.com/watch?v=cb5TRwtA7K8",
+      "date": "2026-09-23",
+      "type": "video",
+      "takeaway": "Gamma levels aligned with overnight value; HVL flip continuation."
+    },
+    {
+      "title": "Crazy 1 Minute Orderflow + GEX Scalping Trading Strategy..",
+      "url": "https://www.youtube.com/watch?v=28uyOe6_xwM",
+      "date": "2026-09-12",
+      "type": "video",
+      "takeaway": "Opening range scalp detail: filter settings, range POC stop, 1:1 to 1:2."
+    },
+    {
+      "title": "How I Lost $4,923 Day Trading (WINNING STREAK ENDS)",
+      "url": "https://www.youtube.com/watch?v=OCWom8smCHM",
+      "date": "2026-09-08",
+      "type": "video",
+      "takeaway": "A losing day shown: plan-based long fails and he stops for the day."
+    },
+    {
+      "title": "Stupid Simple Orderflow + Gamma Trading Strategy.. (Insane Accuracy)",
+      "url": "https://www.youtube.com/watch?v=Un8b3Zlb5kA",
+      "date": "2026-08-30",
+      "type": "video",
+      "takeaway": "AI-assisted gamma game plan with big trades and effort zones."
+    },
+    {
+      "title": "Best Orderflow + Volume Profile Strategy To Get Payouts! (Consistently)",
+      "url": "https://www.youtube.com/watch?v=MtnnBFnyK-k",
+      "date": "2026-08-16",
+      "type": "video",
+      "takeaway": "Open versus prior cash value sets bias; absorption then inversion at levels."
+    },
+    {
+      "title": "Easy Trading System I Use Every Day To Get Payouts (Consistently)",
+      "url": "https://www.youtube.com/watch?v=KqE5FGPwuMQ",
+      "date": "2026-07-28",
+      "type": "video",
+      "takeaway": "Daily routine: open location, value shift, gamma regime and levels."
+    },
+    {
+      "title": "15-Min ORB Strategy + Orderflow + Gamma = Profit",
+      "url": "https://www.youtube.com/watch?v=7HkuwkPpeps",
+      "date": "2026-07-20",
+      "type": "video",
+      "takeaway": "15-minute opening range breakout, negative gamma only, wider stop."
+    },
+    {
+      "title": "How I Trade Orderflow Absorption at Key Levels (Full Process)",
+      "url": "https://www.youtube.com/watch?v=k60IqKRh7Hc",
+      "date": "2026-07-13",
+      "type": "video",
+      "takeaway": "Full absorption reading rules applied to ICT, volume profile and gamma levels."
+    },
+    {
+      "title": "Orderflow + ICT + Gamma GEX = Profits",
+      "url": "https://www.youtube.com/watch?v=b8fnK6I6S2Q",
+      "date": "2026-07-09",
+      "type": "video",
+      "takeaway": "Positive-gamma fade versus negative-gamma breakout beyond overnight value."
+    },
+    {
+      "title": "The 3-Step A+ Volume Profile & Orderflow Strategy (that actually works)",
+      "url": "https://www.youtube.com/watch?v=A4pI4ZWT5vM",
+      "date": "2026-06-28",
+      "type": "video",
+      "takeaway": "Three steps: value-shift bias, key levels, absorption and follow-through."
+    },
+    {
+      "title": "My Complete Gamma GEX + Orderflow Trading Strategy (FULL COURSE)",
+      "url": "https://www.youtube.com/watch?v=I81JTRDOR5M",
+      "date": "2026-06-21",
+      "type": "video",
+      "takeaway": "Full course: gamma regime, level hierarchy, overnight profile, orderflow."
+    },
+    {
+      "title": "My Simple Orderflow + Volume Profile Trading Strategy (Full Guide)",
+      "url": "https://www.youtube.com/watch?v=3nTwXVjkS30",
+      "date": "2026-06-09",
+      "type": "video",
+      "takeaway": "Overnight failed auction and breakout without daily bias."
+    },
+    {
+      "title": "Volume Profile + Orderflow = Profit",
+      "url": "https://www.youtube.com/watch?v=eap7vH0zOQ8",
+      "date": "2026-05-26",
+      "type": "video",
+      "takeaway": "Foundational value-area failed auction with two kinds of absorption."
+    },
+    {
+      "title": "The Easiest Gold Volume Profile Trading Strategy That Works!",
+      "url": "https://www.youtube.com/watch?v=LsC2IokcYpc",
+      "date": "2026-05-07",
+      "type": "video",
+      "takeaway": "Gold 3–7 AM volume profile: failed auction and consolidation breakout."
+    },
+    {
+      "title": "Volume Profile + ICT = Easy Profit",
+      "url": "https://www.youtube.com/watch?v=hIn61C0nRqY",
+      "date": "2026-04-26",
+      "type": "video",
+      "takeaway": "Weekly, daily and overnight value levels with ICT confirmation."
+    },
+    {
+      "title": "The Only Trading Strategy I'd Use If I Had To Start Over (Stupid Simple)",
+      "url": "https://www.youtube.com/watch?v=YGKTvqJIx1w",
+      "date": "2026-04-15",
+      "type": "video",
+      "takeaway": "One-hour order flow, post-open gap, one-minute inversion of every gap."
+    },
+    {
+      "title": "this trading strategy is stupid but it works like magic..",
+      "url": "https://www.youtube.com/watch?v=FT3CoupoWAE",
+      "date": "2026-04-09",
+      "type": "video",
+      "takeaway": "8 AM candle sweep with close back inside; breakeven at the candle midpoint."
+    },
+    {
+      "title": "The Only Volume Profile Strategy You'll Ever Need! (FULL COURSE)",
+      "url": "https://www.youtube.com/watch?v=dcmKOcMMT8Y",
+      "date": "2026-03-29",
+      "type": "video",
+      "takeaway": "Full volume profile course: developing profile, failed auction, breakout, absorption."
+    },
+    {
+      "title": "ICT Not Working? Use This Gold Trading Strategy Instead..",
+      "url": "https://www.youtube.com/watch?v=HyJuZNo_ikM",
+      "date": "2026-03-09",
+      "type": "video",
+      "takeaway": "Gold failed auction only; one trade per direction."
+    },
+    {
+      "title": "Orderflow Boot Camp Lesson 1: Volume Profile",
+      "url": "https://www.youtube.com/watch?v=2cOo0oEPUPE",
+      "date": "2026-02-08",
+      "type": "video",
+      "takeaway": "Do not chase a value break; wait for a new balance outside it."
+    },
+    {
+      "title": "The Easiest Trading Strategy for Beginners in 2026",
+      "url": "https://www.youtube.com/watch?v=VkoUIMsgDZ0",
+      "date": "2026-02-02",
+      "type": "video",
+      "takeaway": "Beginner 8 AM model: sweep, higher-timeframe confluence, one setup a day."
+    },
+    {
+      "title": "The 1H Pattern Nobody Talks About.. (1H, 1M Strategy)",
+      "url": "https://www.youtube.com/watch?v=f7UXeZ1AZtA",
+      "date": "2026-01-24",
+      "type": "video",
+      "takeaway": "One-hour Power of 3 with standard-deviation projections."
+    },
+    {
+      "title": "Become a Profitable Trader in ONE DAY!",
+      "url": "https://www.youtube.com/watch?v=1Y19QjyLt6M",
+      "date": "2026-01-17",
+      "type": "video",
+      "takeaway": "Mindset: profitable traders stop using trading to fix emotions."
+    },
+    {
+      "title": "I Simplified ICT AMD Trading Strategy..",
+      "url": "https://www.youtube.com/watch?v=nV9gknhy2Ew",
+      "date": "2025-12-28",
+      "type": "video",
+      "takeaway": "10 AM four-hour Power of 3 with SMT and CISD."
+    },
+    {
+      "title": "The Only ICT Trading Strategy I'll Be Using In 2026! (80% Winrate)",
+      "url": "https://www.youtube.com/watch?v=CLDEIsNpVRc",
+      "date": "2025-12-16",
+      "type": "video",
+      "takeaway": "9:30 gap plus one-minute inversion model."
+    },
+    {
+      "title": "Please Quit Trading Before Its Too Late!",
+      "url": "https://www.youtube.com/watch?v=jqY4uL1a-oQ",
+      "date": "2025-03-25",
+      "type": "video",
+      "takeaway": "Tough-love talk on impulse, strategy hopping and journaling."
+    },
+    {
+      "title": "GOLD 1 Minute Trading Strategy That Actually Works..",
+      "url": "https://www.youtube.com/watch?v=EpmNNATDxyg",
+      "date": "2025-03-09",
+      "type": "video",
+      "takeaway": "One-minute gold model that became the Midas setup."
+    },
+    {
+      "title": "Increase Your Trading Skills By 276% (Backtesting Tutorial)",
+      "url": "https://www.youtube.com/watch?v=fr2dDjvWNW0",
+      "date": "2025-02-25",
+      "type": "video",
+      "takeaway": "How to backtest, with a demo opening-range test."
+    },
+    {
+      "title": "Best ICT Gold Trading Strategy That Works Every Time! (High Winrate)",
+      "url": "https://www.youtube.com/watch?v=4ZY5OTWt3vU",
+      "date": "2024-06-20",
+      "type": "video",
+      "takeaway": "Original gold Asia-session model; one trade a day."
+    },
+    {
+      "title": "How to Make 100K$ With Trading in 2024 (Full Guide)",
+      "url": "https://www.youtube.com/watch?v=9xsPWX8b0MA",
+      "date": "2024-01-07",
+      "type": "video",
+      "takeaway": "Roadmap: backtest heavily, make trading boring, build routine."
+    },
+    {
+      "title": "The Ugly Truth about Prop Firms You Didn't Know!",
+      "url": "https://www.youtube.com/watch?v=8hMVwi_WJww",
+      "date": "2023-10-25",
+      "type": "video",
+      "takeaway": "His critique of the prop firm business model."
+    },
+    {
+      "title": "I Quit Being A Full Time Day Trader - Here's Why",
+      "url": "https://www.youtube.com/watch?v=UtnMXJM_OLI",
+      "date": "2023-10-20",
+      "type": "video",
+      "takeaway": "Why he stopped trading full time; realistic monthly returns and other income."
+    },
+    {
+      "title": "7 Tips That Will Make You A Millionaire Trader",
+      "url": "https://www.youtube.com/watch?v=iPWBKsiDka4",
+      "date": "2023-08-02",
+      "type": "video",
+      "takeaway": "Tips on challenge risk, revenge trading, gym and meditation."
+    },
+    {
+      "title": "Simple ICT Trading Strategy That Works! (HUGE PROFITS)",
+      "url": "https://www.youtube.com/watch?v=vH00g-eVLO8",
+      "date": "2022-11-07",
+      "type": "video",
+      "takeaway": "Early 9:30 indices liquidity sweep model."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Smart Money Cartel — offer and curriculum page",
+      "url": "https://www.smartmoneycartel.com/smc",
+      "date": "2026",
+      "takeaway": "Vendor marketing: gamma plus orderflow system, live NQ sessions Tue and Thu, $149 one-time, non-refundable; funded-account and payout claims are his own."
+    },
+    {
+      "title": "Smart Money Cartel on Whop — reviews",
+      "url": "https://whop.com/smart-money-cartel-b9/reviews/",
+      "date": "2026",
+      "takeaway": "Public member reviews, mostly positive; one recent reviewer complained about livestream trade quality and repeated free content."
+    },
+    {
+      "title": "Faiz SMC on Whop — products",
+      "url": "https://whop.com/@faizsmc/",
+      "date": "2026",
+      "takeaway": "Community, 1-on-1 mentorship, signals, indicators and a challenge-pass product are listed."
+    },
+    {
+      "title": "Faiz SMC on X",
+      "url": "https://x.com/Faizytofficial",
+      "date": "2026",
+      "takeaway": "Short posts on discretion, losing days and prop payouts."
+    }
+  ],
+  "links": {
+    "youtube": "https://www.youtube.com/@faizsmcfx",
+    "site": "https://www.smartmoneycartel.com/smc",
+    "siteLabel": "Smart Money Cartel"
+  },
+  "sources": {
+    "category": "https://www.youtube.com/@faizsmcfx",
+    "notes": "222/222 long-form uploads captioned (Nov 2022 – Nov 2026); 157 distilled into research notes, the rest catalogued only. Sales page, Whop pages and X read; Instagram bio only. Paid course not reviewed. All performance claims are self-reported; researched 2026-12-03."
+  },
+  "profile": {
+    "instruments": [
+      "NQ",
+      "MNQ",
+      "Gold",
+      "ES (SMT)",
+      "Forex (older)"
+    ],
+    "style": "gamma-regime and volume-profile orderflow trading; earlier ICT / smart-money models",
+    "sessions": [
+      "NY open 9:30 AM",
+      "8:00 AM hourly candle",
+      "Gold 3:00–7:00 AM profile",
+      "Asia developing profile"
+    ],
+    "firms": [
+      "Apex",
+      "FTMO",
+      "FundedNext",
+      "Topstep"
+    ],
+    "niche": "options gamma levels plus absorption at value-area edges, regime-switching between fade and breakout"
+  }
+}
