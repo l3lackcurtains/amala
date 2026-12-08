@@ -1,0 +1,338 @@
+[00:00] Bootcamp day three. So, here are the
+[00:02] topics. Daily bias, composition profile,
+[00:05] VWAP, balance with swing, important
+[00:07] levels, long-term versus short-term
+[00:09] auction, band squeeze compression area,
+[00:12] battle of order retreat zone, passover
+[00:14] zone, and lastly stair model and gap
+[00:16] model. All right, how do we find daily
+[00:19] bias? Super simple. We just try to look
+[00:21] at the value areas. We try to track them
+[00:24] and see if we shift lower or higher. We
+[00:26] shift higher, we are bullish. If we
+[00:28] shift lower, we are bearish. If we start
+[00:30] from this value area, next day we
+[00:32] shifted higher, which means that the
+[00:34] buyers have are in control. Day after
+[00:36] that, overlapping day. Since these two
+[00:38] are colliding with each other and they
+[00:39] are overlapping, this is a neutral day.
+[00:41] And then you just want to merge them to
+[00:43] get the overall view of this profile.
+[00:46] And then you just continue and you as
+[00:48] you can see, the next day value was
+[00:50] higher,
+[00:51] so we're bullish. And we can keep
+[00:54] looking at it like this.
+[00:56] Shifted higher, bullish. Overlapping,
+[00:59] merge them. Next day, bullish.
+[01:02] Overlapping, merge them. Basically, this
+[01:04] is it. You just watch how we shift
+[01:06] higher and higher based on the value
+[01:08] area. And these are daily volume
+[01:09] profiles. And it's also also to mention,
+[01:11] it's on cash session, so regular trading
+[01:13] hours. Okay, and check this out now.
+[01:16] Here, we see that we are still bullish
+[01:18] we sh- because we shifted higher. Here,
+[01:20] we shifted lower, so it indicates that
+[01:22] the sellers are now stepping in. But
+[01:24] long-term, we are bullish. So, all these
+[01:27] legs up, so one shift lower doesn't mean
+[01:31] we are bearish directly. It could mean
+[01:33] that it's just a retracement. And as you
+[01:34] see, the next day after that, we shifted
+[01:36] higher, bullish. The day after that, we
+[01:38] shifted lower, bearish. One thing to
+[01:40] note is that we rejected the value area
+[01:41] high two times
+[01:44] on this day and on this day. So, if you
+[01:46] just look at it like this, it looks like
+[01:47] it's ping-ponging.
+[01:49] We're just chopping. So, most likely
+[01:51] just a consolidation area. And since
+[01:53] they're overlapping each other quite a
+[01:54] lot, let's just merge them. Here, we get
+[01:57] that clear shift lower. But, if you're
+[01:59] still unsure if we are really bearish
+[02:02] now, you can wait one more day to
+[02:04] confirm it. And the day after confirmed
+[02:07] it. We have shifted lower, so we are
+[02:08] bearish. The day after that, still
+[02:10] bearish.
+[02:11] The day after that, still bearish. This
+[02:13] is where you can take some trades. So,
+[02:14] this is value area high. The day came
+[02:17] up, touched it, rejected. Same as here.
+[02:19] The day came up, value area high,
+[02:21] rejected, went lower. And this is how
+[02:23] you find your daily buy. Follow the
+[02:24] value, and you see it through daily
+[02:26] volume profiles. Now, composition
+[02:28] profile. If you look at the right side,
+[02:30] this is the composition profile.
+[02:31] Basically, a long-term. It's based on 3
+[02:34] months of data. So, it's a long-term
+[02:38] volume profile.
+[02:40] Where you can see the overall view of
+[02:42] the auction. And I'm going to show you
+[02:43] why it's important. So, if we reset
+[02:45] everything, and let's turn off the
+[02:47] composition profile. We saw that the
+[02:49] value
+[02:50] kept shifting higher and higher. And
+[02:53] then we came up into this zone.
+[02:55] And then we saw for the first time
+[02:56] sellers trying to shift the value lower.
+[02:58] And if you look at this zone,
+[03:01] rejected it three times now.
+[03:03] This zone. Now, look what happens when I
+[03:06] turn on the composition profile. I'm
+[03:08] going to show you that this was
+[03:09] predictable. At the time, I think value
+[03:11] area was
+[03:13] around here. So, in other words,
+[03:15] we were in value area high. We were
+[03:18] where it's expensive for buyers, and
+[03:20] where we most likely will see sellers
+[03:22] step in. So, with this profile, it makes
+[03:25] sense that sellers started to protect
+[03:27] this zone and start entering the market.
+[03:29] So, sellers came in here,
+[03:31] pushed price down. And why I said you
+[03:33] can wait till we get that clear
+[03:35] direction, is because on this day, it
+[03:37] wasn't clear that we wanted to go go
+[03:39] back into the value area. But, on this
+[03:42] day, it was super clear.
+[03:44] So, the auction has changed. And now the
+[03:46] the other thing is, since we knew that
+[03:48] we accepted price back into value area
+[03:50] on the composition profile, we knew
+[03:52] where the target would be. And if you
+[03:54] watch my previous video, you know that
+[03:56] there is only one thing that acts like a
+[03:58] magnet in this market, and it's the
+[03:59] point of control. And look where price
+[04:02] came.
+[04:03] Today, we managed to come down to the
+[04:05] point of control.
+[04:07] So, this was the aim pretty much the
+[04:09] whole week. That's how I want you to
+[04:11] frame stuff. And if we look here, if we
+[04:13] now keep coming lower, and we start
+[04:15] accepting price below the value area
+[04:18] low, then you can expect buyers to start
+[04:21] and that's it. And one more thing, you
+[04:23] may wonder how to take trades based on
+[04:25] this. Well, pretty simple. If we know
+[04:27] that we are bullish, you can mark out
+[04:29] yesterday's value area high, and also
+[04:31] yesterday's point of control. And you
+[04:33] can also mark out value area low. Here
+[04:35] you got three opportunities. These two
+[04:37] are the higher chance of succeeding in
+[04:40] finding buyers. And these levels are
+[04:41] static, so they won't change. However, I
+[04:44] want you to keep in mind, say that you
+[04:45] mark this day out, and you then wait for
+[04:48] market to open. Since this is cash
+[04:51] session, meaning it's only plotting what
+[04:52] happens during New York, it can happen
+[04:55] that price will do this move, this touch
+[04:58] instead on London session. Say that
+[05:00] during London session, we we tapped into
+[05:02] your prof- we tapped into your zone, and
+[05:04] we got the reaction from it. Then on New
+[05:06] York open, we might just explode up
+[05:09] directly. So, keep an eye on London and
+[05:11] see if we tap into your zone or not.
+[05:13] Because if we did, prepare yourself to
+[05:16] just jump on the train as soon as market
+[05:17] opens.
+[05:19] That's it.
+[05:20] Next thing, VWAP. VWAP is the dynamic
+[05:23] value of the market, the rhythm of the
+[05:25] market. It means it's quite easy to see
+[05:27] who is controlling the market based on
+[05:30] if we're above it or below it. If we're
+[05:31] above it, it indicates that buyers have
+[05:33] control. If we are below it, bears have
+[05:36] control. This is an institutional
+[05:38] reference point, and it's a dynamic
+[05:40] value, so it's a point where
+[05:42] institutions reload their position. It
+[05:45] makes sense for them to enter on this of
+[05:48] the VWAP. So, if price would come up to
+[05:50] VWAP, you could take a trade if it
+[05:52] aligns with your model, of course. Okay,
+[05:55] next thing, balance versus swings
+[05:58] important level. I noticed something
+[06:00] that Fabio does a lot, quite
+[06:02] understandable now. If you look at this
+[06:03] balance one, he only marks out, say, for
+[06:06] buyers the levels outside the value area
+[06:09] because we want to play the range,
+[06:10] right? This high buy aggression and this
+[06:13] sell aggression because they're outside
+[06:15] of the value area. But, when it comes to
+[06:17] a swing, so if we take this swing, it is
+[06:19] fine to mark out this point even though
+[06:22] it's included in the value area because
+[06:24] now it's not a balanced area that we're
+[06:26] trying to trade off. We're trying to
+[06:27] trade off a swing. So, we're trying to
+[06:28] find those important levels along the
+[06:30] swing. So, for example, here, this is
+[06:32] the most significant zone. So, that's
+[06:34] the difference. In a balanced area, you
+[06:36] mark the delta levels outside the value
+[06:38] area because we're trying to fade the
+[06:40] lows and fade the highs. Whilst in a
+[06:42] swing, you want to enter where most
+[06:44] aggression was and that could be inside
+[06:47] the value area. So, from my
+[06:48] understanding, this is the way to do it.
+[06:50] Next thing, long-term versus short-term
+[06:53] auction. So, for example, if we look at
+[06:55] the auction here, we know that the
+[06:56] long-term auction was short after we
+[06:58] accepted lower here. So, you can either
+[07:00] play it safe and just try to take shorts
+[07:03] along the way, like here, here, or you
+[07:05] can try to catch those retracement moves
+[07:08] that will test these zones. But, keep in
+[07:10] mind if the long-term auction is short,
+[07:12] I would advise you to just try to find
+[07:14] entries in the direction of the
+[07:16] long-term auction. It's less risk of you
+[07:17] losing. All right, now we have band
+[07:19] squeeze in compression area. So, if you
+[07:21] can recall something from my previous
+[07:23] video, which is about battle of orders,
+[07:25] in the market, we have a battle of
+[07:27] orders. So, either buyers are pushing or
+[07:29] sellers are pushing. And what always
+[07:31] happen is that they have a battle
+[07:33] between zones. So, say that the buyers
+[07:35] are defending this zone and sellers are
+[07:37] defending this zone. Price will just
+[07:39] chop it between these zones and they are
+[07:42] fighting it out. And what you have to
+[07:44] keep in mind is this zone will shrink
+[07:46] and become smaller and more compressed.
+[07:50] Now, it will be like this. It will chop
+[07:52] between this zone until one side
+[07:54] eventually wins and pushes below, and we
+[07:57] you can expect a squeeze because we
+[07:59] accumulated a lot of orders here. Now,
+[08:01] the thing I want you to take from this
+[08:03] is that don't interact in the middle.
+[08:07] If you see a battle like this, we have
+[08:09] aggressive sellers at the top,
+[08:11] aggressive buyers at the bottom. You can
+[08:13] take a trade on these sides if you see
+[08:15] this battle clearly, where you aim up
+[08:18] and down, and just playing the range. Or
+[08:20] instead, wait till one side breaks
+[08:24] through aggressively
+[08:26] and shows you who won the battle, and
+[08:29] then you can take a trade in that
+[08:30] direction because then you can expect a
+[08:31] squeeze. So, if you heard about the term
+[08:34] don't diddle in the middle, that's what
+[08:35] I'm trying to say. Don't take trades in
+[08:37] this zone. Instead, try to fade the lows
+[08:40] and the highs. Or just wait for the the
+[08:42] battle to end by having one side show
+[08:45] that they won. Now, battle of orders,
+[08:47] retreat zones, and pass over zone. This
+[08:50] is super important. If you watch my
+[08:52] previous video, you remember what we
+[08:54] looked on. It was something like this.
+[08:56] We had marked out a zone up here. Price
+[08:59] had to fight its way up here. And then
+[09:01] we looked to take a short. If you
+[09:02] remember, we had this battle of orders
+[09:04] down here
+[09:05] between sellers and buyers, and buyers
+[09:08] won. So, this is the last zone where
+[09:11] buyers had control. And in case they
+[09:14] lost control here and lost the fight in
+[09:16] this zone, the retreat zone is where
+[09:18] they most recently had control, which
+[09:21] was down here at this level.
+[09:24] And that's exactly where price later
+[09:26] went. So, if they lose a fight up here,
+[09:28] then you can expect a revisit to their
+[09:30] zone where they had control. Now, here
+[09:32] comes another thing. Say that buyers now
+[09:33] push the price up again. This zone,
+[09:36] where they recently lost a battle is
+[09:38] called the Passover. If we manage to
+[09:41] break through it and accept above, then
+[09:43] you can expect a squeeze. Sellers won
+[09:45] the fight. Obviously, we have some big
+[09:47] sellers that that push price lower. And
+[09:49] if they come back into the zone and
+[09:51] manage to break through, all of these
+[09:52] sellers will then have to cover
+[09:54] themselves, and then you can expect a a
+[09:56] big squeeze up. All right, and last two
+[09:58] things, stair model and gap model. Stair
+[10:00] model is pretty simple. If price breaks
+[10:03] above and we have big order here, you
+[10:05] can take an entry if we retouch this big
+[10:07] order and push up. Same here.
+[10:10] This is the stair model. You see a big
+[10:12] order,
+[10:13] take an entry there, aim higher. Like I
+[10:15] said before, how much you want to risk
+[10:17] is up to you. You can put your stop loss
+[10:18] below here. You can put your stop loss
+[10:20] below here, or you can be more
+[10:21] aggressive just directly under it if we
+[10:24] got a reaction. That's the stair model.
+[10:25] And then we have the gap model. If you
+[10:28] know what market makers is and how they
+[10:31] function, then you will understand how
+[10:33] why this model works. If you don't know
+[10:35] it, I advise you to search it up. What
+[10:37] market makers are doing, the ones that
+[10:39] provide liquidity. For the ones that
+[10:40] don't care about knowing why it works,
+[10:42] it's this. Say we explode above and we
+[10:44] start squeezing and we find momentum.
+[10:46] Price might open up here, and then what
+[10:49] we have formed is a gap right below it.
+[10:53] But this gap gets filled in like a
+[10:54] second, like it's super fast. So what
+[10:58] price does is this. It fills it and then
+[11:00] goes up.
+[11:01] So according to statistics, there's a
+[11:03] high chance that usually the gaps gets
+[11:06] you in continuation in the direction of
+[11:08] which it got created. So if it gets
+[11:10] recovered, there's a huge chance that we
+[11:12] will continue in the direction from
+[11:14] which it came from. Because in short,
+[11:16] gaps are like imbalances, and market
+[11:18] hates imbalances and it wants to
+[11:20] rebalance them quickly and continue.
+[11:22] There's your other model. And I know
+[11:23] this is in hindsight, but
+[11:26] bear with me. So when you see all of
+[11:27] this momentum going lower and lower
+[11:29] lower, if you see something like this,
+[11:31] this is something I'm going to try to
+[11:32] do. I'm going to try to hover a stop
+[11:35] limit as soon as price opens up and I
+[11:37] see a gap, a stop limit on the open
+[11:39] price point. So, as soon as price
+[11:41] refills the gap and continues, it will
+[11:43] take me with it. And as you can see, we
+[11:45] got them all over the place. It's a huge
+[11:47] chance that we continue in the direction
+[11:49] after filling the gap. All right, that's
+[11:51] it. This was for day three. See on the
+[11:53] next one. Ciao.

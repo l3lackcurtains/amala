@@ -1,0 +1,125 @@
+[00:00] This is the framework that the number
+[00:02] one scalper in the world is using. It's
+[00:04] called auction market theory. And let me
+[00:06] show you the logic and how to use it.
+[00:09] And I'm going to show you also a trade
+[00:10] that I took with this logic. All right.
+[00:13] Auction market theory. What is it and
+[00:15] how can we benefit from it. So pretty
+[00:17] simple. Auction market theory is about
+[00:19] how price moves in the market and it's
+[00:21] based on which side is more aggressive
+[00:23] than the other. And this is often caused
+[00:25] by events or news. Okay. To simplify
+[00:28] this, we have two modes. We have a
+[00:30] balanced market and we have a imbalanced
+[00:32] market. A balanced market is a ranging
+[00:35] market. Basically, sellers and buyers
+[00:37] agree on a price, a fair value and a lot
+[00:40] of trades will be taken in these areas.
+[00:42] So, this is a balanced market. Then we
+[00:44] have an imbalance market. Basically, a
+[00:47] discovery mode. It's searching for
+[00:49] another level where we can establish a
+[00:51] new balance market. So, as you may know,
+[00:54] if we have more aggressive sellers than
+[00:56] buyers, price will tank. And when we
+[00:58] have enough buyers that step in and even
+[01:01] out this aggression that we have from
+[01:03] sellers, price will then starts to
+[01:05] balance out and we establish a new
+[01:07] balanced marketplace. That's the modes
+[01:09] that you need to know about auction
+[01:11] market theory. So, how can we benefit
+[01:13] from this? Pretty simple. According to
+[01:15] auction market theory, price goes from
+[01:17] one fair value area to another fair
+[01:20] value area. And as we mentioned here
+[01:22] like we enter an imbalance mode based on
+[01:24] this events or news. So take Apple for
+[01:27] example. We are at $100 per share. Apple
+[01:30] releases a new iPhone. The new iPhone
+[01:33] that gets released it's It's not
+[01:35] good. The stock will will start to tank
+[01:38] basically go lower because aggressive
+[01:40] sellers are pushing the price. And then
+[01:41] we enter a discovery mode. Now we are in
+[01:44] on a quest to find another area where
+[01:47] enough buyers will step in and catch it.
+[01:50] Basically even out the aggression and
+[01:52] when it happens we then establish a new
+[01:55] balanced marketplace, a new fair value
+[01:57] area. But say now that iPhone releases
+[02:00] news again, new iPhone and this one is
+[02:02] good. Since we know that price found a
+[02:05] fair value area around this uh level, we
+[02:07] can anticipate that price will reach
+[02:09] this level again. So in other words, you
+[02:11] can take a trade and bet that price will
+[02:13] reach this area again. So basically you
+[02:16] can see how the market or the price
+[02:18] moves from one area to another. It will
+[02:20] give you like a clear structure so you
+[02:22] can take trades in a more logical way
+[02:24] and not just guess or I don't know
+[02:27] follow something blindly. All right. And
+[02:29] how can you find these areas? Well, you
+[02:32] can use the fixed volume profile. That's
+[02:35] what I'm using. That's what Fabio is
+[02:37] using. use it, plot it, and then you can
+[02:39] see where most transactions were taken.
+[02:42] And then you will get also your value
+[02:44] areas and your point of control. I will
+[02:46] make a video about that later, but for
+[02:47] now, this is just for the logic. All
+[02:49] right. And this is the trade that I took
+[02:51] using this logic. So market open 9:30.
+[02:55] We pushed below current day's developing
+[02:58] value area. And we also pushed below
+[03:01] yesterday's value area high. And as I
+[03:03] mentioned before, where will price most
+[03:06] likely gravitate to? Well, it's a
+[03:09] balanced area. A balanced area is where
+[03:11] where the most volume were transacted.
+[03:14] And yesterday's point of control shows
+[03:16] exactly where the most volume were
+[03:18] transacted yesterday, which is what I
+[03:21] based my trade on. So price opened up
+[03:23] here at 9:30. We pushed down below and I
+[03:27] was watching this level at the time. So
+[03:30] when we accept a price below current
+[03:33] day's developing value area, you then
+[03:36] take a volume profile, a fixed range
+[03:38] volume profile, you plot it like this.
+[03:41] And what you will see is a low volume
+[03:44] node right here. This is what Fabio is
+[03:46] using. And when price reaches up into
+[03:49] this node, you're just waiting. You're
+[03:51] not doing anything because on this side,
+[03:53] as you can see, my size limit is to 30.
+[03:56] 100 contracts were executed right here.
+[03:59] So a big aggressive order. So you take
+[04:02] and enter upon it. Put your stop loss
+[04:05] right above. So it's super tight because
+[04:08] it's defended by that big seller. And as
+[04:11] you may know, the aim was to yesterday's
+[04:13] point of control where we touched and
+[04:16] then started to find some buy aggression
+[04:18] again. So it's not some madeup levels or
+[04:21] something. No, it's real levels that are
+[04:24] supported and respected. But that's the
+[04:26] trade and it's super simple. So you
+[04:28] don't have to have the stars align with
+[04:31] each other and your coffee doesn't have
+[04:32] to be enough temperature for you to take
+[04:34] the trade. No, you have a logic. You
+[04:36] just wait for two things. A low volume
+[04:38] node and aggression. Then you enter
+[04:41] stop-loss super tight because now you're
+[04:44] taking trades with the institutions. And
+[04:46] then you aim for a logical level, which
+[04:48] is what I did here. And that was the
+[04:50] trade. Yeah. And that's auction market
+[04:51] theory. Fabio, you're the number one
+[04:53] scalper using this. I recommend you also
+[04:55] starting with it. Yeah. That's all.

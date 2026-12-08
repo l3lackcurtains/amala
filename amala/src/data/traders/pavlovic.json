@@ -1,0 +1,431 @@
+{
+  "slug": "pavlovic",
+  "name": "Pavlovic",
+  "show": "Trading Nomads",
+  "streamSlot": "Mon–Fri · live around the NY open (9:30 AM ET), on Deepcharts",
+  "accent": "#facc15",
+  "accentSoft": "rgba(250, 204, 21, 0.12)",
+  "tagline": "NQ order-flow scalper: auction theory and volume profiles set the location, the delta profile picks the level, and absorption times the entry.",
+  "summary": "Pavlovic is a Swedish NQ futures scalper, founder of the Trading Nomads order-flow community, and a self-described student of Fabio Valentini, whose mentorship shaped his method. He trades prop-firm funded accounts, streams live on YouTube almost every day around the New York open on Deepcharts, and builds his days from auction market theory: RTH daily volume profiles for bias, a composition profile for the long-term auction, and a delta profile to refine value-area edges into exact aggression levels. Entries are order-flow events - one side shows aggression, price refuses to follow, and he takes the other side with a tight stop. His toolset includes IVB, VWAP, standard deviation bands, and his own Pav Milker Model 2.0: an IVB breakout followed by pullbacks into IVB, first deviation or VWAP, entered on CVD divergence on a 22-range chart.",
+  "oneLiner": "Read the auction with volume profiles, refine the level with the delta profile, and enter only when one side's aggression gets absorbed.",
+  "keyQuote": "One side needs to lose, one side needs to win.",
+  "keyQuoteSource": "Recap of Fabio Valentini's bootcamp (day six)",
+  "stats": [
+    { "label": "Streams catalogued", "value": "30" },
+    { "label": "Videos & shorts", "value": "78" },
+    { "label": "Transcripts read", "value": "48" },
+    { "label": "Hard rules", "value": "48" },
+    { "label": "Named models", "value": "10+" }
+  ],
+  "highlights": [
+    "Plot profiles by swing and zone, never by time, and extend them to the right",
+    "Don't trade POC: take value area high/low and refine them with the strongest delta level outside value",
+    "One side must lose and one side must win: absorption is the entry trigger",
+    "Value shifting higher is bullish, lower is bearish; the composition profile is the long-term auction",
+    "IVB retest plus absorption targets the 62% protection level; Pav Milker 2.0 adds IVB/deviation/VWAP pullbacks with CVD",
+    "Size down after losses, size up only after wins: protect capital first"
+  ],
+  "sections": [
+    {
+      "id": "strategy",
+      "title": "Strategy Playbook",
+      "file": "strategy",
+      "lead": "Auction market theory, the PB profile framework, delta-profile levels, value-shift bias, IVB and the Pav Milker Model 2.0."
+    },
+    {
+      "id": "rules",
+      "title": "Trading Rules",
+      "file": "rules",
+      "lead": "Charting, location, bias, entry, model, risk and discipline rules stated in his videos and streams."
+    },
+    {
+      "id": "psychology",
+      "title": "Psychology & Mindset",
+      "file": "psychology",
+      "lead": "Revenge-trading rewiring with implementation intentions, best-loser-wins sizing, and keeping emotion on the system during drawdown."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Live Trading NQ - (Deepcharts)",
+      "url": "https://www.youtube.com/watch?v=I5aO5CMTqi4",
+      "date": "2026-12-08",
+      "type": "live",
+      "takeaway": "Daily live NQ stream on Deepcharts around the New York open."
+    },
+    {
+      "title": "What is the Volume Profile?",
+      "url": "https://www.youtube.com/shorts/MRhFSGIZG5c",
+      "date": "2026-12-07",
+      "type": "short",
+      "takeaway": "Volume per price level, and why VAH/POC/VAL exist: the value area is the ~68% band of the normal distribution."
+    },
+    {
+      "title": "Top orderflow tools (you only need 2)",
+      "url": "https://www.youtube.com/shorts/iPtpqZykIn8",
+      "date": "2026-12-01",
+      "type": "short",
+      "takeaway": "He keeps his toolkit minimal: volume profile plus the delta/order-flow read."
+    },
+    {
+      "title": "How to find the most IMPORTANT location using the Volume Profile",
+      "url": "https://www.youtube.com/shorts/kTrfKgtTWuE",
+      "date": "2026-12-01",
+      "type": "short",
+      "takeaway": "Mark the most significant delta level outside value; it becomes a checkmark that reloads on the revisit."
+    },
+    {
+      "title": "Anti bias model - The model that secured me my first ever payout!",
+      "url": "https://www.youtube.com/shorts/GPxDmWeNdxA",
+      "date": "2026-11-18",
+      "type": "short",
+      "takeaway": "A pre-IVB trade with delta buyers stepping in, taken into a squeeze lower; +$1K to start the session."
+    },
+    {
+      "title": "This is for you who blow accounts - size down if you lose alot.",
+      "url": "https://www.youtube.com/shorts/Ab2dx67sQKw",
+      "date": "2026-11-18",
+      "type": "short",
+      "takeaway": "Best-loser-wins sizing: when losing, bet the same or less; never double up for revenge."
+    },
+    {
+      "title": "Im good at trading.. not editing",
+      "url": "https://www.youtube.com/watch?v=ImcjtOrQ-tA",
+      "date": "2026-11-24",
+      "type": "video",
+      "takeaway": "Unpolished diary-style upload, consistent with his 'YouTube is a diary' approach."
+    },
+    {
+      "title": "Live Trading NQ - (Deepcharts)",
+      "url": "https://www.youtube.com/watch?v=r7TJqCildZE",
+      "date": "2026-11-25",
+      "type": "live",
+      "takeaway": "Nearly two hours of live NQ trading: break-even management, stop placement above big orders, and working funded accounts."
+    },
+    {
+      "title": "Live Trading NQ - (Deepcharts)",
+      "url": "https://www.youtube.com/watch?v=0_hHWS4FeRc",
+      "date": "2026-11-23",
+      "type": "live",
+      "takeaway": "Live NQ session: profiles and big-trade levels used in real time."
+    },
+    {
+      "title": "Backtesting Bootcamp (Pav Milker Model 2.0) - Session 1",
+      "url": "https://www.youtube.com/watch?v=BqUjBAAbG5Q",
+      "date": "2026-10-22",
+      "type": "live",
+      "takeaway": "The Pav Milker 2.0 rules: IVB breakout, pullbacks to IVB / 1st deviation / VWAP, CVD-divergence entries on the 22-range chart, max two attempts per zone, 1:1 targets, ~15-20 point stops."
+    },
+    {
+      "title": "Backtesting Bootcamp (Pav Milker Model 2.0) - Session 2",
+      "url": "https://www.youtube.com/watch?v=DGSsTXKiggw",
+      "date": "2026-10-22",
+      "type": "live",
+      "takeaway": "Repeats the model (three pullback zones, CVD divergence) and grinds through 2026 backtest data; the goal was data, not funding."
+    },
+    {
+      "title": "Vlog 2 - Collar shopping and making Tacos",
+      "url": "https://www.youtube.com/watch?v=lNJaZZ6qViw",
+      "date": "2026-09-20",
+      "type": "video",
+      "takeaway": "Personal vlog; includes his background story."
+    },
+    {
+      "title": "How to plot the Volume Profile",
+      "url": "https://www.youtube.com/watch?v=OHRtvwtW-UE",
+      "date": "2026-09-13",
+      "type": "video",
+      "takeaway": "Anchor on the swing you want information on, extend right, and take the short at value area high with the stop above the high."
+    },
+    {
+      "title": "Vlog 1 - Answering questions and enjoying nature",
+      "url": "https://www.youtube.com/watch?v=P8PnqlhsaV4",
+      "date": "2026-09-06",
+      "type": "video",
+      "takeaway": "Personal Q&A vlog."
+    },
+    {
+      "title": "How to trade a range",
+      "url": "https://www.youtube.com/watch?v=qJSQCwR5Iuc",
+      "date": "2026-07-15",
+      "type": "video",
+      "takeaway": "Fade VAH/VAL with absorption; target the opposite edge in the ~80% of the time the market ranges."
+    },
+    {
+      "title": "How to get your Daily Bias (using Volume Profiles)",
+      "url": "https://www.youtube.com/watch?v=lOlSJ7WfHEU",
+      "date": "2026-07-12",
+      "type": "video",
+      "takeaway": "Two-day lag on RTH profiles: value up = bullish, value down = bearish; the composition profile is the long-term auction."
+    },
+    {
+      "title": "How to trade using: IVB",
+      "url": "https://www.youtube.com/watch?v=3bT4zpns0gc",
+      "date": "2026-07-08",
+      "type": "video",
+      "takeaway": "Opening-range breakout, retest, absorption entry, 62% protection-level target; lists his claimed backtest and academic validation."
+    },
+    {
+      "title": "How to trade using the CVD",
+      "url": "https://www.youtube.com/watch?v=kUVOEGJlpJ4",
+      "date": "2026-07-04",
+      "type": "video",
+      "takeaway": "CVD divergence: buyers put volume in but price doesn't follow, so the other side is still in control; pair it with a key level."
+    },
+    {
+      "title": "How to trade using the Volume Profile",
+      "url": "https://www.youtube.com/watch?v=g4hi8lp7ppA",
+      "date": "2026-07-01",
+      "type": "video",
+      "takeaway": "Never trade at POC; take VAH/VAL, refine with the strongest delta level, enter on absorption."
+    },
+    {
+      "title": "How To Stop Revenge Trading (using science)",
+      "url": "https://www.youtube.com/watch?v=3TXLB7nnPSY",
+      "date": "2026-05-04",
+      "type": "video",
+      "takeaway": "Negative urgency explained, then implementation intentions: if I lose, then I stand up and drink water."
+    },
+    {
+      "title": "How to plot the Volume Profile",
+      "url": "https://www.youtube.com/watch?v=Cyj4_mXDgjQ",
+      "date": "2026-04-04",
+      "type": "video",
+      "takeaway": "The PB framework: origin to swing extreme, extend right; P shape up, B shape down."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 1)",
+      "url": "https://www.youtube.com/watch?v=2Ok-3N_4kIQ",
+      "date": "2025-12-15",
+      "type": "video",
+      "takeaway": "What moves markets (order flow, fundamentals, options), AMT nature, POC magnet-to-rejector, HVN/LVN, premarket profile shapes and mapping the day."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 2)",
+      "url": "https://www.youtube.com/watch?v=gz6jAD1nBKM",
+      "date": "2025-12-16",
+      "type": "video",
+      "takeaway": "Predictor vs reactor, reload levels, plotting by zones not time, and the battle of orders."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 3)",
+      "url": "https://www.youtube.com/watch?v=Im-DXc7nIGU",
+      "date": "2025-12-17",
+      "type": "video",
+      "takeaway": "Daily bias, composition profile, VWAP, band squeeze, retreat/passover zones, stair and gap models."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 4)",
+      "url": "https://www.youtube.com/watch?v=Qx680vjf9P4",
+      "date": "2025-12-19",
+      "type": "video",
+      "takeaway": "Stacked profiles, POC hints, profit release at composition POC, and the locked value model."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 5)",
+      "url": "https://www.youtube.com/watch?v=_xsw7lqqvB0",
+      "date": "2025-12-20",
+      "type": "video",
+      "takeaway": "Timing entries with delta sniper levels, momentum and reload trend models, and the 60-75 contract big-trade filter."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 6)",
+      "url": "https://www.youtube.com/watch?v=9xkYHixQbm0",
+      "date": "2025-12-20",
+      "type": "video",
+      "takeaway": "Trap participants, the best-effort algo on a 40-range chart, the momentum model rules, and reload vs rejection levels."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 7)",
+      "url": "https://www.youtube.com/watch?v=DRIivo9cehc",
+      "date": "2025-12-21",
+      "type": "video",
+      "takeaway": "Symmetric vs asymmetric days, strong vs weak area reactions, and the 1:2-not-the-hero mindset."
+    },
+    {
+      "title": "I Paid $1,200 to Learn Day Trading From The World's #1 Trader... Here's What He Showed Me (Bootcamp Day 8)",
+      "url": "https://www.youtube.com/watch?v=nsCrsRsW1XI",
+      "date": "2025-12-21",
+      "type": "video",
+      "takeaway": "Volume vs price setups, the trigger point, and his 2026 model: RTH value-shift bias, VAH/POC zones, delta refinement, absorption entries."
+    },
+    {
+      "title": "This is what I learned from Andrea Cimi's Orderflow Course",
+      "url": "https://www.youtube.com/watch?v=aArwr4nfXuQ",
+      "date": "2025-12-14",
+      "type": "video",
+      "takeaway": "IVB plus RTH gap confluence, ATR day-type planning, and the double-POC-as-double-magnet idea."
+    },
+    {
+      "title": "I Misread My Bias - This is why",
+      "url": "https://www.youtube.com/watch?v=z2EDAVlqV4o",
+      "date": "2025-12-09",
+      "type": "video",
+      "takeaway": "Merge overlapping profiles before calling a shift; the merged POC was the actual magnet."
+    },
+    {
+      "title": "Took some trades... I lost (Deepcharts)",
+      "url": "https://www.youtube.com/watch?v=zve2y-OTI-0",
+      "date": "2025-12-09",
+      "type": "video",
+      "takeaway": "A losing session posted uncut, consistent with his diary approach."
+    },
+    {
+      "title": "Took some trades (Deepcharts)",
+      "url": "https://www.youtube.com/watch?v=9WbL-c-6cIY",
+      "date": "2025-11-24",
+      "type": "video",
+      "takeaway": "First Deepcharts trades: platform tour and live order-flow read."
+    },
+    {
+      "title": "Volume Profile strategies I learned from Fabio Valentini",
+      "url": "https://www.youtube.com/watch?v=wAQzaM8Wxfc",
+      "date": "2025-11-22",
+      "type": "video",
+      "takeaway": "Premarket balanced, P and B models: edge fades, last-line-of-defense delta levels, continuation or squeeze."
+    },
+    {
+      "title": "How Fabio Valentini does his pre-market analysis",
+      "url": "https://www.youtube.com/watch?v=JSlTG5sT4SE",
+      "date": "2025-11-20",
+      "type": "video",
+      "takeaway": "Dealing range, balanced premarket edges, aggressive delta levels as last lines of defense, and the squeeze when sellers appear beyond them."
+    },
+    {
+      "title": "I Got Funded + Update on Fabio's Mentorship",
+      "url": "https://www.youtube.com/watch?v=huKdTbVAHT8",
+      "date": "2025-11-19",
+      "type": "video",
+      "takeaway": "Funded account milestone and mentorship progress."
+    },
+    {
+      "title": "I Bought Fabio Valentini's Mentorship",
+      "url": "https://www.youtube.com/watch?v=cP7bj7nRcnU",
+      "date": "2025-11-13",
+      "type": "video",
+      "takeaway": "Why he paid for the mentorship that shaped his method."
+    },
+    {
+      "title": "What is Auction Market Theory",
+      "url": "https://www.youtube.com/watch?v=tajrAgHGM5Y",
+      "date": "2025-10-11",
+      "type": "video",
+      "takeaway": "Balance → imbalance → new balance, the Apple analogy, and a live trade from an LVN with aggression to the previous POC."
+    },
+    {
+      "title": "How to trade a double distribution Volume Profile",
+      "url": "https://www.youtube.com/shorts/UzuQpEcSqFQ",
+      "date": "",
+      "type": "short",
+      "takeaway": "Two HVNs with an LVN between: breakout, retest, continuation to the other HVN; refine with the delta profile."
+    },
+    {
+      "title": "One of the BEST trading strategy teached by Fabio Valentini",
+      "url": "https://www.youtube.com/shorts/D3Db2j8EJQE",
+      "date": "",
+      "type": "short",
+      "takeaway": "In a P shape, buy value area low at the strongest buy delta level, confirmed by trading above the big sellers."
+    },
+    {
+      "title": "Introducing: The Delta Profile",
+      "url": "https://www.youtube.com/shorts/IUS3EoRvFxw",
+      "date": "",
+      "type": "short",
+      "takeaway": "How the delta profile accumulates: sellers negative, buyers positive; use it for confirmation in context and location."
+    },
+    {
+      "title": "The BEST way to trade a breakout... using the Delta profile",
+      "url": "https://www.youtube.com/shorts/ONKXpsIBTAI",
+      "date": "",
+      "type": "short",
+      "takeaway": "For breakout squeezes, wait for a big seller at the highs, then buy-stop above them as they must cover."
+    },
+    {
+      "title": "New trading strategy: Pav Milker 2.0",
+      "url": "https://www.youtube.com/shorts/MfqBfmeiT_U",
+      "date": "",
+      "type": "short",
+      "takeaway": "IVB breakout, sell at the first deviation band on absorption without divergence, 1:1 target."
+    },
+    {
+      "title": "This is how to find the STRONGEST level on the Volume Profile",
+      "url": "https://www.youtube.com/shorts/edtpymPtvmc",
+      "date": "",
+      "type": "short",
+      "takeaway": "The strongest level is the biggest delta level outside value; mark it early, wait for the fail, then enter."
+    },
+    {
+      "title": "How to trade a range",
+      "url": "https://www.youtube.com/shorts/qGDlF_gSOn8",
+      "date": "",
+      "type": "short",
+      "takeaway": "Short version: fade the edges on absorption and target the other side."
+    },
+    {
+      "title": "How to plot the Volume Profile",
+      "url": "https://www.youtube.com/shorts/UekE4sycRw0",
+      "date": "",
+      "type": "short",
+      "takeaway": "One-minute version of anchoring on swings and extending right."
+    },
+    {
+      "title": "My risk managment on funded accounts",
+      "url": "https://www.youtube.com/shorts/5QaXbyyxQXk",
+      "date": "",
+      "type": "short",
+      "takeaway": "Same risk on funded as eval, ~$50-100 per trade, and increase size only while winning."
+    },
+    {
+      "title": "How to trade when you're in a deep drawdown",
+      "url": "https://www.youtube.com/shorts/7TScUSa_fFk",
+      "date": "",
+      "type": "short",
+      "takeaway": "Put your emotions on the system, focus on the data, keep executing."
+    },
+    {
+      "title": "Good trade, made $400",
+      "url": "https://www.youtube.com/watch?v=lrWBpmOq6-c",
+      "date": "2025-10-15",
+      "type": "video",
+      "takeaway": "A single clean trade posted with the number."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Trading Nomads store",
+      "url": "https://tradingnomads.store",
+      "date": "2026-12",
+      "takeaway": "His storefront: TN Terminal, merch, Learn section and Community, with links to YouTube, Discord and Instagram."
+    },
+    {
+      "title": "Learn - free order-flow guides",
+      "url": "https://tradingnomads.store/learn",
+      "date": "2026-12",
+      "takeaway": "Free PDFs behind an email signup: TN Orderflow Beginner Guide and the Pavlovic Playbook (his models and the research PDFs he cites)."
+    }
+  ],
+  "profile": {
+    "instruments": [
+      "NQ"
+    ],
+    "style": "intraday NQ scalping on volume-profile context, delta levels and order-flow absorption",
+    "sessions": [
+      "NY open 9:30 AM",
+      "IVB window 9:30–10:00 AM",
+      "Live on YouTube Mon–Fri at the open"
+    ],
+    "firms": [
+      "Apex"
+    ],
+    "niche": "auction-market theory with Fabio Valentini's profile models, delta-level sniper entries, and the Pav Milker 2.0 pullback model"
+  },
+  "links": {
+    "youtube": "https://www.youtube.com/@PavlovicNomad",
+    "site": "https://tradingnomads.store",
+    "siteLabel": "Trading Nomads"
+  },
+  "sources": {
+    "category": "https://www.youtube.com/@PavlovicNomad",
+    "notes": "30 streams, 30 videos and 48 shorts catalogued; 48 transcripts read (24 long-form, 24 shorts). Mentorship material is his recap of Fabio Valentini's bootcamp; only his own statements are used. Quotes come from auto-captions, lightly cleaned. Researched 2026-12-08."
+  }
+}

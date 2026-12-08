@@ -1,0 +1,85 @@
+[00:00] This is how to trade IVB. Super simple.
+[00:03] At 9:30 market open, you want to wait
+[00:05] first 30 minutes to get the opening
+[00:07] range. Once the range is established,
+[00:10] you want to look for a breakout either
+[00:11] to the high or to the bottom. You wait
+[00:13] for the retest.
+[00:15] You look for entry here. I look for
+[00:16] absorption. Once it appears, I take a
+[00:19] sell or a long depending on where we get
+[00:21] the breakout. You can aim for protection
+[00:23] level, which is a level that gets hit
+[00:25] with really high probability. Now, let
+[00:28] me show you an example in the real chart
+[00:29] and how to get the protection level. All
+[00:31] right. So, here we have the opening
+[00:33] range. We got IVB high, IVB low. Now, we
+[00:35] wait for just a breakout. A real
+[00:37] breakout, not a failed one like this on
+[00:39] the top. How to know if it's a real one?
+[00:40] You want to see momentum kicking. You
+[00:42] want to see buyers or sellers
+[00:43] aggressively enter the market. Okay,
+[00:45] let's play price. Okay, now we got the
+[00:47] breakout. So, this is a legit breakout
+[00:48] because sellers were willing to
+[00:50] aggressively participate here and we got
+[00:52] that clean breakout, not like we saw at
+[00:54] the top up here. Okay. Now, what do we
+[00:57] wait for? Simple. We wait for price to
+[00:59] revisit IVB low, the breakout point, so
+[01:01] to retest it. And then we look for
+[01:03] absorption to then send it lower to
+[01:05] protection level. So, now we have buyers
+[01:07] that are trying to push price back into
+[01:08] the range. We want to see them fail,
+[01:11] hence getting absorbed. Okay, price goes
+[01:13] close below the big buyers. So, they are
+[01:15] absorbed now. What I like to do is wait
+[01:17] for it to come up, test this area before
+[01:19] I take the sell. So, I want to see it
+[01:20] come up, test it. When it flips, that's
+[01:23] when I take my sell.
+[01:26] Okay, that's my sell. Stop loss above.
+[01:28] Take profit all the way down to
+[01:31] protection level.
+[01:35] Nice. So, sell here, stop loss above,
+[01:38] take profit at protection level. That's
+[01:40] pretty much how you can trade IVB. But,
+[01:42] let me show you how to get the
+[01:42] protection level and you can do it on
+[01:44] any platform. So, what you have to do is
+[01:46] this. We have a tool on Deepchart called
+[01:48] price projection. Take the high to the
+[01:50] low of the range and then you want to
+[01:52] plot out 62% and that's how to get the
+[01:55] protection level. Before I leave you,
+[01:57] this model has been validated in three
+[01:59] ways. We have algorithmic validation,
+[02:01] basically we have done back testing on
+[02:03] it for 5 years. This is a simplified
+[02:07] model of IVB. It goes long on the
+[02:09] 5-minute breakout. That alone is
+[02:11] statistically it's already profitable.
+[02:13] So, if a simplified IVB model is
+[02:15] profitable, then you can make it even
+[02:16] more profitable if you use your
+[02:18] discretionary touch to it. Another thing
+[02:19] is my manual validation. Behind the
+[02:22] scenes, I did 3 years of back testing
+[02:24] with this model and it was profitable,
+[02:26] but I decided to also do 1 year public
+[02:29] back testing of the model. The results
+[02:30] were also profitable. Lastly, we got
+[02:32] academic validation, research papers
+[02:34] that are backing this model. If you want
+[02:37] access to this PDF, it's called
+[02:39] Pavlovich Playbook, where you also get
+[02:41] access to all of my models. You have to
+[02:43] go into Trading Nomad Store. You're
+[02:46] going to see a link in the bio, and then
+[02:47] you go up here, features, and then free
+[02:49] material. Sign up, and then you can
+[02:52] download these playbooks. All right,
+[02:54] that's it. Bye-bye.

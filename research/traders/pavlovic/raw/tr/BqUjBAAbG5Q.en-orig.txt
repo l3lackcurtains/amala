@@ -1,0 +1,943 @@
+[01:16] 1 2 1 2
+[01:20] [clears throat]
+[01:35] Uno momento.
+[01:37] Server one.
+[01:39] Nice. [music] We have some people
+[01:42] that are interested in this project. Let
+[01:44] me just
+[01:46] go here.
+[02:08] >> Okay, let me just start over here. Oh,
+[02:10] now we got more people joining. Okay, uh
+[02:13] I'm not going to waste time. People that
+[02:14] are
+[02:15] seeing this can just go back through it.
+[02:17] So,
+[02:18] the models that will get tested
+[02:23] three models, IVB, VWAP, and standard
+[02:27] deviation one.
+[02:28] Simple.
+[02:30] We will also look it from the upside,
+[02:32] not just to the downside, of course.
+[02:34] Normally, let me go
+[02:36] like this. So, if you have a breakout to
+[02:38] the upside,
+[02:40] you wait for a retrace back to deviation
+[02:42] one, VWAP, or yeah, IVB. Sometimes they
+[02:46] correlate.
+[02:48] Uh entry model, exhaustion and
+[02:50] absorption using the CVD on the 22 range
+[02:53] chart.
+[02:56] And this
+[02:58] will be interesting cuz we will tweak
+[03:00] this, perhaps.
+[03:02] Um
+[03:04] Yeah, it's purely based for funded
+[03:06] accounts at the moment.
+[03:09] But, if I see that the TP, which I've
+[03:10] seen quite a lot,
+[03:12] I have taken a trade, usually it goes
+[03:14] maybe 60 points higher.
+[03:17] [clears throat]
+[03:17] Yeah, then we can definitely optimize
+[03:19] for that when you do eval account. Okay,
+[03:21] let me see how about we Okay, nice. We
+[03:24] got some people.
+[03:26] What's up, everyone?
+[03:28] The Danga, Yugi, Trade Faceless.
+[03:33] Uh what What's Fabio's London session
+[03:35] model? He He's always talked by starting
+[03:37] his session with taking profit.
+[03:39] [laughter] No, he didn't.
+[03:40] Yo, Pavi's
+[03:42] Yeah, yeah. Uncle
+[03:45] What's it called? Um
+[03:46] What the hell? Where did he go? Uh
+[03:51] Uncle Trump.
+[03:53] We do the back testing with us.
+[03:56] I got stream by the way today.
+[03:58] We charge fanatics. Anyways, so
+[04:02] back to this. So, every day
+[04:06] Yeah.
+[04:07] For how long? Let's see.
+[04:10] Put it here. Between 13 and 19 Central
+[04:13] European time, I will do these back
+[04:15] testing sessions.
+[04:18] Yeah, let's see.
+[04:21] See how it goes. What more? Is it
+[04:24] something more? Yeah, and you also have
+[04:25] the rules here. So, 15:30 to 17:00, 30
+[04:28] 30 minute IVB. Max two attempts per
+[04:30] zone. So, for example,
+[04:32] if you come to first deviation here,
+[04:35] if first one fails, we take another one
+[04:37] attempt.
+[04:39] If first one succeeds, we take another
+[04:41] time the attempt as well.
+[04:43] The goal with this back testing is to
+[04:45] gather data, not getting funded and yada
+[04:48] yada. It's about just executing as much
+[04:51] as possible.
+[04:52] Okay, let me see.
+[04:56] That's it. Let me remove it. Okay, are
+[04:59] we ready now?
+[05:00] Let me go here.
+[05:06] Unfortunately, I can't watch this for
+[05:08] long. I got
+[05:09] No worries. No worries. You can rewatch.
+[05:10] Will you back test the diver? Yeah, this
+[05:12] is the diver's one. What's up, Valery?
+[05:15] Hello, George.
+[05:18] Which year are we back testing?
+[05:20] 2026. So,
+[05:22] we want to back test the most recent
+[05:24] year cuz that's the most recent
+[05:26] Uh
+[05:27] it's pretty much what we are trading.
+[05:30] So, we want to see if we can find some
+[05:31] good edge in this year.
+[05:34] And I have my paper here. I'm fully
+[05:35] ready.
+[05:37] Okay, let's start. Let's not waste any
+[05:40] more time.
+[05:42] Let's go.
+[05:46] [laughter] We can always jump to uh
+[05:49] IVB activation.
+[05:52] This might go super fast for some
+[05:54] people. But it's super straightforward.
+[05:56] First, I wait for the breakout of the
+[05:57] IVB before even looking at anything.
+[06:01] Okay, we have IVB. Wait, what the hell?
+[06:03] Why is it not
+[06:06] [clears throat]
+[06:07] Okay, IVB breakout.
+[06:12] Yeah, and sometimes I may be too fast
+[06:14] because like look at this. We have
+[06:15] breakout and then we have a touch of the
+[06:17] standard deviation one.
+[06:21] Hopefully we didn't have a
+[06:23] divergence here.
+[06:26] No, no divergence. Okay.
+[06:31] So first this is the first zone, second
+[06:33] zone, third zone. Pretty
+[06:35] straightforward.
+[06:36] Like this.
+[06:37] First zone,
+[06:39] second zone,
+[06:41] and then third one. So we got three
+[06:42] pullbacks levels to take a short from
+[06:45] after breakout.
+[06:47] If we touch protection level,
+[06:49] you know, we can actually go
+[06:51] keep trading even if we touch protection
+[06:53] level. Let's see.
+[06:56] See if we find some good insight. And I
+[06:57] will look at the questions if you guys
+[06:59] have any at the end of the month.
+[07:03] So when when I work through a full month
+[07:05] then I will skim at the questions.
+[07:19] Okay, we're up at the key area. Key
+[07:21] area. We got
+[07:24] Oh, oppa. I was about to miss this.
+[07:27] Uh let me just fix NQ.
+[07:31] CME account. Okay, this is the old one.
+[07:35] I just got to create a new CME account.
+[07:42] Uh 2026. Let's name it that.
+[07:47] Okay, this doesn't matter.
+[07:51] 2026. Okay.
+[07:59] Okay, price is equal
+[08:01] as volume.
+[08:12] Okay.
+[08:14] Price volume took the high, price
+[08:16] didn't.
+[08:19] Uh
+[08:20] well, let me see like this.
+[08:24] But we have we got to create an OCO.
+[08:28] Stop loss.
+[08:52] Yeah, okay. Stop loss can't be We
+[08:54] usually want stop loss that is ish. Let
+[08:56] me see.
+[08:58] Say if this is 50, we want to put 20
+[09:00] points stop.
+[09:04] So it will have to be
+[09:08] Let's increase it.
+[09:11] I think this is correct.
+[09:15] Why is it not updating?
+[09:20] Uh okay, I was thinking.
+[09:22] 48
+[09:24] 38
+[09:27] I think I have 20 to 50
+[09:31] points stop is good enough.
+[10:10] >> 15
+[10:12] Say we want to have a stop like this.
+[10:15] Can we got to increase it a little?
+[10:19] Oh my god, I hate this.
+[10:27] [clears throat]
+[10:33] Yeah, this is a 20 point stop. Maybe 20
+[10:35] point stop is too much. What's up
+[10:37] everyone?
+[10:40] Uh what's Trump doing?
+[10:43] My mod is pretty similar power use
+[10:45] anchor view addition tool with my I got
+[10:46] 200 high win. Yeah, very nice, very
+[10:49] nice. Yeah, very good.
+[10:52] I see the maker model result you show is
+[10:54] for now. Would you recommend I will be
+[10:55] model for proper or is it more of a live
+[10:57] account thing? I will be is more like
+[11:00] for uh
+[11:02] No, you can definitely trade proper with
+[11:04] it, but yeah. Recently [clears throat]
+[11:06] the trading we've done I've done is
+[11:08] super aligned more for personal account
+[11:09] than
+[11:10] proper trading.
+[11:12] But yeah.
+[11:14] Yeah, give me 1 second everyone. I'm
+[11:15] just going to configure
+[11:18] the risk so we have it equal.
+[12:03] >> This is too big risk for this small
+[12:05] scalping.
+[12:11] This is pretty decent.
+[12:15] Say you take the short from here.
+[12:24] That's 15 points. Yeah, okay, we can
+[12:26] try. We can try with the 50 points. If I
+[12:28] have to increase it, we'll do it. Um
+[12:34] Where were we? Okay, price took
+[12:37] Price took did not take the high, volume
+[12:39] did.
+[12:44] [&nbsp;__&nbsp;] it. Put the 80.
+[12:48] Cuz I'm trying to have the stop loss
+[12:50] above
+[12:51] the [music]
+[12:52] the swing.
+[12:57] Okay, let's go.
+[13:01] Okay, first trade hit.
+[13:04] I got to write down the one of these.
+[13:13] So,
+[13:16] we will become faster at this, don't get
+[13:18] me wrong. It's going to be a little slow
+[13:19] now in the beginning, but uh
+[13:22] Uh okay, let's see. First trade We
+[13:26] What did we have? We had volume took the
+[13:28] high, price did not.
+[13:30] So,
+[13:32] that's exhaustion.
+[13:38] Yeah.
+[13:41] And it was what? Standard deviation one.
+[13:43] Yeah.
+[13:46] Okay, let's continue.
+[13:50] If it comes up here, I'm taking another.
+[13:55] Hopefully I'm not speeding through the
+[13:56] through it too much, but yeah.
+[14:11] Okay, when they do like this double top,
+[14:12] I don't like it. We want something
+[14:14] clean, a really simple and clean
+[14:15] divergence like we saw here.
+[14:23] Price with
+[14:25] Wait, hold up.
+[14:28] This was absorption. This was not
+[14:30] exhaustion, my bad.
+[14:34] This was absorption. A lot of volume
+[14:37] pushed, price did not follow through, so
+[14:39] buyers got
+[14:41] eaten up by passive sellers. This is
+[14:43] absorption on the first trade.
+[15:05] Okay, too much acceptance. Now we're
+[15:07] looking see if we go higher.
+[15:10] Back to IVB.
+[15:22] And when [clears throat] I accept like
+[15:23] this, then we don't look at it anymore.
+[15:25] We look just look at the first touch
+[15:26] here. So, we took our scalp here on the
+[15:28] first day. Nice. We're very good. That's
+[15:30] a win.
+[15:32] Go next.
+[15:34] I don't think it's going to go any more
+[15:36] higher. No.
+[15:50] By the way, I'm not looking at the chat
+[15:51] if you guys are saying anything. I will
+[15:53] look at it at the end of the month. So,
+[15:55] when I'm done with this month, then I
+[15:56] can focus on the chat. Take any
+[15:58] questions. So,
+[16:00] let's go. Wait for a V V breakout.
+[16:03] What? Why does it say bias down? We
+[16:05] haven't broken. Okay. Never mind. Let's
+[16:07] see.
+[16:20] Want the real breakout?
+[16:22] This is a shitty breakout. Oh, yeah,
+[16:24] yeah, look at that.
+[16:27] Okay, we still got to execute though.
+[16:34] Okay, we have a divergence here.
+[16:39] Not a good breakout and a small gap, so
+[16:41] I would not take this, but still we have
+[16:43] to.
+[16:46] Okay, price took both
+[16:49] Price took the bottom.
+[16:51] Volume did not.
+[16:53] If you see buyers stepping in here, I
+[16:54] can put my stop above.
+[16:59] Oh, what's this risk?
+[17:11] This risk is too much.
+[17:23] >> Maybe it would have to be somewhere like
+[17:24] here.
+[17:39] You know what I can do in this
+[17:40] situation, since we're risking one to
+[17:42] one?
+[17:48] We decrease the risk so it fits the
+[17:50] environment, the market conditions.
+[17:54] So it becomes like this. Okay, nice. We
+[17:56] took the low. We cannot take this
+[17:57] anymore.
+[18:06] Second, let's see if we touch the
+[18:08] deviation band.
+[18:16] Okay, we touched the deviation band.
+[18:18] Ooh, that that's a clean divergence.
+[18:19] That's a really clean divergence.
+[18:25] Here we can risk
+[18:27] 200 bucks again.
+[18:30] We got to find a way to uh
+[18:32] I got to find a way so it becomes
+[18:33] automatically. So we want to have the
+[18:35] stop below here.
+[18:37] So it's like $200 risk. And then you
+[18:39] want to aim for like 200 bucks. But
+[18:41] here's a divergence.
+[18:43] First deviation again.
+[18:47] Stop.
+[18:51] Okay, let's see for another.
+[19:01] This is what I mean. If you take it from
+[19:03] the one to one, like here, this is a
+[19:05] take profit, but
+[19:07] Oh scheiße.
+[19:33] >> Divergence again, a lot of sellers
+[19:35] pushing but price did not follow.
+[19:45] What else do I put this, man?
+[19:51] Screw it, just do.
+[20:01] You know what I don't like with these
+[20:02] type of trades is that this is already a
+[20:05] take profit. This was a take profit.
+[20:07] Okay, now this it looks like it's going
+[20:08] to take profit. Let's see. No.
+[20:15] This is not really scalp.
+[20:17] Maybe we'll have to re-align, fix the
+[20:20] the risk so it becomes correctly. Cuz
+[20:22] look at this, you want to essentially to
+[20:24] take it from the bottom.
+[20:26] Only 200 and then you aim for 200.
+[20:39] Maybe I can go with a dynamic risk
+[20:41] instead.
+[20:49] And for the sake of it, we can count
+[20:51] this as a loss. It doesn't matter.
+[20:53] Okay, let's see.
+[20:59] What was this? This was a price took the
+[21:01] low.
+[21:04] Volume did not.
+[21:24] Uh wait, let me see.
+[21:28] You have to put money on all these
+[21:29] trades for the stop loss and then choose
+[21:31] where to put stop loss. I did it, but
+[21:33] the thing is I don't know why it's not
+[21:38] Sure. And like we can put 200.
+[21:41] Cuz then it's we can count the other one
+[21:43] as a win as well.
+[21:47] I hate cherry-picking.
+[21:50] But let's be realistic. We have taken
+[21:51] these trades. 200, 200.
+[21:57] Okay, what's this?
+[22:11] We can have a dynamic risk. Screw it.
+[22:13] It's much easier to if you want to back
+[22:15] test. And then when you're live trading
+[22:16] it, oh yeah, yeah. When you're trading
+[22:18] it, then you can monitor it.
+[22:21] So essentially you want to put your stop
+[22:23] loss below
+[22:24] the the low, right?
+[22:26] One to one.
+[22:28] So this profit would have hit here.
+[22:34] We had a [&nbsp;__&nbsp;] entry on this one.
+[22:36] This is not a take profit. This is a
+[22:38] loss.
+[22:43] Price.
+[22:47] Yeah, here. Okay, let me just
+[22:50] write it down.
+[22:52] First deviation again.
+[22:58] Volume.
+[22:59] Price pushed lower.
+[23:01] With little volume.
+[23:06] So, exhaust exhaustion
+[23:09] standard deviation
+[23:11] Uh next trade price. What did price do?
+[23:17] Here it is. Price pushed No, volume
+[23:19] pushed lower on this one
+[23:21] but price did not follow up. So, this is
+[23:23] absorption.
+[23:25] It's also the standard first deviation.
+[23:28] Uh that's two attempts.
+[23:31] And 5:00 go next.
+[23:45] Not a clean breakout.
+[23:48] This is not a clean breakout.
+[23:55] Okay.
+[24:03] See buyers get accepted. They're failing
+[24:04] at the top. This is not valid at all.
+[24:07] Look at the first deviation reaction
+[24:09] though. But it's not valid. You have to
+[24:11] get a clean [music] breakout.
+[24:32] That's clean.
+[24:40] Whoa.
+[24:46] Okay, you definitely don't trade this
+[24:48] [&nbsp;__&nbsp;]
+[24:49] Go on. Go on. Go next day.
+[25:01] >> Nice clean breakout.
+[25:11] Okay, up with first deviation again.
+[25:19] That's a divergence. Look at that.
+[25:31] Something like this. We can try it.
+[25:36] Nice take profit. That's a win.
+[25:41] Uh
+[25:42] price pushed up, volume did not follow.
+[25:44] This is with little volume, a lot of
+[25:47] results. This is exhausted.
+[25:53] This is deviation one. Then we only take
+[25:55] trades of deviation one.
+[25:57] First attempt our first win. Let's see
+[25:59] for another.
+[26:02] Ooh, okay. This is a little bigger
+[26:04] divergence.
+[26:07] So we took this high
+[26:09] on price, but volume did not.
+[26:12] I don't think this is
+[26:15] ideal.
+[26:19] You would like to wait for
+[26:21] something inter more intermediate like
+[26:23] this. This is much cleaner to take as
+[26:25] this type of scalps on, but this is a
+[26:26] bigger divergence. I think you can play
+[26:28] this on a
+[26:30] little wider stop though, but not on
+[26:31] this model.
+[26:38] Okay, we're accepted too much. Let's see
+[26:39] if we go up to view up.
+[26:56] >> As we work
+[26:59] Now we look for the virgins.
+[27:10] That's a divergence.
+[27:23] I think the work is the worst performing
+[27:25] one of these for this model cuz it's
+[27:27] like a magnet.
+[27:40] I don't like this trade still. It's not
+[27:42] so clean, but okay. I think we take it.
+[27:46] Uh
+[27:47] volume pushed higher
+[27:49] paid
+[27:50] a lot of volume,
+[27:52] little results. That's absorption. This
+[27:55] was on V work.
+[28:03] Okay, let's look for another attempt.
+[28:15] Once again, here's a bigger divergence.
+[28:19] But we want to take the more smaller
+[28:20] one, the intermediate ones.
+[28:24] Look at that. The bigger one played out
+[28:26] as well.
+[28:28] This is so clean.
+[28:29] Wow.
+[28:32] Nice.
+[28:37] Okay, we moved too too far away from V
+[28:39] work. That was it. Go next.
+[29:08] >> That's a shitty breakout.
+[29:12] Not good breakout at all.
+[29:20] No.
+[29:21] You see how we save ourselves money by
+[29:23] look at this break guys. When it's [&nbsp;__&nbsp;]
+[29:25] most likely this will fail as well. And
+[29:27] this fails as well. Okay, go next.
+[29:30] Oh, wait. Maybe we have a breakout to
+[29:32] the upside. Let's see if we get
+[29:33] something.
+[29:36] That's a better breakout.
+[29:39] See if we get a retrace.
+[29:45] That's a good retrace. Let's see.
+[29:52] Okay, price is even.
+[29:57] Soon we get the divergence. Look at
+[29:59] this.
+[30:00] Okay, oh yeah, yeah, no. No divergence.
+[30:18] Okay, I accepted too much lower. Screw
+[30:19] it. Go next.
+[30:49] >> Oh, [&nbsp;__&nbsp;]
+[30:52] Okay, we had a good breakout. I don't
+[30:53] think we
+[30:55] I was a little too fast on that. Oh,
+[30:57] yeah, yeah, yeah. And the voice cracks.
+[31:01] We got view up now.
+[31:03] We have a good breakout. Let's see if we
+[31:04] get something on view up.
+[31:26] Nope. Except it too far away. Go next.
+[31:39] Good breakout.
+[31:41] See if we get retracement.
+[31:47] Okay, that's IVB retrace.
+[31:54] Ooh, scheiße. Wait, I got to
+[31:56] deploy IVB here.
+[32:23] Ah, [&nbsp;__&nbsp;] We missed it.
+[32:25] Okay.
+[32:27] Wait, what?
+[32:28] How did we touch?
+[32:30] Aha, this was on that candle. Never
+[32:32] mind.
+[32:47] >> Opa.
+[32:48] A lot of a lot of a lot of a lot of a
+[32:49] lot of a lot
+[32:51] Uh
+[32:55] Not so clean. Not so clean. Give me
+[32:58] something clean.
+[32:59] Something's really straightforward.
+[33:09] Ach.
+[33:15] Price is even.
+[33:19] Now we have divergence.
+[33:21] A lot of pressure.
+[33:25] Why is it so volatile this day? What's
+[33:27] going on with this?
+[33:29] Let me just see the risk. If it's too
+[33:31] Yeah, this is too small risk for a day
+[33:33] like this where it's super volatile.
+[33:50] Okay, well, I have a small divergence I
+[33:52] see here.
+[33:58] Try to position ourselves so it's like
+[34:00] this.
+[34:03] Stop.
+[34:08] This was a Let's see.
+[34:10] Little pressure, a lot of results.
+[34:14] There was an exhaustion and it was an
+[34:15] IVB.
+[34:23] Ah, [&nbsp;__&nbsp;]
+[34:29] Scheiße, this day is really volatile.
+[34:31] Okay, Let's see. Last point, VWAP.
+[35:33] This is a nice symmetric day. We have
+[35:34] VWAP and we have IVB here. So, no, stay
+[35:37] away from days like this. You want don't
+[35:38] want to take a short into a wall here.
+[35:42] Can skip this day.
+[35:46] Symmetrical days.
+[35:50] Okay, move on.
+[35:56] Give us a good breakout.
+[36:11] Nice. That's a good breakout. Let's see.
+[36:14] Retracement.
+[36:17] Up to VWAP or our IVB.
+[36:23] [clears throat] Let's look for
+[36:24] divergence.
+[36:52] >> We did not get any divergence here, so
+[36:54] I'm just waiting for this level now if
+[36:56] we go up.
+[37:04] If we see pretty much the time we should
+[37:06] end. We got 2 minutes.
+[37:08] Okay, you don't got to be exactly on the
+[37:10] dot. That's not how to you do it, but
+[37:14] Let's see. We have
+[37:16] D1.
+[37:18] Okay, let's see.
+[37:26] See if we can get a clean divergence
+[37:28] here.
+[38:10] Okay, go next.
+[38:23] Go next. we got some days left of this
+[38:27] month. After that, I'm going to look at
+[38:28] the questions if you guys have any.
+[38:36] What the hell? What's up with this day?
+[38:37] Why does it look so weird?
+[38:57] What the hell is this?
+[38:58] Okay, we got view up right above. This
+[39:00] looks not nice. This is not the idea
+[39:02] ideal setup.
+[39:33] Real breakout. That's a
+[39:36] Ah, that's a shitty breakout, but okay.
+[39:45] See we're going to retrace between IVB.
+[39:54] Oh [&nbsp;__&nbsp;] Okay.
+[40:02] Standard deviation.
+[40:03] So, D1.
+[40:05] No, this is an
+[40:08] This is what's called
+[40:10] Ah.
+[40:11] Divergence.
+[40:13] Price did take the high I the low, but
+[40:16] volume Wait, did it?
+[40:18] No, it didn't. It just sniffed it.
+[40:25] No, it did take the low. Okay, my bad.
+[40:31] Oh, wait.
+[40:34] This is what I mean. Staying away from
+[40:35] these type of double bottoms on the
+[40:37] volume is
+[40:39] has saved me some quite a lot of stops
+[40:41] on this idea.
+[40:43] Okay, let's go.
+[40:45] See if we get a better CVD.
+[40:49] What the hell is this?
+[41:04] Didn't take the low.
+[41:09] Now we have a divergence. We took this
+[41:11] low.
+[41:14] Okay, now volume also. Okay.
+[41:20] What the hell is this? [laughter]
+[41:21] Okay, this doesn't look nice.
+[41:23] Move on.
+[41:26] Uh what was this? This was a double
+[41:28] bottom. I think I just [&nbsp;__&nbsp;] up taking
+[41:31] this. I shouldn't have taken it, but
+[41:32] okay, it's fine.
+[41:39] 21
+[41:41] Oh.
+[41:46] Jan. [snorts]
+[41:51] January 20th.
+[42:05] Nice breakout, retest.
+[42:09] Give me something clean.
+[42:11] Okay.
+[42:15] Give me something clean here.
+[42:33] Look at this double bottom again.
+[42:35] You know, I got to create an indicator
+[42:36] for this. It's so much cleaner than just
+[42:38] me trying to
+[42:41] fight every time.
+[42:45] And look, if you say it didn't take the
+[42:47] entry again, you save yourself a stop.
+[42:50] That's also data in the end.
+[42:54] Double bottom volume, stay away from
+[42:56] them.
+[42:58] Wait, now we have small divergence.
+[43:00] [&nbsp;__&nbsp;] I was slow on this.
+[43:07] Entry should should be around here.
+[43:15] Take profit
+[43:17] 1 2 1. It's okay. Stop either way.
+[43:22] Uh
+[43:22] let me see. What was that?
+[43:32] Yeah, a lot of sell pressure.
+[43:34] So, this was absorption.
+[43:36] Damn, IBB is really [&nbsp;__&nbsp;] when using
+[43:38] [laughter]
+[44:01] Okay, second attempt. Let's see if we
+[44:03] get it.
+[44:06] [snorts]
+[44:14] >> What next?
+[44:26] It was a real breakout.
+[44:30] Break.
+[44:31] Come on, break that [&nbsp;__&nbsp;]
+[44:33] That's not a breakout.
+[44:37] That's still not a breakout.
+[44:40] Oh my god.
+[45:12] Nice.
+[45:15] Wait for retracement.
+[45:21] Good.
+[45:23] Oh [&nbsp;__&nbsp;] so this is super cluttered.
+[45:26] Let's see if we get some divergence,
+[45:28] come back down again. Opa.
+[45:36] How fast did that go?
+[45:38] This is a divergence right here.
+[45:40] But this went super fast, so you got to
+[45:42] pay attention keep that in mind. So
+[45:44] usually when that happens, we got the
+[45:45] imbalance all over the place.
+[45:48] So more prone to getting faked out 20
+[45:50] times.
+[45:57] Give me something clean, simple, slow.
+[46:25] >> Okay, nice. Push.
+[46:45] Okay, we're soon done with this month.
+[46:51] [clears throat]
+[47:00] Nice break.
+[47:01] Look for retrace.
+[47:07] Good retracement.
+[47:17] See we got a
+[47:18] CVD divergence.
+[47:24] Okay, price is equal.
+[47:27] [snorts]
+[47:38] Oh, wait, that was divergence.
+[47:44] Yeah, price went a little lower.
+[47:51] Where do you put your stop? This is a
+[47:53] one to one. My bad. Was a slow.
+[47:59] Yo.
+[48:06] See we get another opportunity.
+[48:09] I can count this in just that I have to
+[48:11] Yeah, I want to look for another
+[48:12] opportunity still.
+[49:02] I swear I think the most cleans of them
+[49:04] are around standard deviation one. Look
+[49:06] at this.
+[49:07] So we already did right now. Let's see
+[49:09] if we get something.
+[49:22] Opa. Wait. Wait. Wait. Wait.
+[49:24] [&nbsp;__&nbsp;]
+[49:25] Eh.
+[49:27] Okay, volume took the low. Price did
+[49:29] not. So we can put up stop. Take
+[49:32] profits. No, wait. Stop like this.
+[49:36] Like that. See if it goes.
+[49:40] I got to be really fast. If it takes the
+[49:42] low, I got to kill the trade.
+[49:54] Guys, it up.
+[49:56] Take profit, loss, whatever. Nice win.
+[50:01] Let's count this win as well. Wait, let
+[50:03] me just execute so it becomes it gets
+[50:05] added in the
+[50:08] in the journal.
+[50:12] Okay.
+[50:14] So, this was a
+[50:18] What's it called?
+[50:26] Yeah, wait. I got to count the first
+[50:28] trade. So, first trade
+[50:31] or second trade was a Okay.
+[50:39] We did take the high, take the low.
+[50:45] A lot of volume, not the same
+[50:46] follow-through. So, what will that
+[50:47] become? That's absorption.
+[50:50] And that's on the first deviation again.
+[50:52] Holy [&nbsp;__&nbsp;] all of the wins are on the
+[50:54] first deviation.
+[51:01] And this was on IVB.
+[51:14] Price went lower with little effort, so
+[51:16] exhaustion.
+[51:49] >> It's a breakout. That's not a breakout.
+[51:54] Give us a real breakout. Come on.
+[51:57] [snorts]
+[52:00] We're trading 2026. We usually we didn't
+[52:02] even get good breakouts, to be
+[52:03] [laughter] honest. Look at the first
+[52:04] deviation again. Bam. Bam. Bam.
+[52:08] Such a beautiful tool.
+[52:13] Okay, now we have a real breakout.
+[52:17] Well, let me see. Maybe this could have
+[52:18] been
+[52:19] counted as a breakout.
+[52:21] What do you think?
+[52:24] I don't like how it feels, though. Nah.
+[52:25] This is a real breakout now.
+[52:34] Okay, time is over. Go next.
+[52:52] Failed breakout again.
+[52:56] That's a better breakout. Opa. Pause.
+[52:58] Pause. Pause. Pause. Pause.
+[53:02] Okay, we are at view No, at IVB and the
+[53:06] first deviation.
+[53:10] See if we see some divergence.
+[53:17] Something clean.
+[53:33] Price is equal [music]. Let's see.
+[53:38] [snorts]
+[53:38] Nope. We got the push away. No
+[53:40] divergence.
+[53:43] Okay, last day.
+[53:45] No, one more day after this and that's
+[53:47] the first month.
+[53:53] Clean breakout. Nice. Nice. Nice. Let's
+[53:55] see.
+[53:57] Retrace to IVB.
+[54:12] Nothing.
+[54:13] Wait a minute. We can play it. Last
+[54:15] second it can jump up.
+[54:18] Nothing.
+[54:20] Okay, last day.
+[54:27] At the end of each session, I will show
+[54:29] the results and we will work our way
+[54:31] from there.
+[54:32] Obviously, we might tweak stuff. We
+[54:34] might do this [music] and this if we see
+[54:36] stuff like along the way.
+[54:38] But this is how you find a model.
+[54:40] I'm just going to walk everyone through
+[54:41] it again. We did it on IVB.
+[54:44] Now we do it on uh
+[54:46] this model. Okay, nice breakout. Ay, ay,
+[54:49] ay, this is not nice.
+[54:52] We have deviation below us.
+[54:56] Okay, still we got to execute. See if we
+[54:58] get something on IVB.
+[55:14] This is just a cluster. It's too many
+[55:16] divergences. When it's like this, it's
+[55:17] not clean for me.
+[55:20] But if you are trading it on a little
+[55:22] higher time frame, wait, let me see. How
+[55:23] much is the risk?
+[55:32] Cuz this is a divergence. Look at that.
+[55:42] >> So you could potentially play this on
+[55:44] the like the 1 minute or whatever, but
+[55:46] here on the 22 range [music] it's
+[55:48] maybe too little.
+[55:50] And it would have played out nice. Still
+[55:52] beta. Still beta.
+[55:54] But not our
+[55:56] trade to take.
+[55:58] Double top.
+[56:01] Volume [music].
+[56:02] Give me something clean.
+[56:07] Okay, let's try view up.
+[56:10] Oh, what's going on?
+[56:13] Okay, we got a
+[56:14] like a big chunky. That's it.
+[56:17] Pop pop
+[56:19] pop. Go back there. Okay, we're done for
+[56:20] the first month.
+[56:24] Let me go to TN Terminal.
+[56:26] I have to remove one trade only.
+[56:44] Okay, nice. I see everyone's question.
+[56:45] We can go through some stuff. We're done
+[56:46] for the first session.
+[56:49] Uh
+[56:49] seems skip that. Seems skip.
+[56:52] Uh let me see.
+[56:55] 2026. Yeah.
+[56:58] Deep charts. This doesn't really matter
+[57:01] to be honest.
+[57:03] Sure, we can just create
+[57:05] sim 2026. Yeah. That's going to be it.
+[57:11] Commission just like two.
+[57:16] Which account is this? Okay, let me see.
+[57:18] Go [music] to January.
+[57:20] And we got to remove one trade with
+[57:22] what? Yeah, with January 20, this trade
+[57:24] we got to remove. It was not valid.
+[57:31] Okay.
+[57:34] Good start, I think.
+[57:37] Uh
+[57:39] Let's [snorts] see. Over
+[57:44] What time was this?
+[57:45] Aha.
+[57:46] Yeah. [music] Don't pay attention to
+[57:48] P&L. Pay attention to win rate, profit
+[57:51] factor.
+[57:53] Cuz it's your risk can be whatever you
+[57:55] guys set it to. All right. Uh
+[57:58] looks decent. 66%win rate first month.
+[58:19] [music]
+[58:23] Okay, let's see.
+[58:24] I'm still going to go live 40 session.
+[58:27] [music] Yeah. Uh I'm trading on Chart
+[58:29] Fanatics today. So, in 1 hour, go to
+[58:31] Chart Fanatics.
+[58:33] Uh
+[58:35] Here.
+[58:43] Just go to Okay, not them. You Chart
+[58:45] Fanatics live. This. Go here and then
+[58:47] you will see me live in 1 hour.
+[58:52] Okay, let's see.
+[58:55] So, first trade.
+[58:59] First trade. Let me just tag put
+[59:01] everything out. So, absorption
+[59:05] Let me go to trades. Let me go to the
+[59:07] first one. Yeah, it was a short.
+[59:22] We have IVB. We have D1. And we have uh
+[59:27] VWAP.
+[59:40] One moment everyone I'm just going to
+[59:41] put in all the criteria.
+[59:45] number select
+[59:52] entry
+[59:57] exhaustion
+[1:00:00] or absorption
+[1:00:04] create or make this one red
+[1:00:07] No wait.
+[1:00:10] This one red and this one green. So
+[1:00:13] okay.
+[1:00:15] First trade was absorption on D1. So we
+[1:00:17] got absorption.
+[1:00:25] Second trade was
+[1:00:33] exhaustion at
+[1:00:37] D1
+[1:00:41] Third trade was
+[1:00:46] D1 it was absorption.
+[1:00:54] This was also D1 and it was exhaustion.
+[1:01:00] Oh my god let me just do this. It's so
+[1:01:02] much easier. Let me put it all out like
+[1:01:04] this.
+[1:01:06] absorb absorb
+[1:01:10] and exhaust. I'm just going to go all my
+[1:01:13] way down.
+[1:01:14] 1 2 3 4 1 2 3 4 and this one was view
+[1:01:17] up.
+[1:01:22] IVB IVB
+[1:01:30] VWAP
+[1:01:34] IVB
+[1:01:40] Okay.
+[1:01:42] Nice.
+[1:01:44] Good. All right.
+[1:01:46] Let me see.
+[1:01:48] Which contract is this? That's the
+[1:01:50] >> Uh can you describe this full step by
+[1:01:52] step?
+[1:01:52] >> I shared it here.
+[1:01:55] In the Discord, you will see. So, it's
+[1:01:56] super simple. You have three retracement
+[1:01:58] levels.
+[1:02:00] So, standard deviation is the dotted red
+[1:02:02] line. You have IVB and then you have
+[1:02:05] VWAP.
+[1:02:07] So, first level, second level, third
+[1:02:10] level.
+[1:02:11] Three
+[1:02:12] uh
+[1:02:13] retracements. We had a little issue with
+[1:02:15] the this part because
+[1:02:17] I think dynamic is much better for this
+[1:02:20] type of trading. So, you put your stop
+[1:02:22] Like here's an example. You put your If
+[1:02:24] you enter here, you can put your stop
+[1:02:26] below here or below here.
+[1:02:30] Uh
+[1:02:31] but ideally below here. And then you
+[1:02:34] want to reset $200. I don't know. This
+[1:02:36] is to fully up to the user or like the
+[1:02:38] trader.
+[1:02:39] And yeah, then you entry
+[1:02:42] entry confirmations, absorption, and
+[1:02:45] exhaustion. That's it.
+[1:02:48] Stats are okay.
+[1:02:51] Decent. Good start. We're all We're up,
+[1:02:54] of course.
+[1:03:00] I'm really curious how we can optimize
+[1:03:02] this later, though.
+[1:03:41] >> Nice.
+[1:03:42] Um can you turn on your trend Screw. I
+[1:03:45] don't know how to buy like this and need
+[1:03:47] to have it or so how much does it cost
+[1:03:48] to have them dots on your chart? What's
+[1:03:50] this called? Yeah, it's called big
+[1:03:51] trades.
+[1:03:55] So, yeah. Uh what are you trading on?
+[1:04:03] Tell me what you are trading on and then
+[1:04:04] I can help you [music].
+[1:04:30] TradingView. Ah, my friend, this is No,
+[1:04:33] no, no, no. You need a real order flow
+[1:04:34] platform for this.
+[1:04:38] So, ideally you want to buy you have
+[1:04:41] deep charts.
+[1:04:44] So, this
+[1:04:46] That's what I'm trading on.
+[1:04:47] You can use uh code pub
+[1:04:49] so you get the best discount. Don't buy
+[1:04:51] at full price. Use code pub and you get
+[1:04:54] uh cheap for cheaper. Or you can go to
+[1:04:56] ATAS.
+[1:05:00] So, here.
+[1:05:02] Or even better, which is free
+[1:05:05] if I'm not mistaken
+[1:05:08] uh NinjaTrader. And when you go here and
+[1:05:10] if you want these uh bubbles that I'm
+[1:05:13] using, if you become team member, then
+[1:05:15] you have access to all of these
+[1:05:17] indicators.
+[1:05:19] So, you get access to big trades. We
+[1:05:21] have it only for Ninja Trader cuz it
+[1:05:23] becomes a one-to-one.
+[1:05:25] Same as [music] my bubbles.
+[1:05:32] And
+[1:05:34] here is the link.
+[1:05:38] But Ninja Trader no, doesn't work.
+[1:05:40] That's not the
+[1:05:43] you don't have the real stuff. That's
+[1:05:45] What's it called?
+[1:05:48] It's technically only just price action.
+[1:05:54] They're like
+[1:05:56] beginner stuff, like [music] they say.
+[1:05:59] But yeah, you need a real order flow
+[1:06:01] platform, not some mock-up version.
+[1:06:08] Oh, okay.
+[1:06:09] Now this first session.
+[1:06:27] I think we can do really good with this
+[1:06:28] model. Just got to find what where its
+[1:06:31] sweet spots are.
+[1:06:36] Majority of the trades comes from D1.
+[1:06:38] View what happened once.
+[1:06:45] Okay. Would be nice. All right,
+[1:06:46] everyone. Good luck. Ciao. See you guys
+[1:06:48] in 1 hour if you're going to join. I'm
+[1:06:50] here on Chart Fanatics live.
+[1:06:52] And I will trade this model there if I
+[1:06:54] see it present itself today.
+[1:06:56] Okay, take care everyone. Bye-bye.

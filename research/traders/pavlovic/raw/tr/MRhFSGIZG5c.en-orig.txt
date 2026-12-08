@@ -1,0 +1,46 @@
+[00:00] What is the volume profile? Let's break
+[00:01] it down. The volume profile is what we
+[00:03] see right here. Quite simply, it shows
+[00:05] you the amount of volume on each price
+[00:08] level, the amount of trades taken on
+[00:11] each price level. Not a lot of trades
+[00:13] were taken here, a lot of trades were
+[00:15] taken here, and once again, not a lot of
+[00:18] trades were taken here. And that's
+[00:19] pretty much it. Now, how is it built up?
+[00:22] Because we have other stuff. We have
+[00:23] this line here, we have this one as
+[00:25] well, and lastly, this one, which then
+[00:27] creates this area in the middle, which
+[00:30] is called the value area. And this line
+[00:32] is called the value area high, POC, and
+[00:35] value area low. Now, let's look at the
+[00:36] logic behind them. So, they are based on
+[00:39] something called the Gaussian
+[00:40] distribution, the normal distribution.
+[00:42] And this is what it shows. Let's take
+[00:44] the height of male people in Sweden. I'm
+[00:47] from Sweden, so let's just go with that.
+[00:49] We do not have a lot of male people that
+[00:51] are 150 cm, but we do have a lot of
+[00:54] people that are
+[00:55] between 170 to 185 cm. And we do not
+[00:59] have a lot of people that are basically
+[01:02] trees, 200 cm. Now we have a
+[01:04] distribution of the male population and
+[01:07] their heights. And if we take 68% which
+[01:10] is what the Gaussian distribution uses
+[01:13] mark it out, we have now identified
+[01:15] where the concentration is, where the
+[01:17] most amount of people are located in
+[01:20] this distribution. And say we want to go
+[01:21] a step even deeper, what height does the
+[01:24] most amount of people have? Let's just
+[01:26] say 180 cm. Okay? And then we can mark
+[01:29] it out like this. Watch the magic. Take
+[01:31] all of this, flip it.
+[01:34] You see? This is how the volume profile
+[01:36] is built. And instead of height, and see
+[01:38] it like trades, which equals volume.
+[01:42] That's literally how the volume profile
+[01:44] is built, the logic behind it.

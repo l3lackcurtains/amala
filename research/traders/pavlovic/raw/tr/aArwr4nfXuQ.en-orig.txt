@@ -1,0 +1,159 @@
+[00:00] I'm going to show you guys what I have
+[00:01] learned from this course. It's a
+[00:03] orderflow course by Andrea Chimi.
+[00:05] Basically, you get everything you need
+[00:07] to know for the fundamentals of
+[00:08] orderflow. Okay, let's go. Four things.
+[00:11] Let's start with IVB. Maybe some of you
+[00:13] guys know it as IB, initial balance.
+[00:16] Fabio and Andrea had created something
+[00:18] called IVB. So, it includes volume also,
+[00:21] but essentially the same thing. And this
+[00:23] is how it works. So, Mark Topz at 9:30,
+[00:26] you wait 15 minutes, then you just mark
+[00:29] out the range. So the high and the low.
+[00:31] If we break the low, you take a short.
+[00:33] If we break the high, you take a long.
+[00:35] That's it. And this model is already
+[00:37] famous and statistically it's it's a
+[00:40] profitable model. However, you will
+[00:42] learn how you can boost it with RTH gap
+[00:45] fill model. And according to statistics,
+[00:47] this model has 70% of meeting
+[00:50] trajectory. Then we have RTH gap. And
+[00:53] this is how it works. Yesterday market
+[00:55] closed at this price. If we open up at
+[00:58] this price then there is a 68% chance
+[01:02] that we will come up and fill this gap.
+[01:04] And this is also according to
+[01:06] statistics. Bear in mind you have to
+[01:08] have regular trading hours activated.
+[01:11] Now take these two models and look at it
+[01:14] this way. Say that yesterday market
+[01:16] closed at this price. Next day we open
+[01:18] up here and after 15 minutes after
+[01:22] market opens initial balance gets
+[01:24] printed. And now that you know that
+[01:26] there's a 68% chance that we will fill
+[01:29] this gap and say that also initial
+[01:32] balance gets activated that has a 70%
+[01:35] chance of meeting its trajectory and
+[01:37] it's in the direction of the gap
+[01:38] according to statistics you have a high
+[01:40] chance of winning. That's it. Now this
+[01:42] is something that Andrea showed us in
+[01:44] his course. And for us that doesn't
+[01:46] trade this way. Look at this. Say that
+[01:48] price close in the same level up here.
+[01:50] Say the market opens up here, comes
+[01:54] down, rejects of this value area high.
+[01:56] If we then trade higher, then this can
+[01:59] be our aim. So we can aim to fill the
+[02:01] gap basically. And not only that, say
+[02:04] that the initial balance gets formed
+[02:07] here. Then we break above and activate
+[02:09] it as well. And we even have that as a
+[02:11] confluence. So we have three things.
+[02:13] Rejection of a value area high or value
+[02:16] area low, doesn't matter. Initial
+[02:17] balance activated. and also the gap
+[02:20] fill. So we got several conferences in
+[02:22] our trade. Basically all I'm trying to
+[02:24] say is this is how you can boost your
+[02:26] win rate statistically. All right. Now
+[02:28] to the other thing ATR according to
+[02:31] statistics the average true range of the
+[02:34] day which is what ATR stand for average
+[02:37] true range
+[02:39] it is around 1%. So if NASDAQ opens up
+[02:42] like this basically where we are ranging
+[02:45] and we only have a range of like 0.3%
+[02:48] then what you can expect later on the
+[02:50] day that we will get a move that we
+[02:53] fulfill this and make it 1%. In other
+[02:57] words you can anticipate what will
+[02:59] happen throughout the day depending on
+[03:01] what we have already done. So if the day
+[03:03] has started by making a move, say we
+[03:05] make a move from the start of the market
+[03:07] open and you see that the average true
+[03:09] range is around 1% already. Well then
+[03:13] what you can expect is that we will chop
+[03:16] instead for the later session. And
+[03:18] that's it. Lastly, daily auction
+[03:20] profiles. So Andrea showed us four daily
+[03:24] auction profiles. Basically how the day
+[03:26] might end up. So these are the four.
+[03:29] trend into a ranging day, range to a
+[03:31] trend, V day which is a basically a
+[03:33] reversal day, consolidation day. And now
+[03:36] I want you to use the thing that we
+[03:37] talked before about so ATR for example
+[03:40] if you look at the first day. So say we
+[03:42] are here at the day. So ignore
+[03:43] everything that's happened here around
+[03:45] here. We have 0.9 in ATR. Use the logic
+[03:48] of the ATR to then understand that maybe
+[03:51] that there's a huge chance that we will
+[03:53] now start to transition into a ranging
+[03:56] day. Maybe it's not the best to take a
+[03:58] monumentum trade here. So in this case,
+[04:00] if you have a ranging trading model, you
+[04:03] can start preparing and planning for
+[04:05] that. In this example, on a range to a
+[04:07] trending day, maybe we start the day
+[04:09] here and the ATR is 0.3%.
+[04:15] But then around power hour, you can then
+[04:17] anticipate that maybe we will break out
+[04:20] and transition from 0.3 to the 1% that
+[04:23] we talked about before. So basically you
+[04:24] can anticipate a trend. So prepare
+[04:27] yourself with a trending model to trade
+[04:29] it. Then we have the V days. We open up
+[04:31] here. We trade sharply in one direction
+[04:33] and then we reverse and go the other
+[04:35] way. And I'm going to show you something
+[04:36] interesting about these type of days.
+[04:39] This is our previous days profile and
+[04:41] say that we open up here on a Vday. It
+[04:43] opens up by trading fast into one
+[04:45] direction to test the level and then
+[04:47] trade in the other direction. Or maybe
+[04:50] Vday can also mean that we are filling a
+[04:53] gap. So say for example that the price
+[04:56] closed at value area high yesterday and
+[04:59] we open up here market might go for a
+[05:01] RTH gap fill pass down fill it and then
+[05:04] explode up. So there's several ways to
+[05:06] frame it but I hope you understand now
+[05:07] why some days we have V days and lastly
+[05:10] we have consolidation days. So here you
+[05:13] can just fade the high and the low on
+[05:15] these days. But as we said with ATR,
+[05:17] these days can also break out and trend
+[05:19] in a direction to fill that 1% ATR. And
+[05:23] that's it. However, before I leave you
+[05:25] guys, for all my fellow orderflow
+[05:27] traders that use volume profiles, I want
+[05:29] to show you guys something important
+[05:31] that I learned regarding point of
+[05:32] control. So we all know that point of
+[05:34] control is the highest level where most
+[05:38] volume transacted. So usually it's here
+[05:41] where the most volume was transacted.
+[05:44] This is what I got to learn. Say that
+[05:46] the day looks like this. A day looks
+[05:49] like this. Then you have two point of
+[05:52] controls, not one. Because maybe this
+[05:55] zone had say 1,000 in volume and this
+[05:59] zone had 980
+[06:03] in volume. Then I want you to think
+[06:04] about it like this because I know
+[06:06] there's models that say you take a trade
+[06:08] in the direction to the point of control
+[06:10] because that's where fair value is. But
+[06:12] fair value is also here. And if you know
+[06:14] that fair value acts like a magnet in
+[06:17] this case we actually have two magnets
+[06:19] basically. We have two places to aim.
+[06:21] Yeah, that's it. All right. Bye.

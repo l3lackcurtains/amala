@@ -1,0 +1,78 @@
+[00:00] This is how to get your daily bias using
+[00:02] volume profiles. Super simple. You want
+[00:04] to look at our day session only, so New
+[00:06] York session, and you only want to look
+[00:07] at a 2-day lag window. Meaning, if this
+[00:10] is Monday and this is Tuesday, for
+[00:13] Wednesday, I want to look at what
+[00:15] happened on Tuesday compared to Monday
+[00:17] to determine what my bias will be for
+[00:19] Wednesday. So, what you want to pay
+[00:20] attention to is where is value going?
+[00:23] Where is the volume going in a sense?
+[00:25] Value is these blue areas. You see that
+[00:28] price is going higher, meaning the
+[00:30] volume is rising more and more, then
+[00:32] that just means that they are willing to
+[00:34] trade higher prices every day. So, if
+[00:37] value is shifting higher, we're bullish.
+[00:39] If value is shifting lower, we are
+[00:40] bearish. For example, as you see, we are
+[00:42] going higher and higher, meaning we are
+[00:45] bullish. You just keep tracking going
+[00:47] higher, higher, higher, then we shift
+[00:50] lower. Does this mean it's time to sell?
+[00:52] No, you got to pay attention to the
+[00:54] long-term auction, and you can use the
+[00:55] composition profile to help you with
+[00:57] that. This can just mean it's a
+[00:58] correction. It can be a pullback. And
+[01:00] also keep in mind, some days we just we
+[01:02] overlap each other. That just means we
+[01:04] found value and we are balanced. And on
+[01:06] days like that, you can merge these
+[01:08] profiles, and you can still look for
+[01:10] longs in value area low. Why? Because
+[01:12] the long-term auction is bullish. Just
+[01:13] look at price. Every time we reach value
+[01:15] area low, we reacted. And then just
+[01:17] continue using that logic. Now, if you
+[01:18] look at the right side, this is what we
+[01:20] call a composition profile. It's pretty
+[01:22] much just a big volume profile that
+[01:24] expands for 3 months, so you get 3
+[01:26] months of data. Use this profile exactly
+[01:29] like you use a normal volume profile. In
+[01:31] value area high, you want to look for
+[01:33] sells. In value area low, you want to
+[01:35] look for longs. And this is your
+[01:37] long-term auction in a sense. This is
+[01:39] what you can track the daily profiles
+[01:42] towards. So, for example, if we have the
+[01:43] daily volume profile shifting higher,
+[01:45] okay, we are bullish. Keep attention to
+[01:47] the composition profile. If we are up in
+[01:50] value area high, where we can expect
+[01:52] maybe some sellers stepping in. If we
+[01:54] reach up here, and then you see a shift
+[01:56] lower, then you can start looking for
+[01:58] cells because it means that we reach
+[02:00] value area high on the composition
+[02:01] profile where sellers might enter. And
+[02:03] the daily volume profile confirm it by
+[02:06] shifting value lower. If I take you
+[02:08] back, say we're shifting higher, so we
+[02:10] are bullish. And then, in in the middle
+[02:13] of the auction, we shift lower. Does
+[02:14] this mean we are bearish? Not for sure.
+[02:16] This can just mean we have a correction.
+[02:18] I would trust more a shift lower if it
+[02:21] happened in value area high rather than
+[02:23] in the middle of the composition volume
+[02:25] profile. In this situation, that's when
+[02:27] I would flip my bias to become long-term
+[02:30] more bearish. So, in other words,
+[02:32] composition profile, long-term. Daily
+[02:34] volume profile, short-term. So, that's
+[02:36] how you get your bias using volume
+[02:38] profiles.

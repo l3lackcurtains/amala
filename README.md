@@ -1,7 +1,7 @@
 # Amala
 
 Workspace for **Amala** — a study dashboard of prop-firm traders' playbooks (Denny, D-Money,
-Lucas, Zarb, Daniel Holmes, FitMomTrader, Yush, TMade Alex, Faiz SMC), built from their public blogs and YouTube channels.
+Lucas, Zarb, Daniel Holmes, FitMomTrader, Yush, TMade Alex, Faiz SMC, Pavlovic), built from their public blogs and YouTube channels.
 
 ## Layout
 

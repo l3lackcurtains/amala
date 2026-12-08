@@ -1,0 +1,254 @@
+[00:00] Bootcamp, day one. So, these are the
+[00:03] topics that we will be answering today,
+[00:05] which is what Fabio went through on the
+[00:08] bootcamp. So, what moves the market,
+[00:10] what is the nature of the market, how to
+[00:12] know in premarket how the day might play
+[00:14] out, and how to map the market
+[00:17] throughout the day.
+[00:18] Okay, let's go.
+[00:20] So, first question, what moves the
+[00:22] market? These three moves the market.
+[00:25] So, we have order flow pressure,
+[00:26] fundamental reason, and option pressure.
+[00:30] So, based on these three, we know that
+[00:32] the big players are moving the market,
+[00:34] and how can we see what they're doing?
+[00:36] Simple, through the immediate order flow
+[00:39] print, which is big trade, and this is
+[00:41] it. These are the big trades.
+[00:44] So, in short, they are not hunting your
+[00:46] stop loss. Retailers are like 3 to 6% of
+[00:50] the whole market, while the big players
+[00:52] are 95% of the market. So, nobody's
+[00:54] hunting your stop loss. Yeah, that's it.
+[00:57] Okay, next topic, what is the nature of
+[00:58] the market? AMT. If you don't know what
+[01:00] AMT is, I've done a video about it
+[01:02] before. Here it is, you can watch it on
+[01:04] my YouTube channel, and there I go more
+[01:06] in-depth into it, but in short, AMT is
+[01:09] that market is an auction. Either we are
+[01:11] balanced or we are imbalanced. That's
+[01:13] when we move out of fair value. But, go
+[01:16] check out that video to learn more about
+[01:17] it. If you already know, then just keep
+[01:20] watching. So, when we transition from a
+[01:22] balance into a imbalanced market,
+[01:24] usually it's because of news or order
+[01:27] flow pressure. So, if the pressure from
+[01:29] the big players is long, then eventually
+[01:32] we will break out of the balanced area
+[01:34] and enter an imbalanced market. But,
+[01:36] these two are usually the reasons. We
+[01:38] all know that in a balanced area, we
+[01:40] have something called point of control.
+[01:42] Now, when price is in a balanced area,
+[01:45] and it's chopping up and down, so we are
+[01:47] ranging, that point of control will act
+[01:49] like a magnet. So, when we reach the
+[01:51] lows, we'll then gravitate to the
+[01:53] middle, vice versa at the top,
+[01:56] if we are balanced, however, say that
+[01:59] price now
+[02:01] goes into an imbalance market and finds
+[02:03] balance up here instead.
+[02:05] When we leave this balanced area,
+[02:08] this point of control that previously
+[02:10] was a magnet will now become a rejector.
+[02:13] So, previously the POC was a magnet and
+[02:15] now it's become a rejector. Why? Because
+[02:19] all of these aggressive participators
+[02:23] that pushed the price above the value
+[02:25] area will now defend
+[02:27] this previous POC zone.
+[02:31] So, if price then comes back,
+[02:35] you can expect it to reject from here
+[02:38] and continue up.
+[02:40] And this is a swing model that Bobby
+[02:42] actually uses.
+[02:43] So, in short, all those previous
+[02:45] aggressive plays that pushed the price
+[02:47] up will now defend the previous POC.
+[02:51] Okay, next thing. What's the difference
+[02:53] between a high volume node and a low
+[02:54] volume node and how do they work? So, in
+[02:57] short, a high volume node is where there
+[03:00] there was high volume on that level. So,
+[03:03] it was efficient distribution, meaning
+[03:05] the market had time to take a lot of
+[03:08] trades there and it was distributed
+[03:10] efficient. A low volume node, however,
+[03:12] was where there was low volume and where
+[03:14] market didn't have time to distribute
+[03:16] efficiently. So, so for example, so this
+[03:19] is a high
+[03:20] and this is a low volume node.
+[03:22] Essentially, what this means is this.
+[03:25] Price had time to take a lot of trades
+[03:27] and it chopped.
+[03:28] And here it exploded right through
+[03:31] and came back here and chopped. So, we
+[03:32] didn't have much time here. The market
+[03:35] didn't have time to take a lot of trades
+[03:36] here. So, it didn't distribute so
+[03:38] efficiently. And then we leave behind a
+[03:40] low volume node. Whilst in the area that
+[03:42] we spent a lot of time, market had time
+[03:44] to take a lot of trades and we
+[03:47] distributed distributed efficiently and
+[03:49] therefore there are high volume nodes.
+[03:51] So, what's the point with this? These
+[03:53] low volume nodes usually
+[03:55] gets rebalanced cuz market comes up and
+[03:58] has to finish the job for it maybe
+[03:59] continues. That's the first thing. The
+[04:01] second thing is high volume node
+[04:04] is a high protection zone.
+[04:07] So, what I'm trying to say is price
+[04:10] usually stops in them. Whereas in a low
+[04:12] volume node, it's a low protection zone,
+[04:14] meaning price usually goes fast through
+[04:17] them. I'll say it like this. We are
+[04:19] chopping, ranging. Then, when we break
+[04:22] below, we move fast through them. And
+[04:24] where will we stop? Well, most likely on
+[04:26] a high volume node where we chop again.
+[04:28] So, that's the key difference. Okay.
+[04:31] Now, on to the next thing. How to know
+[04:32] in pre-market how the day might play
+[04:35] out.
+[04:35] So, the thing you can do to build a
+[04:37] scenario for today is to use data from
+[04:39] London session and previous day's
+[04:42] profile. For example,
+[04:44] if this was previous day profile and we
+[04:46] are here for example now, use a volume
+[04:49] profile and plot out London's profile.
+[04:52] And with this, you then have
+[04:55] your pre-market profile here. You also
+[04:57] have previous day profile. Why previous
+[05:00] day's profile is important? Well, it's
+[05:02] important because
+[05:04] if we traded around here yesterday
+[05:08] and today
+[05:09] we open up here,
+[05:11] that means
+[05:12] we have shifted in value,
+[05:14] which means
+[05:16] the auction is long. Pressure is long.
+[05:19] So, you most likely want to be bullish
+[05:21] for today. But, in regards to the
+[05:22] pre-market profile, which is this one,
+[05:24] they look differently every day. They
+[05:26] can look like this.
+[05:28] I made a video about it before. You can
+[05:30] watch this video where I go more
+[05:31] in-depth into how you can trade them
+[05:34] and what they mean. But, in short, first
+[05:36] one is a balanced one, meaning you want
+[05:38] to fade the lows, fade the highs, and
+[05:41] then basically and play the range. And
+[05:43] the lows and highs is value area high,
+[05:46] value area low. And we have the P-shaped
+[05:48] one where the pressure is up, meaning on
+[05:50] market open we can anticipate that
+[05:52] breakout and continue because the
+[05:54] pressure is long. And vice versa for the
+[05:57] V-shaped one, so the pressure is to go
+[05:59] short.
+[06:00] Now, Fabio did go a little more into a
+[06:02] balanced one because it was showing the
+[06:03] example on this type of day. So, for
+[06:06] pre-market he also marked out the delta
+[06:08] levels on the left side. And these
+[06:10] levels are usually known as
+[06:13] last line of defense,
+[06:15] which means that if we come up to these
+[06:17] levels,
+[06:19] you can look for an amazing short back
+[06:21] to the point of control, or say that we
+[06:23] move down and accept price below this
+[06:27] last line of defense, and then you see
+[06:29] aggressive sellers entering the market.
+[06:32] So, what you can expect then is a trend
+[06:35] following day. Basically, we will
+[06:37] squeeze down. We will go lower.
+[06:39] And one more thing I want you to take
+[06:40] from this is this. If we are in a
+[06:42] balanced market, you want to use a
+[06:45] balanced model. That's obvious.
+[06:47] If you are in a balanced market, you
+[06:48] want to use a trending model. So, while
+[06:51] price still is
+[06:54] in this zone,
+[06:55] you want to trade it with a balanced
+[06:57] model. As soon as we break
+[07:00] below the last line of defense with some
+[07:03] aggressive participation here, you want
+[07:05] to swap to a trending model. So, we
+[07:08] market can either be balanced or
+[07:10] imbalanced, and you trade it according
+[07:12] to what we are in. That's it.
+[07:15] And one more last thing, if we break
+[07:17] below this last line of defense, if they
+[07:20] were support before, they will now turn
+[07:22] into resistance.
+[07:24] For a summary of this, as long as we
+[07:26] don't break the last line of defense,
+[07:28] use a balanced trading model. When we
+[07:30] accept above with aggression, you swap
+[07:32] to a trending model. Last thing, how to
+[07:34] map the market throughout the day. So,
+[07:36] we got two ways. First way is the easy
+[07:39] way, so you can use a full day profile.
+[07:41] So, when the market trades, you just
+[07:43] extend your profile throughout the whole
+[07:45] day. Then you have the value area low,
+[07:47] value area high. If we are here, you are
+[07:50] in discount, you can wait till we accept
+[07:52] price back into value, look for
+[07:55] aggressive participation here,
+[07:57] and aim to
+[07:59] point of control. Just use the whole
+[08:00] day's developing profile. Second way is
+[08:03] like this. Say that the price is
+[08:05] developing throughout the day.
+[08:07] And you identify zones that are
+[08:10] consolidations, for example. Then you
+[08:12] can plot these profiles. You're plotting
+[08:15] profiles on zones and swings instead of
+[08:18] the whole day. Here, for example, you
+[08:19] might plot the swing
+[08:22] this low to this high, so this swing.
+[08:24] You plot the profile.
+[08:26] You get something like this.
+[08:28] Then you know that everything below here
+[08:29] is discount.
+[08:31] And you also know that since we accepted
+[08:33] price above this balance area, then you
+[08:36] can also plot the point of control. And
+[08:38] if you remember what we said before
+[08:39] about the POC, you are in a balance
+[08:41] area, the POC acts like a magnet.
+[08:44] However, when we break out of it, it
+[08:47] then becomes a rejector. So,
+[08:49] you then get a zone here.
+[08:51] And this is something he showed us using
+[08:53] the range charts on and he used 80 on
+[08:57] the range charts. So, it was not the
+[08:59] normal time frame chart on the 1-minute.
+[09:01] And one more thing that he showed us,
+[09:03] which is quite interesting, is he also,
+[09:05] in this case, plotted the most
+[09:07] aggressive level, the delta level from
+[09:09] the buyers, for example, in this case,
+[09:11] the sniper level, that he calls it. Then
+[09:13] you can wait for price to come down
+[09:15] here, test it, and if you found
+[09:17] aggressive buyers here,
+[09:18] then you can take a trade, stop loss
+[09:21] below, and aim higher. And this was
+[09:23] everything that we got to learn from the
+[09:25] first day on the boot camp. See you on
+[09:27] the next one.

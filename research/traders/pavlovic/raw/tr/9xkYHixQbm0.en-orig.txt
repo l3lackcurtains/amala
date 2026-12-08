@@ -1,0 +1,253 @@
+[00:00] Boot camp day six. So for this video
+[00:02] these are the topics. We got trap
+[00:04] players. We got best effort algo fabio
+[00:06] model. Best ways to use that algo model.
+[00:09] Same setup different win rate momentum
+[00:12] model the updated one. Balance area into
+[00:15] breakout timing plus entry. And lastly
+[00:18] reload versus rejection level on trapped
+[00:21] particip. All right let's start. In
+[00:23] short trap participants equals rejection
+[00:26] zone. Trapped aggression also equals
+[00:29] rejection zone. So for example, we got
+[00:31] some buyers that want to push up the
+[00:33] price above this high. So we see them
+[00:35] entering aggressively. However, no
+[00:37] results and instead
+[00:40] we push lower. So these buyers are
+[00:42] trapped. So if price comes back up here,
+[00:45] well, expect a rejection. This also is
+[00:48] true when it comes to trapped aggression
+[00:50] because sometimes say the buyers want to
+[00:52] breach this top and we don't see any big
+[00:54] aggression here. However, on the delta
+[00:57] profile, we can see a huge buy
+[00:59] aggression up here. This zone also
+[01:01] becomes a rejection zone. Here's an
+[01:03] example. Take this high. Buyers want to
+[01:05] breach this high. We push above, we see
+[01:08] aggressive buyers trying to push the
+[01:10] price, but we close below. So, failed
+[01:12] auction. Okay? If we revisit this zone,
+[01:14] it will act like a rejection zone, which
+[01:16] is exactly what happened also here.
+[01:18] However, sometimes it doesn't plot a big
+[01:21] order here like it did this time.
+[01:23] Sometimes it just shows aggression on
+[01:25] the on the delta profile. So if we just
+[01:28] exclude this big order and the idea is
+[01:30] exactly the same. If we come back to
+[01:32] this zone, high chance that we will
+[01:33] reject from here. So that's the thing I
+[01:35] want you to take from this same idea
+[01:37] different way to spot it. Moving on,
+[01:40] next thing we got the best effort algo.
+[01:42] So Fabio's model that he created and
+[01:45] here is his model. And as you can see
+[01:46] here, it plots you ideal entry points
+[01:49] and it uses a 40 range chart and it's
+[01:51] pretty accurate every time we come back.
+[01:54] Here we got the trade win. No trade
+[01:57] here. Here you got another trade. That's
+[01:59] a win. Obviously, you got to align it
+[02:00] with your bias and relevant zones and so
+[02:03] on. I'm going to do my best to try to
+[02:05] explain it. First of all, we use range
+[02:07] charts and not regular candlesticks. The
+[02:09] reason for that is that range chart is
+[02:11] fixed results whilst candlesticks are
+[02:14] not. A range chart can only go say 40
+[02:16] ticks whilst a candlestick can go can go
+[02:19] from 50 to 100 to I don't know 200. So
+[02:25] you see the difference. These guys vary
+[02:27] a lot. This only shows 40. With fixed
+[02:31] results you can analyze the effort. You
+[02:33] can analyze the area where market
+[02:35] participants found interesting or where
+[02:38] they enter aggressively. And you can
+[02:40] last you can also analyze where price
+[02:42] moved super quickly and by saw you can
+[02:45] get an edge and the timing of the
+[02:47] market. So this algorith seems to work
+[02:50] on the path of least resistance. This is
+[02:53] how I understood it. It doesn't mean
+[02:55] it's correct. So I think it works like
+[02:57] this. Since the range is fixed, he said
+[03:00] with this you can analyze the effort and
+[03:02] the aggression from participants by
+[03:04] looking at how fast price moves in an
+[03:07] area. So I assume that when we get a
+[03:10] fast move, maybe this algo has a
+[03:12] parameter of when it prints say, so if
+[03:14] it prints within like 3 seconds, five
+[03:17] candles, it shows speed. Then what it
+[03:19] plots out is the area where the speed
+[03:22] began, which is where we might time the
+[03:24] market and take a trade. This is what I
+[03:27] think it does. I don't fully know. I
+[03:29] feel like that makes sense since if it's
+[03:31] going up like one candle, two candles,
+[03:35] three candles and all of these took like
+[03:37] say this one took like 30 seconds, this
+[03:40] one took like 40 seconds and from out of
+[03:43] nowhere four candles like this in under
+[03:46] 3 seconds. Then maybe the algorithm
+[03:48] register this and then plot the area
+[03:51] because this was an interesting zone
+[03:53] where participants were aggressive. It
+[03:55] went fast. Yeah. And that's my
+[03:57] interpretation of this. Now how can you
+[03:59] use it? This can be used for the timing
+[04:02] part. So if you seen my previous video,
+[04:04] you know that we need a bias. So say for
+[04:06] example that we are bullish
+[04:08] and price is up here. Okay, let's mark
+[04:11] out value area low. So now we have our
+[04:13] bias and we have our zone. So if price
+[04:16] comes down here, then when this model
+[04:18] prints here, there's your timing.
+[04:22] That's how it can help you. It can help
+[04:24] you time your entries in your zones. And
+[04:27] I'm going to use it that way actually
+[04:29] because I've looked at it throughout
+[04:30] some trading days and it's actually
+[04:33] pretty accurate. Like it's it's really
+[04:35] good. And also say that we miss our
+[04:37] entry. Say if this was the original
+[04:38] entry point in our zone and we miss it.
+[04:41] Well, it will plot other zones along the
+[04:44] way where you can enter. So this even
+[04:47] works like a trend model. So it's got
+[04:49] multiple functions. I'm going to use it
+[04:50] for those two reasons. So either for
+[04:53] entering on my zone or for taking a
+[04:56] trend model. Next part, same setup,
+[04:58] different win rate. This should be quite
+[05:00] obvious now, but we have a profile. Try
+[05:02] to take trades in this zone and in this
+[05:05] zone. So in the external parts of the
+[05:08] profile, don't try to take trades in the
+[05:10] middle. You will just lose and get
+[05:11] chopped out. Even though you have the
+[05:14] same setup, say you have a setup here.
+[05:16] You want to take a trade up in value
+[05:18] area high. This is the setup. Maybe say
+[05:21] that the model that we just saw prints
+[05:23] an entry here. This will have higher
+[05:26] chance of winning than if you take the
+[05:28] same setup. Say that if it prints here
+[05:30] for example.
+[05:33] Obviously this one will have higher win
+[05:35] rate than the one here. But even though
+[05:36] they are the same setups because now we
+[05:38] are at point of control and it's a high
+[05:40] chance that instead of it doing
+[05:42] something like this, it will do
+[05:43] something like this. So say that we
+[05:45] print it, say that the model prints out,
+[05:47] it will do something like this and then
+[05:48] go. So we just flick you out in these
+[05:51] zones. Less chance of getting flicked
+[05:53] out. Try to take your trades on the
+[05:55] outer parts. That's less noise and
+[05:57] higher win rate. Next thing momentum
+[06:00] model updated. So if you watch my
+[06:02] previous video, I show you guys a
+[06:04] momentum model. Now I have some rules
+[06:06] and fixed conditions that has to be
+[06:08] fulfilled before you even take that
+[06:10] trade. I'm going to draw it and I'm
+[06:11] going to show you in the charts. So say
+[06:13] that we break out, we come up here, we
+[06:15] break retest and now we start to
+[06:17] momentum lower. Okay, this is the
+[06:19] candle. The rule is this. You need to
+[06:21] have buyers on the top and sellers in
+[06:24] the body. So the candle cannot close up
+[06:27] here because in that case both sides are
+[06:29] losing. No, it has to close below. It
+[06:32] has to close below the sell aggression.
+[06:34] Then you can enter directly or on the
+[06:36] retracement back into the body. So as
+[06:39] soon as we trade into the body, you can
+[06:40] take a trade stop loss above and then
+[06:42] aim one to one. And that's the other
+[06:44] thing. It's quite a bad riskreward, but
+[06:47] the win rate is around 75%. That's
+[06:49] according to Sabio. So, when you enter,
+[06:51] you can put a stop loss up here and a
+[06:54] one to one. If it reaches your one to
+[06:56] one, you can put it to break even and
+[06:58] then let it ride because momentum plays,
+[07:00] they go super fast. And here's an
+[07:02] example in the chart. So, here we have
+[07:04] our momentum that's clearly pushing
+[07:06] lower. What did we need? We need sellers
+[07:09] and we need buyers. Here we clearly have
+[07:11] some buyers and some sellers. And then
+[07:13] the candle has to close below the
+[07:15] sellers. It does as soon as it trades
+[07:18] back into the body. Take a trade. You
+[07:21] can put stop- loss here. Here it's up to
+[07:23] you how much you want to risk. Moving
+[07:24] on. Now we got balance area into
+[07:26] breakout timing plus entry. The thing I
+[07:29] got to learn from here is when should we
+[07:31] expect the acceleration or the breakout
+[07:33] to happen from a balanced area. In
+[07:35] short, you want to look for behavior
+[07:37] change. So when the tape goes faster and
+[07:40] the market basically moves faster and
+[07:43] when we close below a value area low or
+[07:46] value area high. So for example this is
+[07:48] the zone that buyers protected. So what
+[07:50] I understood is this. So as soon as we
+[07:53] see that price comes here in a more
+[07:56] aggressive way. So meaning the candles
+[07:58] are going faster. You can you can sense
+[08:00] a change in the behavior of the candles.
+[08:02] That's your first hint. The other thing
+[08:04] that pretty much confirms the breakout
+[08:07] is when we close below the value area
+[08:09] low. For example, here when we close
+[08:11] here, then we got the explosion and the
+[08:13] displacement of the move. Now, I'm going
+[08:15] to show you something that's super
+[08:17] interesting. So, if we now break below
+[08:18] this value area low, buyers may
+[08:20] sometimes try to push above the breakout
+[08:24] candle and say that they manage to do
+[08:26] it, but then close back in, flicks above
+[08:30] this high, and then closes around here.
+[08:32] Then what that shows is that we have a
+[08:34] failed auction because that means that
+[08:36] passive participant sellers have
+[08:38] absorbed all of those buyers and you can
+[08:41] take a trade stop loss above and aim
+[08:43] lower. So on the breakout watch if
+[08:45] buyers attempt to push it up. If they do
+[08:49] and they trade above the breakout candle
+[08:52] and then they fail to close above it
+[08:55] that's a failed auction. That's even
+[08:56] more hints that we are going to explode
+[08:58] lower. All right, last thing. Reload
+[09:01] versus rejection level on trapped
+[09:03] participant. Here we have the
+[09:04] acceleration point. So we when sellers
+[09:06] maybe try to push the price lower, they
+[09:08] had a lot of aggression but they failed.
+[09:10] Okay. And then we go back. What he said
+[09:13] quite often is that these zones become a
+[09:15] rejection zone because we have trapped
+[09:17] sellers here. However, when price comes
+[09:19] back here, manage to break below it,
+[09:21] then it becomes a reload level. And also
+[09:24] on the same time, when we come back
+[09:26] here, it will act as a rejection zone
+[09:28] because buyers will step in here where
+[09:30] trap sellers were. The crucial
+[09:32] difference is if we break below it, then
+[09:34] it becomes a reload zone. If we just
+[09:36] come here, it will first act as a
+[09:38] rejection zone. All right, guys, that's
+[09:40] it. See you in the next one. and see.

@@ -1,0 +1,58 @@
+[00:00] I'm going to show you guys what I've
+[00:01] learned so far in Fabio's mentorship.
+[00:04] This is how he does his premarket. First
+[00:05] of all, he marks up the dealing range
+[00:08] for the day up until New York open. Now,
+[00:10] we can turn off the price and as you can
+[00:12] see we have a balanced premarket
+[00:14] profile. This means that 70% of the
+[00:17] transaction, the volume, is in the
+[00:19] middle. And what can we expect then?
+[00:21] Well, we can expect sellers to step in
+[00:24] at the value area high
+[00:26] and buyers to step in at the value area
+[00:28] low. So, let's plot them out. Now, after
+[00:30] we have plotted the volume profile and
+[00:33] the dealing range
+[00:34] and and also the value area high and
+[00:37] low,
+[00:38] we now want to plot out the delta levels
+[00:41] where most aggressive participation were
+[00:44] present. So, let's start with the
+[00:46] buyers. We look at the buyers, we can
+[00:49] see that most aggressive participation
+[00:53] outside the value area was here.
+[00:56] And most aggressive level for the
+[00:58] sellers were up here.
+[01:01] All right, that's it. You don't need
+[01:03] anything more. Let's turn on the price.
+[01:05] If we look at the market open, what
+[01:06] happened? So, market pushed up price.
+[01:10] Sellers started to enter. As you can
+[01:12] see, we got some aggressive buyers here
+[01:14] that got absorbed.
+[01:16] Market pushed down, retested that level,
+[01:19] so value area high, also where we
+[01:21] anticipate the sellers would step in.
+[01:23] Market pushed down and reached the value
+[01:25] area low. And one important thing in
+[01:27] regards to the delta level that we
+[01:29] plotted out here, this is also called
+[01:31] the last line of defense. So, something
+[01:33] Fabio said was that if we found
+[01:36] aggressive sellers below the last line
+[01:39] of defense for buyers, you can expect a
+[01:41] squeeze. Which is exactly what happened.
+[01:43] So, we got a squeeze. But yeah, I'm not
+[01:45] going to go more into it because I still
+[01:47] have more to learn and I'm not going to
+[01:48] say I'm perfect at his craft or anything
+[01:50] like that. I'm just learning and I
+[01:52] thought I'd share just some stuff that I
+[01:54] learned so far from his mentorship. More
+[01:56] will come and I will try to do my best
+[01:57] to share more and more the more
+[01:59] confident I get in the stuff I get to
+[02:01] learn. For now, I guess this is one of
+[02:04] the things you guys can take. All right,
+[02:06] then that's it. See you.

@@ -1,0 +1,28 @@
+[00:00] This is how to plot the volume profile.
+[00:02] Really simple. Plot the swings. Don't
+[00:04] make it more difficult than that. For
+[00:06] example, this high to this low, you plot
+[00:08] that swing. So, it looks like this
+[00:11] because now you have information about
+[00:13] this whole swing. Because if you want to
+[00:15] take a sell, you want to know where on
+[00:18] this swing is the best place to take the
+[00:20] short. And also, something we have on
+[00:22] the image here is that you can extend it
+[00:23] to the right, which is a really good
+[00:25] tool. I use it all the time. So, I take
+[00:27] it from the high to the low and then I
+[00:29] extend it to the right. Because then
+[00:30] every time we get new information coming
+[00:32] in, new price, it will automatically
+[00:34] update and showcase it. All right, say
+[00:36] we want to take a sell in value area
+[00:38] high. I would like to take a short from
+[00:40] this sell data level, so we can wait for
+[00:42] retracement back up to it. Okay, we have
+[00:45] a tap in. We can try our short there.
+[00:47] Stop loss above the high and you can aim
+[00:49] for the low.
+[00:54] So, that's pretty much how you can plot
+[00:56] the volume profile and how you also can
+[00:58] execute some ideas of it.

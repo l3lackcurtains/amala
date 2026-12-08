@@ -1,0 +1,59 @@
+[00:00] This is how to trade using CVD
+[00:02] divergence. First of all, what is CVD?
+[00:05] It's cumulative volume delta and it's
+[00:07] pretty much just how much big players
+[00:10] are putting their foot on the pedal. How
+[00:12] much volume they are putting behind the
+[00:14] move. So, if you see something like
+[00:16] this, a lot of volume is stepping in but
+[00:20] price fails to follow up on this volume
+[00:22] meaning buyers in this case, they
+[00:24] stepped up. They put their foot on the
+[00:26] pedal and try to push price higher. What
+[00:29] did price do? It did not follow through.
+[00:31] How can we see? Well, volume took this
+[00:33] high, price didn't. So, now we got the
+[00:35] CVD divergence and it usually means
+[00:38] sellers are still in control. Buyers are
+[00:39] absorbed, they are exhausted, all of
+[00:41] that fancy stuff. Now, if you pair this
+[00:44] with something like VWAP, yesterday's
+[00:46] value area low, high, you know, where a
+[00:48] place where you want to take a sell
+[00:49] along, then it can be super strong. So,
+[00:52] say we have for example, VWAP coming in
+[00:54] here and you see a CVD divergence at
+[00:57] this level. This can be a really good
+[00:58] sign to take a sell. Now, let me show
+[01:00] you how it looks on the real chart. All
+[01:01] right, say we want to take a sell at
+[01:03] VWAP once we revisit it. Let's look at
+[01:06] CVD at the same time and see if we can
+[01:08] spot a divergence.
+[01:12] Okay.
+[01:13] Now, we're at VWAP where we want to take
+[01:15] a sell but look at price and look at
+[01:17] CVD. Price didn't manage to break above
+[01:20] previous high but what did volume do?
+[01:22] Volume did. What does this mean? Really
+[01:24] simple. Buyers tried to push price
+[01:27] higher so they stepped in a lot in
+[01:29] volume but price didn't follow through.
+[01:32] So, we have a divergence. This usually
+[01:34] means that sellers are still in control.
+[01:35] Price is telling the results, right?
+[01:37] Now, you can use whatever you want for
+[01:39] entry method. I like to do absorption.
+[01:41] So, if we spot an absorption here, we
+[01:43] can try a sell. Okay, we got buyers
+[01:45] stepping in, failing. Let me try a sell.
+[01:47] Top loss above the absorption and we can
+[01:50] aim for where buyers previously had
+[01:52] control.
+[01:58] Nice. Entry here. Take profit was here.
+[02:01] Stop loss was above. And that's pretty
+[02:02] much how you can trade using CVD
+[02:04] divergence. Use this in key areas. Don't
+[02:08] just machine gun your way around the
+[02:09] market using it. Always pair it with
+[02:11] something else. That's it.

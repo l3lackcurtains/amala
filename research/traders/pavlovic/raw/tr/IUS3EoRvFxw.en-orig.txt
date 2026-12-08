@@ -1,0 +1,69 @@
+[00:00] This is how to trade using the Delta
+[00:02] profile. What the level shows is how
+[00:04] much buyers and sellers are stepping in
+[00:06] on a given level. For example, let's
+[00:08] take a price level like 30,200, okay?
+[00:12] So, once price reaches up to this level,
+[00:14] say bum bum bum, three sellers enter in
+[00:17] here. They are selling at this price.
+[00:19] What's going to happen to the Delta?
+[00:21] First of all, the Delta is going to turn
+[00:22] red and it's going to show minus three.
+[00:24] Okay, say now that we have one buyer
+[00:26] that wants to buy at this level. What's
+[00:27] going to happen? First of all, the Delta
+[00:29] is going to show minus two now because
+[00:31] minus three plus one equals minus two,
+[00:34] okay? And the Delta is going to decrease
+[00:36] a little. Then say we have all of these
+[00:39] buyers and just let's just say we have
+[00:40] 10 buyers here. All 10 buyers enter in
+[00:43] here. Okay, minus two plus 10 equals
+[00:46] eight. Great. What's going to happen to
+[00:48] the Delta? Well, first of all, it's
+[00:50] going to flip from being red to being
+[00:51] green. And then it's going to show
+[00:54] eight. That's how the Delta levels works
+[00:56] on the Delta profile. Simple. So, now
+[00:58] you understand the logic. Okay, let's go
+[01:00] through some trading examples. With
+[01:02] everything, you need context, location,
+[01:05] and this tool is used for the
+[01:07] confirmation. That's the last part.
+[01:09] Okay, for this day, say we are bullish.
+[01:12] And we want to buy in value area low,
+[01:14] okay? So, we want to wait for price to
+[01:16] reach down here.
+[01:19] So, we are in value area low now. Here's
+[01:21] the trick that I use in my live trading
+[01:23] every day. I want to see sellers push,
+[01:27] enter aggressively down here. Why?
+[01:30] Because these sellers, if they push here
+[01:32] and say price comes down here, they
+[01:34] enter, we have a lot of sellers
+[01:35] entering, and then price trades above
+[01:37] it. Ultimately, these sellers failed.
+[01:40] And what might they do? Well, they might
+[01:42] cover themselves. When they cover
+[01:44] themselves, they need to buy to cover
+[01:45] themselves. That becomes like the fuel
+[01:47] that sends price higher in our
+[01:49] direction. Okay, back to the chart. So,
+[01:50] we are in value area low.
+[01:52] I want to see sellers step in. I mean a
+[01:54] big chunk of sellers, not a small chunk
+[01:56] like these. These are not so
+[01:58] significant. These sellers are a lot
+[02:01] more significant. These are a big chunk
+[02:03] of them. Look at that. We can see them
+[02:05] entering more and more. Buyers are also
+[02:07] getting respected. Now, this can be a
+[02:09] good sign to try a long. Where do I
+[02:11] place a stop loss? Well, usually I like
+[02:13] to place it below the level where they
+[02:16] failed. So, where they got absorbed. And
+[02:18] we can aim all the way up to value area
+[02:21] and high. Let's play price.
+[02:25] And that's a good trade. So, that's
+[02:26] pretty much how you can trade using the
+[02:28] delta profile. That's all. Ciao.

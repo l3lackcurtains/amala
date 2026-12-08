@@ -1,0 +1,154 @@
+[00:00] Bootcamp day five. Here are the topics
+[00:02] for today. How to time the market using
+[00:04] one of Fabio's tricks, momentum trend
+[00:06] model, reload trend model, filtering
+[00:08] rule, and Delta print into validating
+[00:10] the auction. I'm going to be honest
+[00:11] today, he didn't mention so much stuff
+[00:14] that was new. Instead, today he took all
+[00:16] that we have learned previously and just
+[00:18] show how he trades the market. However,
+[00:20] these are some of the new stuff that I
+[00:22] got to learn today. All right, let's
+[00:24] start. How to time the market using
+[00:26] Fabio's trick.
+[00:27] Okay, and by now you should know this.
+[00:28] So, what do we need? We need a bias, so
+[00:31] we know that we shifted higher. We're
+[00:33] bullish. Then, we want to mark out
+[00:34] important levels. So, for example, this
+[00:37] zone. Value area low. When price comes
+[00:39] into the zone, what we watch? One side
+[00:41] is losing, the other side is winning.
+[00:43] Here we have sellers try to push price
+[00:45] down, and here we got aggressive buyers.
+[00:47] Who is winning? Well, buyers. The candle
+[00:49] closed here. And these sellers are
+[00:51] getting destroyed. You can enter stop
+[00:53] loss right below. And the trade will
+[00:54] look something like this. If you want to
+[00:56] make it simple for you, use that
+[00:57] five-minute model. However, if you want
+[00:59] more information and more specific zone
+[01:02] where to enter, then you can do this.
+[01:04] So, when price comes into our area, this
+[01:06] is the trick he uses. Take the volume
+[01:08] profile and just watch the Delta side,
+[01:10] so on the left side of the profile. Look
+[01:13] at this. From this candle to this one.
+[01:15] Can you see this level? This aggression
+[01:18] now pops up. When you see this, it's a
+[01:20] significant level that where the buyers
+[01:22] stepped in. You can mark it and watch
+[01:24] where price reacted after. So, we got a
+[01:27] touch from it, so a test, and then we
+[01:29] exploded up. Say you didn't want to take
+[01:30] the trade here. Well, then mark the
+[01:32] whole swing to this side, from this low
+[01:34] to this high. And like I showed you
+[01:35] previously, it's the same idea every
+[01:37] time. Look at the Delta profile. Where
+[01:39] is the most significant buy aggression
+[01:41] level? Well, here.
+[01:42] And where does price react perfectly?
+[01:45] Here. These are your sniper levels.
+[01:48] I'm going to show you another example.
+[01:50] So, say that you want to take a short in
+[01:51] this zone. Wait for sellers to show.
+[01:55] Here we can see they stepped in.
+[01:59] Here's the zone. This is our sniper
+[02:01] level.
+[02:02] If you missed it,
+[02:04] watch where price reacted again.
+[02:08] Perfectly take a short here instead. And
+[02:10] we can use this everywhere. Say you want
+[02:12] to take a short in this zone.
+[02:14] Drag the profile and look at the delta
+[02:17] levels.
+[02:19] Boom.
+[02:20] Super clearly. Watch where price reacts
+[02:23] again. Here.
+[02:25] And goes down. But before you just enter
+[02:28] because you see something like this, you
+[02:29] have to see are the sellers getting any
+[02:31] results?
+[02:32] Because say that we see
+[02:35] say that we see something like this.
+[02:37] We see this huge delta level popping up.
+[02:39] But instead of price reacting by going
+[02:42] down,
+[02:44] it just stays stationary or goes up.
+[02:46] Well, then clearly they are getting
+[02:48] absorbed. You shouldn't enter on that.
+[02:49] Instead, what I would have done is wait
+[02:51] for some confirmation by letting see if
+[02:55] they push it down. And then you can take
+[02:57] on the retest the trade. Because
+[03:00] essentially delta is executions. It's
+[03:03] real executions. And these delta are
+[03:05] also validating the auction. So, for
+[03:06] example, when we see this delta and we
+[03:08] see sellers successfully pushing below,
+[03:11] it shows that sellers are controlling
+[03:12] the market because their effort gets
+[03:15] results. As long as we keep below this
+[03:18] level, meaning we we don't
+[03:21] trade higher and higher above this
+[03:23] level, then sellers are in control.
+[03:25] These levels are validating the auction.
+[03:28] And you can do this at reversal point.
+[03:30] You can do this at a swing, for example.
+[03:33] So, if we drag the profile through all
+[03:35] of this, let's just take this.
+[03:37] So, when price comes up to this zone,
+[03:40] now you look at the delta profile again.
+[03:42] In this cluster, we can see that they
+[03:43] are pushing hard. Price comes back up.
+[03:45] Buyers try aggressive to push through,
+[03:47] met by a wall, closes like this. So, we
+[03:50] got set buyers that get destroyed. You
+[03:52] can take an entry here, stop loss above
+[03:54] it.
+[03:55] And the risk is up to you. So, that's
+[03:56] the trick. So, as soon as sellers step
+[03:59] in, we see it on the delta profile by
+[04:01] dragging it. Then we have our level or
+[04:03] sniper level. And when price retests it,
+[04:07] take a trade. That's it. Now you know
+[04:08] how to time the market perfectly
+[04:11] in your zones. Let me also show you a
+[04:14] momentum model and a reload trend model.
+[04:16] It's super easy now. Say that we got a
+[04:17] reversal here and we missed it. Reload
+[04:19] model, take a trade on the retest of
+[04:21] these big trades. And you can also use
+[04:23] the profile,
+[04:25] mark out significant levels. So, for
+[04:27] example, up here. Here's your second
+[04:29] chance. That's the reload model. Second
+[04:31] model, momentum model. As soon as we see
+[04:33] this print, you can take a trade. It can
+[04:34] be a little more risky because we don't
+[04:36] know if sellers will succeed or maybe
+[04:37] get absorbed here. But I guess for for
+[04:40] those who want to risk more and don't
+[04:42] want to miss the move, this is the trade
+[04:44] because as we saw before, these reload
+[04:46] models sometimes they don't get tested.
+[04:49] So, it's all up to you. But you have
+[04:50] several ways to enter.
+[04:52] Directly when it prints or on the retest
+[04:54] of it. And just briefly,
+[04:57] for filtering big trades, if you use the
+[04:59] 5-minute time frame,
+[05:01] use between 60 to 75 contracts.
+[05:04] Essentially, the rule is you don't want
+[05:06] want to have more than three big trades
+[05:08] in one candle. If you do, scale up in
+[05:11] contracts. And essentially, that's it.
+[05:13] So, we we know how to find our bias, how
+[05:15] to mark out important levels, zones.
+[05:19] And now lastly, we went through how to
+[05:20] time it. Hope you enjoy it. See you in
+[05:22] the next one.
+[05:23] See you.

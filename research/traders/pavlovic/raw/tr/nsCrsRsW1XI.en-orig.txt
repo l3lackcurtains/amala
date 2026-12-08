@@ -1,0 +1,178 @@
+[00:00] Boot camp day eight. This is the last
+[00:02] day guys. Topics for today. Volume
+[00:04] versus price and volume setup. Trigger
+[00:07] point entry confirmation and my trading
+[00:10] model for 2026. So I'm going to show you
+[00:13] guys how I will trade in 2026 based on
+[00:15] everything that I've learned from Fabio
+[00:17] in this boot camp. All right, let's
+[00:19] start. So volume versus price and volume
+[00:22] setup. I'm going to go straight to the
+[00:24] point. So when we have a trend up and we
+[00:28] reach a point where we want to take a
+[00:29] short from. So value area high for
+[00:31] instance. When we reach up here and say
+[00:33] we have some trapped buyers up here and
+[00:35] it pushes lower and you want to take a
+[00:38] trade here in this zone. Maybe we also
+[00:40] have some delta here that shows sell
+[00:42] aggression. This setup is good but it
+[00:45] could be much better because compare
+[00:47] this setup to this one. It's essentially
+[00:50] the same thing. But watch the difference
+[00:52] on this setup. We still haven't broken
+[00:55] the last point where buyers had control.
+[00:57] So we are basically trying to take a
+[01:00] short against demands. Price is going
+[01:02] higher and you're trying to catch it by
+[01:03] shorting here. Whilst in this setup, we
+[01:06] break below the demand zone. Shows a lot
+[01:08] of strength compared to the first one.
+[01:10] Then when we get the retrace back into
+[01:12] this zone where maybe we have some some
+[01:14] data where we can time the market to
+[01:16] enter. This is a much better setup
+[01:18] because on the previous one we didn't
+[01:19] even break this demand zone. So we were
+[01:22] still in a uptrend. So this setup is a
+[01:25] lot better because [clears throat] now
+[01:26] we are combining volume and price and
+[01:28] not just volume. And remember price is
+[01:31] the results of volume. So if we have
+[01:34] some reaction up here but the price
+[01:38] doesn't show it
+[01:41] clearly it's not strong enough.
+[01:44] If you combine it then you get a much
+[01:47] better edge. And that's it. Next thing
+[01:49] trigger point with entry confirmation.
+[01:52] Once again say that we want to short
+[01:53] from value area high. We see a candle
+[01:56] like this where we have some trap buyers
+[01:58] on the top. We have two things now. We
+[02:00] have we are in the zone where we want to
+[02:02] take the trade. We have absorb buyers.
+[02:05] What's the last thing that we need? This
+[02:07] is the trigger point that Fabio uses. We
+[02:09] need aggressive sellers to confirm this
+[02:11] trade idea. So as long as we don't see
+[02:14] aggressive sellers entering the market
+[02:16] where they are also winning, so they
+[02:18] have to be in the body of the candle,
+[02:20] then you don't take a trade. You need to
+[02:23] see this. Once again, this will just
+[02:25] take us back to the same old things we
+[02:27] that I said through all of my videos.
+[02:29] One side needs to lose, one side needs
+[02:31] to win. And this is it. This is your
+[02:32] trigger point. And this is what I'm
+[02:34] going to use. Now to the last thing, my
+[02:36] trading model 2026. This is my trading
+[02:39] model 2026. I'm going to do profile
+[02:41] intraday trading and I'm going to do it
+[02:43] on the five minute candle. I'm going to
+[02:45] get my bias by tracking the daily volume
+[02:49] profiles value areas. If we shift
+[02:50] higher, I'm bullish. If we shift lower,
+[02:52] I'm bearish. And I'm also going to keep
+[02:55] an eye on the long-term auction. And I'm
+[02:57] also going to keep an eye on the
+[02:58] composition profile and base my bias
+[03:01] based on where we are and what we have
+[03:03] done. Pretty much what I have mentioned
+[03:04] in my previous video, which is also how
+[03:06] Fabia does it. Then say that we are
+[03:08] bullish for example and we open up here.
+[03:10] From my previous back testing, I already
+[03:12] know that point of control and value
+[03:15] area low has a really high win rate
+[03:17] chance. So I'm going to use these zones
+[03:19] for my setups. And now from what I've
+[03:22] learned from Fabio, I know how to narrow
+[03:24] down to a specific and the most
+[03:26] important level. So instead of using the
+[03:29] whole value area low, I'm going to use
+[03:31] the delta profile to spot where exactly
+[03:34] the most significant delta aggression
+[03:36] was. And say now that price comes down
+[03:39] to value area low. What I'm going to
+[03:41] wait for here is two things. Sellers
+[03:45] losing, buyers winning. So I want to see
+[03:48] aggressive sellers getting trapped with
+[03:50] no results. And I want to see buyers
+[03:53] entering aggressively and getting
+[03:54] results. So if we find some trapped
+[03:56] aggressive sellers here and the next
+[03:58] candle plot something like this have
+[04:01] aggressive buyers in the body of the
+[04:03] candle which is super important then I
+[04:06] will take my trade on the close stop
+[04:08] loss below
+[04:10] this low and aim higher. Now of course
+[04:12] I'm also going to try some other stuff
+[04:14] like Fabio's algo model where you can
+[04:16] time your entries as well here. So if we
+[04:18] are trending, I'm going to try to take
+[04:20] trend trades using that model. And also
+[04:23] from my back testing, I know that the
+[04:25] value area high usually fails and it has
+[04:28] like 30% win rate with that. We get the
+[04:31] reaction from here and continuing
+[04:32] higher. So I'm going to go back to my
+[04:35] old routine of fading this high and
+[04:37] aiming for poke or value area low. So
+[04:39] I'm going to use the things that I learn
+[04:40] here as well. So timing the market in
+[04:42] this and I'm also going to trade ranging
+[04:45] markets. If I identify a ranging market
+[04:47] where we have some trapped sellers here,
+[04:50] value area high, where we have some
+[04:51] trapped buyers here, I'm going to be
+[04:53] open to take trades and aim to poke and
+[04:55] just play the range. So, it will be
+[04:57] quite a lot because I'm trying to find
+[04:59] my style. I'm not fully determined that
+[05:02] I will use this every time. I got my
+[05:04] first payout based on this. So, I know
+[05:06] that it works now after learning
+[05:08] everything from the boot camp. I'm open
+[05:09] to try all of this. But yeah, so
+[05:12] overall, it's going to boost everything.
+[05:14] I'm going to try as much as I can, see
+[05:15] what fits me the best. All right, and
+[05:17] that's it, guys. Thank you everyone for
+[05:19] watching my videos on this boot camp. I
+[05:22] hope you guys took some value out of it.
+[05:24] I know some videos are quite short, but
+[05:26] that's because I'm not going to repeat
+[05:29] everything that he says in every session
+[05:31] because it's pretty much the same thing
+[05:33] every time. Everything that I've learned
+[05:35] from Fabio's boot camp are on my videos.
+[05:38] I'm looking forward to start live
+[05:39] trading and testing the stuff that I've
+[05:42] learned. But more about this will be
+[05:43] announced in my Discord server. So, what
+[05:45] you can do is join the Discord and you
+[05:47] will be informed how and when and what
+[05:49] will happen. I'm going to show you all
+[05:51] my trades. So, my losses and my wins.
+[05:53] Hopefully, more wins than losses. But to
+[05:56] be honest, I don't expect anything. I
+[05:58] don't really expect winning at all at
+[06:00] the start. So, either we will win or
+[06:02] lose. Either way, we're going to push.
+[06:04] I'm going to keep going until I figure
+[06:06] it out. So, with that said, once again,
+[06:08] thank you guys for watching and I
+[06:10] appreciate all the comments and feedback
+[06:12] that I've gotten. I'm glad you guys are
+[06:14] here to share this journey with me
+[06:16] because I'm treating YouTube as a diary
+[06:18] more than as a something that I can earn
+[06:21] money from because frankly, I don't
+[06:23] really care about YouTube that much. You
+[06:25] can see it from my videos. I don't try
+[06:26] to make them look nice or fancy because
+[06:29] I'm trying to put all my focus on
+[06:31] trading and that's what I'm going to do.
+[06:33] All right, that's it. See you.

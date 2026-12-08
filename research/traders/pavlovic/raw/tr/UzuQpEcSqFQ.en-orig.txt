@@ -1,0 +1,62 @@
+[00:00] Here's how to trade a volume profile
+[00:02] that looks like this. What we have in
+[00:03] front of us is called a double
+[00:05] distribution profile. Skipping the fancy
+[00:07] words, it just means we got two
+[00:09] high-volume nodes in the same profile.
+[00:11] So two high-volume nodes are these
+[00:13] nodes. And in the middle, we have a
+[00:15] low-volume node. So in the end, it's
+[00:17] forming something that looks like a b.
+[00:21] And the logic is quite simple. They took
+[00:24] a lot of trades up here and here, but in
+[00:26] the middle, they did not take a lot of
+[00:28] trades. And why is that important? Well,
+[00:30] when price, say, breaks out to the
+[00:33] upside out of this high-volume node, it
+[00:35] has a tendency to go really fast through
+[00:38] this zone, so the low-volume node. So
+[00:41] the way to trade this is actually quite
+[00:43] simple. You can look for, say, we have a
+[00:45] breakout to the downside, you wait for a
+[00:47] retest
+[00:48] and then push it back lower. And vice
+[00:50] versa here in the beginning. So you have
+[00:52] a breakout, retest to then push it
+[00:54] higher. So you are almost playing
+[00:55] ping-pong between these high-volume
+[00:57] nodes. And let me show you an example on
+[00:59] the chart. All right, I just marked out
+[01:01] now the high-volume nodes. So we are
+[01:03] looking for this, a break out of the
+[01:05] high-volume node, retest
+[01:07] to then look for continuation lower.
+[01:09] That's it. We have a clear acceptance
+[01:11] below the high-volume node. Now all I'm
+[01:13] waiting for is just a pullback. And
+[01:15] here's a trick you can do. Plot the
+[01:16] volume profile on that swing that broke
+[01:19] the low, and you can then wait for a
+[01:21] pullback, say, up to value area high of
+[01:23] that swing, something like that, to then
+[01:25] look for a short. Okay, great. We tapped
+[01:27] into the value area high on the swing.
+[01:29] We have some big buyers stepping in. If
+[01:31] we close below these big buyers, that
+[01:33] can be my entry because that is a clear
+[01:35] sign of absorption. Okay, we close
+[01:36] below, I can try a short, stop loss can
+[01:38] be above the wick. And where do we aim?
+[01:40] Well, quite simply, the other
+[01:42] high-volume node. And this is pure
+[01:44] auction market theory. So we're going
+[01:46] from balance to balance, high-volume
+[01:48] node to high-volume node.
+[01:52] And there you have a really clean trade.
+[01:54] But did you understand the logic? The
+[01:56] trade we just took was a breakout retest
+[01:58] to push it back down lower. That's And
+[02:00] that's how to trade a volume profile
+[02:02] with a double distribution. I trade live
+[02:03] on YouTube every day. Link is in the bio
+[02:05] on my profile page.
