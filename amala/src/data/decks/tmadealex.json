@@ -66,7 +66,7 @@
       "x2": 5,
       "y1": 58,
       "y2": 60.5,
-      "label": "FVG"
+      "label": ""
      }
     ],
     "lines": [
@@ -171,7 +171,7 @@
       "x2": 5,
       "y1": 46,
       "y2": 58,
-      "label": "Bento range (Asia)"
+      "label": "Bento range"
      }
     ],
     "lines": [
@@ -186,7 +186,7 @@
       "kind": "stop"
      },
      {
-      "y": 57,
+      "y": 55.5,
       "label": "Entry",
       "kind": "entry"
      }

@@ -94,7 +94,7 @@
     ],
     "lines": [
      {
-      "y": 60,
+      "y": 62,
       "label": "Entry (close)",
       "kind": "entry"
      },
@@ -118,7 +118,7 @@
      {
       "x": 8,
       "y": 60,
-      "label": "Close through",
+      "label": "",
       "kind": "entry",
       "dir": "down"
      }

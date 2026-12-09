@@ -74,7 +74,7 @@
       "x2": 5,
       "y1": 40,
       "y2": 60,
-      "label": "Value"
+      "label": ""
      }
     ],
     "lines": [
@@ -94,7 +94,7 @@
       "kind": "stop"
      },
      {
-      "y": 59,
+      "y": 56.5,
       "label": "Entry",
       "kind": "entry"
      }
@@ -211,11 +211,11 @@
     ],
     "marks": [
      {
-      "x": 5,
-      "y": 56,
+      "x": 4,
+      "y": 44.5,
       "label": "Do not chase",
       "kind": "note",
-      "dir": "down"
+      "dir": "up"
      },
      {
       "x": 9,
