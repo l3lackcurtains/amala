@@ -41,6 +41,7 @@
     "Don't trade the open — the 10, 11 and 2 o'clock hours carry the probability"
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "Strategy Playbook",

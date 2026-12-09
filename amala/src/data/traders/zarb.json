@@ -45,6 +45,7 @@
     "Trade the PM Kill Zone live, 4 hours daily — no highlight reels, every decision and every WASL shown as it happens."
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "The WASL Approach",

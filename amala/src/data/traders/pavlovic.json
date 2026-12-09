@@ -26,6 +26,7 @@
     "Size down after losses, size up only after wins: protect capital first"
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "Strategy Playbook",

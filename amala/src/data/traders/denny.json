@@ -41,6 +41,7 @@
     "The business model: small wins, lots of accounts, and compounding — modest eval fees became multiples of themselves in payouts."
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "Strategy Playbook",

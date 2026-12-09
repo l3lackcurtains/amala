@@ -1,0 +1,150 @@
+{
+  "slug": "my-roadmap",
+  "order": 0.5,
+  "icon": "🗺️",
+  "name": "My Roadmap",
+  "show": "Personal Plan · BluSky 50K",
+  "accent": "#38bdf8",
+  "accentSoft": "rgba(56, 189, 248, 0.12)",
+  "tagline": "Path to $2K a month: BluSky rules, daily discipline, the traders' hard limits, and copier practice.",
+  "summary": "A working plan for a BluSky 50K account: prove one setup, pass evaluation and buffer at small size, then scale to three funded accounts. Pass odds are simulated; trader results are self-reported.",
+  "oneLiner": "2 micros, two trades at most, prove the edge before scaling.",
+  "keyQuote": "One trade per account, per day.",
+  "keyQuoteSource": "Denny",
+  "stats": [
+    {
+      "label": "Monthly goal",
+      "value": "$2K"
+    },
+    {
+      "label": "Size per trade",
+      "value": "2 MNQ"
+    },
+    {
+      "label": "Trades per day",
+      "value": "2 max"
+    },
+    {
+      "label": "Funded accounts",
+      "value": "3 max"
+    }
+  ],
+  "lead": "Start with the rules page before every session.",
+  "highlights": [
+    "2 MNQ a trade: SL $100, TP $200.",
+    "Two trades a day at most; stop after a win.",
+    "Daily loss limit $200.",
+    "No size increase after a win, loss or payout.",
+    "Prove the setup before buying more evaluations.",
+    "Copy only after one payout."
+  ],
+  "sections": [
+    {
+      "id": "roadmap",
+      "title": "Roadmap",
+      "file": "roadmap",
+      "lead": "Phases, targets and pass odds."
+    },
+    {
+      "id": "blusky",
+      "title": "BluSky 50K",
+      "file": "blusky",
+      "lead": "Evaluation, buffer and funded rules."
+    },
+    {
+      "id": "discipline",
+      "title": "Traders' Hard Limits",
+      "file": "discipline",
+      "lead": "Trade caps and stop triggers across all ten traders."
+    },
+    {
+      "id": "rules",
+      "title": "My Rules",
+      "file": "rules",
+      "lead": "The checklist to follow every day."
+    },
+    {
+      "id": "setups",
+      "title": "Setups and Firms",
+      "file": "setups",
+      "lead": "What each trader trades, and firm payout gates."
+    },
+    {
+      "id": "copier",
+      "title": "Copier Setup",
+      "file": "copier",
+      "lead": "MotiveWave sim and copy trading."
+    }
+  ],
+  "articles": [
+    {
+      "title": "BluSky Launch plans",
+      "url": "https://help.blusky.pro/en/articles/16300846-launch-plans-phases-rules-and-costs",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "BluSky Propel plans",
+      "url": "https://help.blusky.pro/en/articles/16300862-propel-plans-phases-rules-and-costs",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "BluSky evaluation rules",
+      "url": "https://help.blusky.pro/en/articles/12434059-evaluation-rules",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "BluSky buffer stage",
+      "url": "https://help.blusky.pro/en/articles/12434458-blulive-buffer-stage",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "BluSky sim funded rules",
+      "url": "https://help.blusky.pro/en/articles/17297032-sim-funded-accounts-rules",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "BluSky multiple accounts",
+      "url": "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "LucidFlex payouts",
+      "url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "Tradeify Select payouts",
+      "url": "https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "Tradeify Growth payouts",
+      "url": "https://help.tradeify.co/en/articles/11083796-growth-funded-account-payout-policy",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "MotiveWave simulated account",
+      "url": "https://docs.motivewave.com/user-guide/account-management/simulated-account",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    },
+    {
+      "title": "MotiveWave copier forum thread",
+      "url": "https://forum.motivewave.com/threads/trade-copier-implementation.1166/page-6",
+      "date": "2026-12",
+      "takeaway": "Source for the rules summarised in this guide."
+    }
+  ],
+  "sources": {
+    "notes": "Firm help centers, third-party sites where noted, this dashboard's trader notes, and a simple Monte Carlo for pass odds."
+  }
+}

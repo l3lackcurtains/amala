@@ -45,6 +45,7 @@
     "Scale laterally: 1 contract per account, more copy-traded accounts — never bigger size."
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "Strategy Playbook",

@@ -45,6 +45,7 @@
     "One to two trades a day; when the plan fails, stop"
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "Strategy Playbook",

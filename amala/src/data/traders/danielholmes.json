@@ -37,6 +37,7 @@
     "Mentorship with a full refund if the student is not profitable by the end — skin in the game."
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "Strategy Playbook",

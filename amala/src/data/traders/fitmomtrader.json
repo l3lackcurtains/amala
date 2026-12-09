@@ -45,6 +45,7 @@
     "No-trade conditions are explicit: choppy/flat-VWAP days, the last NY hour, lunch/holiday chop, CPI/PPI/FOMC/NFP days, and anything after the daily loss limit."
   ],
   "sections": [
+    {"id": "discipline", "title": "Discipline", "file": "discipline", "lead": "Trade caps, stop triggers, contract size and habits."},
     {
       "id": "strategy",
       "title": "Strategy Playbook",
