@@ -1,0 +1,145 @@
+{
+ "slides": [
+  {
+   "title": "The idea",
+   "sub": "Bull and bear flags only, at a confluence of 9 EMA, 21 EMA and VWAP.",
+   "steps": [
+    "Mark levels first. Trade only the flag, never the middle of nowhere.",
+    "Wait for the candle to <b>close</b> through the flag. Never enter on the wick.",
+    "Scale out at pre-marked wicks. Grow by adding accounts, not size."
+   ]
+  },
+  {
+   "title": "The bull flag",
+   "sub": "Pole up, shallow pullback into the moving averages, close through.",
+   "chart": {
+    "alt": "Bull flag on EMAs and VWAP",
+    "candles": [
+     [
+      40,
+      47
+     ],
+     [
+      47,
+      54
+     ],
+     [
+      54,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      58
+     ],
+     [
+      58,
+      57
+     ],
+     [
+      57,
+      56.5
+     ],
+     [
+      56.5,
+      60,
+      61,
+      56
+     ],
+     [
+      60,
+      63
+     ],
+     [
+      63,
+      66
+     ]
+    ],
+    "ma": [
+     {
+      "v": [
+       47.0,
+       50.5,
+       56.2,
+       58.1,
+       58.1,
+       57.5,
+       57.0,
+       58.5,
+       60.8,
+       63.4
+      ],
+      "label": "9 EMA",
+      "kind": "ma"
+     },
+     {
+      "v": [
+       47.0,
+       48.5,
+       51.5,
+       53.4,
+       54.4,
+       55.0,
+       55.3,
+       56.3,
+       57.8,
+       59.6
+      ],
+      "label": "21 EMA",
+      "kind": "vwap"
+     }
+    ],
+    "lines": [
+     {
+      "y": 60,
+      "label": "Entry (close)",
+      "kind": "entry"
+     },
+     {
+      "y": 55,
+      "label": "Hard stop",
+      "kind": "stop"
+     },
+     {
+      "y": 66,
+      "label": "Scale out 1",
+      "kind": "target"
+     },
+     {
+      "y": 72,
+      "label": "Scale out 2",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 8,
+      "y": 60,
+      "label": "Close through",
+      "kind": "entry",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Strong move up, then a tight flag.",
+    "Flag lands on 9 EMA, 21 EMA and VWAP.",
+    "Enter on the close through the flag, stop under the flag structure."
+   ]
+  },
+  {
+   "title": "Checklist before entry",
+   "sub": "All boxes or no trade.",
+   "steps": [
+    "Liquidity sweep happened.",
+    "Exhaustion shown.",
+    "Flag formed.",
+    "Candle closed through the EMAs.",
+    "Skip the ~50 minutes between Globex open and true Asia open (\"No Man's Land\")."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "slides": [
+  {
+   "title": "The idea",
+   "sub": "React to the confirmed sweep with a stop that lets the trade breathe.",
+   "steps": [
+    "Mark liquidity: equal highs/lows and obvious levels, with ICT and volume profile context.",
+    "<b>React, do not anticipate.</b> Wait for the sweep to confirm.",
+    "WASL: wide stop loss. Take base hits, farm two payouts per account."
+   ]
+  },
+  {
+   "title": "Confirmed liquidity sweep",
+   "sub": "Take the sweep, then enter after it closes back.",
+   "chart": {
+    "alt": "Equal highs swept then reversal",
+    "candles": [
+     [
+      58,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      69,
+      70,
+      59
+     ],
+     [
+      69,
+      64
+     ],
+     [
+      64,
+      62
+     ],
+     [
+      62,
+      66
+     ],
+     [
+      66,
+      63
+     ],
+     [
+      63,
+      69.5,
+      70,
+      62.5
+     ],
+     [
+      68,
+      72,
+      74,
+      67.5
+     ],
+     [
+      70,
+      66,
+      70.5,
+      65.5
+     ],
+     [
+      66,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      58
+     ]
+    ],
+    "lines": [
+     {
+      "y": 70,
+      "label": "Equal highs",
+      "kind": "level"
+     },
+     {
+      "y": 67,
+      "label": "Entry",
+      "kind": "entry"
+     },
+     {
+      "y": 75.5,
+      "label": "WASL stop",
+      "kind": "stop"
+     },
+     {
+      "y": 58,
+      "label": "Base hit",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 8,
+      "y": 74,
+      "label": "Sweep",
+      "kind": "note",
+      "dir": "down"
+     },
+     {
+      "x": 9,
+      "y": 66,
+      "label": "Confirmed",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Price takes the equal highs.",
+    "A candle closes back below.",
+    "Short with a wide stop above the sweep. Aim for a base hit."
+   ]
+  },
+  {
+   "title": "Common mistake",
+   "sub": "Entering before the sweep confirms.",
+   "chart": {
+    "alt": "Early entry stopped by the sweep",
+    "candles": [
+     [
+      58,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      69,
+      70,
+      59
+     ],
+     [
+      69,
+      64
+     ],
+     [
+      64,
+      62
+     ],
+     [
+      62,
+      66
+     ],
+     [
+      66,
+      63
+     ],
+     [
+      63,
+      69.5,
+      70,
+      62.5
+     ],
+     [
+      68,
+      72,
+      74,
+      67.5
+     ],
+     [
+      70,
+      66,
+      70.5,
+      65.5
+     ],
+     [
+      66,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      58
+     ]
+    ],
+    "lines": [
+     {
+      "y": 70,
+      "label": "Equal highs",
+      "kind": "level"
+     },
+     {
+      "y": 72,
+      "label": "Tight stop",
+      "kind": "stop"
+     }
+    ],
+    "marks": [
+     {
+      "x": 7,
+      "y": 69.5,
+      "label": "Early short",
+      "kind": "entry",
+      "dir": "up"
+     },
+     {
+      "x": 8,
+      "y": 74,
+      "label": "Stopped out",
+      "kind": "stop",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Selling the level before the sweep gets you wicked out.",
+    "Tight stops get hit before the idea plays out.",
+    "Wait for the close back inside."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "slides": [
+  {
+   "title": "The idea",
+   "sub": "Use value as context, wait for aggression to fail, trade the rotation.",
+   "steps": [
+    "Never short into weekly value area low or long into weekly value area high.",
+    "Trigger: a 1 or 5-minute <b>inversion</b> FVG with the big orders.",
+    "Take the rotation to VWAP/POC, move to breakeven fast. Skip the open."
+   ]
+  },
+  {
+   "title": "Failed push at value edge",
+   "sub": "Aggression fails, gap inverts, rotate back.",
+   "chart": {
+    "alt": "Failed push at VAH then inversion",
+    "candles": [
+     [
+      52,
+      55
+     ],
+     [
+      55,
+      58
+     ],
+     [
+      58,
+      57
+     ],
+     [
+      57,
+      61
+     ],
+     [
+      61,
+      63.5,
+      65,
+      60
+     ],
+     [
+      62,
+      56,
+      62.5,
+      55.5
+     ],
+     [
+      56,
+      54
+     ],
+     [
+      54,
+      52
+     ],
+     [
+      52,
+      50
+     ],
+     [
+      50,
+      50.5
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 3,
+      "x2": 5,
+      "y1": 58,
+      "y2": 60.5,
+      "label": "FVG"
+     }
+    ],
+    "lines": [
+     {
+      "y": 62,
+      "label": "Value area high",
+      "kind": "level"
+     },
+     {
+      "y": 50,
+      "label": "VWAP / POC",
+      "kind": "vwap"
+     },
+     {
+      "y": 66,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 56,
+      "label": "Entry",
+      "kind": "entry"
+     }
+    ],
+    "marks": [
+     {
+      "x": 4,
+      "y": 65,
+      "label": "Push fails",
+      "kind": "note",
+      "dir": "down"
+     },
+     {
+      "x": 5,
+      "y": 56,
+      "label": "Inversion",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Price reaches the value edge.",
+    "The push fails and a candle closes through the gap.",
+    "Short the inversion. Target VWAP/POC."
+   ]
+  },
+  {
+   "title": "Sushi box sweep",
+   "sub": "The Asia box takes the range high, then returns.",
+   "chart": {
+    "alt": "Sweep of Bento range then return to VWAP",
+    "candles": [
+     [
+      50,
+      53
+     ],
+     [
+      53,
+      50
+     ],
+     [
+      50,
+      56
+     ],
+     [
+      56,
+      52
+     ],
+     [
+      52,
+      57
+     ],
+     [
+      57,
+      54
+     ],
+     [
+      54,
+      59,
+      62,
+      53
+     ],
+     [
+      58,
+      54,
+      59,
+      53
+     ],
+     [
+      54,
+      52
+     ],
+     [
+      52,
+      51
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 5,
+      "y1": 46,
+      "y2": 58,
+      "label": "Bento range (Asia)"
+     }
+    ],
+    "lines": [
+     {
+      "y": 51,
+      "label": "Bento VWAP",
+      "kind": "vwap"
+     },
+     {
+      "y": 63,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 57,
+      "label": "Entry",
+      "kind": "entry"
+     }
+    ],
+    "marks": [
+     {
+      "x": 6,
+      "y": 62,
+      "label": "Sweep",
+      "kind": "note",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Sushi box takes out the Bento range.",
+    "Price returns inside.",
+    "Trade back to the Bento VWAP."
+   ]
+  }
+ ]
+}

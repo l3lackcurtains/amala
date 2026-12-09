@@ -1,0 +1,212 @@
+{
+ "slides": [
+  {
+   "title": "The idea",
+   "sub": "Trade the auction: find value, find the level, wait for absorption.",
+   "steps": [
+    "Plot volume profiles by swing and zone, extend them to the right.",
+    "Use value area high/low. Refine with the strongest <b>delta</b> level outside value. Skip the POC.",
+    "Enter only when one side's aggression is <b>absorbed</b>. Confirm with CVD."
+   ]
+  },
+  {
+   "title": "Value edge + absorption",
+   "sub": "Sellers push, nothing moves, buyers take over.",
+   "chart": {
+    "alt": "Absorption at value area low",
+    "candles": [
+     [
+      54,
+      50
+     ],
+     [
+      50,
+      47
+     ],
+     [
+      47,
+      52
+     ],
+     [
+      52,
+      49
+     ],
+     [
+      49,
+      46
+     ],
+     [
+      45,
+      44,
+      46.5,
+      38.5
+     ],
+     [
+      44,
+      48
+     ],
+     [
+      48,
+      52
+     ],
+     [
+      52,
+      56
+     ],
+     [
+      56,
+      60
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 9,
+      "y1": 40,
+      "y2": 62,
+      "label": "Value area"
+     }
+    ],
+    "lines": [
+     {
+      "y": 62,
+      "label": "VAH",
+      "kind": "target"
+     },
+     {
+      "y": 51,
+      "label": "POC",
+      "kind": "level"
+     },
+     {
+      "y": 40,
+      "label": "VAL",
+      "kind": "level"
+     },
+     {
+      "y": 37,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 44,
+      "label": "Entry",
+      "kind": "entry"
+     }
+    ],
+    "marks": [
+     {
+      "x": 5,
+      "y": 38.5,
+      "label": "Absorption",
+      "kind": "note",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Price tests the value area low or a delta level.",
+    "Aggressive selling gets absorbed (long wick, no progress).",
+    "Enter long. Target VAH, stop below the absorbed low."
+   ]
+  },
+  {
+   "title": "Read the daily bias",
+   "sub": "Value moving higher is bullish, lower is bearish.",
+   "chart": {
+    "alt": "Value area stepping up",
+    "candles": [
+     [
+      34,
+      38
+     ],
+     [
+      38,
+      36
+     ],
+     [
+      36,
+      41
+     ],
+     [
+      41,
+      44
+     ],
+     [
+      44,
+      43
+     ],
+     [
+      46,
+      48
+     ],
+     [
+      48,
+      50
+     ],
+     [
+      50,
+      47
+     ],
+     [
+      47,
+      52
+     ],
+     [
+      52,
+      55
+     ],
+     [
+      55,
+      53
+     ],
+     [
+      53,
+      58
+     ],
+     [
+      58,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      66
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 4,
+      "y1": 30,
+      "y2": 45,
+      "label": "Day 1"
+     },
+     {
+      "x1": 5,
+      "x2": 9,
+      "y1": 40,
+      "y2": 56,
+      "label": "Day 2"
+     },
+     {
+      "x1": 10,
+      "x2": 14,
+      "y1": 50,
+      "y2": 68,
+      "label": "Day 3"
+     }
+    ],
+    "marks": []
+   },
+   "steps": [
+    "Compare each day's value area with the last.",
+    "Higher: look for longs. Lower: look for shorts.",
+    "After losses size down, after wins size up."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "slides": [
+  {
+   "title": "The idea",
+   "sub": "Trade the breakout only after it retests and confirms.",
+   "steps": [
+    "Mark a clean support or resistance zone on the <b>15-minute</b> chart (Gold first).",
+    "Wait for a candle to <b>close</b> through it, then for price to come back and retest it.",
+    "Enter only on an <b>engulfing candle</b> that confirms the zone holds. No indicators."
+   ]
+  },
+  {
+   "title": "Break, retest, engulf",
+   "sub": "Entry is a pending order at the engulfing candle extreme.",
+   "chart": {
+    "alt": "Breakout, retest and bullish engulfing",
+    "candles": [
+     [
+      48,
+      52
+     ],
+     [
+      52,
+      50
+     ],
+     [
+      50,
+      55
+     ],
+     [
+      55,
+      53
+     ],
+     [
+      53,
+      57
+     ],
+     [
+      57,
+      55
+     ],
+     [
+      55,
+      58
+     ],
+     [
+      58,
+      59
+     ],
+     [
+      59,
+      66
+     ],
+     [
+      66,
+      64
+     ],
+     [
+      64,
+      62
+     ],
+     [
+      62,
+      60.8,
+      63,
+      59.6
+     ],
+     [
+      60.5,
+      65,
+      65.5,
+      59.8
+     ],
+     [
+      65,
+      67
+     ],
+     [
+      67,
+      70
+     ],
+     [
+      70,
+      72
+     ]
+    ],
+    "lines": [
+     {
+      "y": 60,
+      "label": "Resistance → support",
+      "kind": "level"
+     },
+     {
+      "y": 65.6,
+      "label": "Entry (pending)",
+      "kind": "entry"
+     },
+     {
+      "y": 59.5,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 71.7,
+      "label": "Target 1:1",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 11,
+      "y": 59.6,
+      "label": "Retest",
+      "kind": "note",
+      "dir": "up"
+     },
+     {
+      "x": 12,
+      "y": 65.5,
+      "label": "Engulfing",
+      "kind": "entry",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Price closes above the zone.",
+    "Pullback retests the zone from above.",
+    "Bullish engulfing candle forms. Buy stop at its high, stop under its low.",
+    "Take profit at 1:1."
+   ]
+  },
+  {
+   "title": "When the breakout fails",
+   "sub": "No retest hold, no trade.",
+   "chart": {
+    "alt": "Failed breakout closes back inside",
+    "candles": [
+     [
+      48,
+      52
+     ],
+     [
+      52,
+      50
+     ],
+     [
+      50,
+      55
+     ],
+     [
+      55,
+      53
+     ],
+     [
+      53,
+      57
+     ],
+     [
+      57,
+      55
+     ],
+     [
+      55,
+      58
+     ],
+     [
+      58,
+      59
+     ],
+     [
+      59,
+      63
+     ],
+     [
+      63,
+      57.5,
+      63.5,
+      57
+     ],
+     [
+      57.5,
+      55
+     ],
+     [
+      55,
+      53
+     ],
+     [
+      53,
+      50
+     ],
+     [
+      50,
+      48
+     ]
+    ],
+    "lines": [
+     {
+      "y": 60,
+      "label": "Zone",
+      "kind": "level"
+     }
+    ],
+    "marks": [
+     {
+      "x": 8,
+      "y": 63,
+      "label": "Looks like a break",
+      "kind": "note",
+      "dir": "down"
+     },
+     {
+      "x": 9,
+      "y": 57.5,
+      "label": "Closes back inside: skip",
+      "kind": "stop",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "A close beyond the zone is not enough.",
+    "If the next candles close back inside, the breakout failed.",
+    "Skip it. Wait for the next clean zone."
+   ]
+  }
+ ]
+}

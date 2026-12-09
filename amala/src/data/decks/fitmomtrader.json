@@ -1,0 +1,230 @@
+{
+ "slides": [
+  {
+   "title": "The idea",
+   "sub": "One range, two setups: the 9:30–10:30 ET Initial Balance.",
+   "steps": [
+    "Mark the <b>Initial Balance</b> high, low and mid after 10:30.",
+    "Choppy day: trade the <b>failed auction</b> back inside. Trending day: trade the <b>retrace to IB mid</b>.",
+    "Fixed $200 risk, stop after 2 losses, trade from alerts only."
+   ]
+  },
+  {
+   "title": "Failed auction",
+   "sub": "Price leaves the range and cannot stay out.",
+   "chart": {
+    "alt": "IB low break fails back inside",
+    "candles": [
+     [
+      50,
+      55
+     ],
+     [
+      55,
+      53
+     ],
+     [
+      53,
+      58
+     ],
+     [
+      58,
+      56
+     ],
+     [
+      56,
+      48,
+      57,
+      47
+     ],
+     [
+      47,
+      43,
+      47.5,
+      38
+     ],
+     [
+      43,
+      47
+     ],
+     [
+      47,
+      50
+     ],
+     [
+      50,
+      53
+     ],
+     [
+      53,
+      56
+     ],
+     [
+      56,
+      59
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 5,
+      "y1": 42,
+      "y2": 60,
+      "label": "Initial Balance"
+     }
+    ],
+    "lines": [
+     {
+      "y": 51,
+      "label": "IB mid",
+      "kind": "level"
+     },
+     {
+      "y": 60,
+      "label": "Target",
+      "kind": "target"
+     },
+     {
+      "y": 37,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 47,
+      "label": "Entry",
+      "kind": "entry"
+     }
+    ],
+    "marks": [
+     {
+      "x": 5,
+      "y": 38,
+      "label": "Failed break",
+      "kind": "note",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Price pokes beyond IB high or low.",
+    "It closes back inside the range.",
+    "Enter back toward the range, stop beyond the extreme."
+   ]
+  },
+  {
+   "title": "Trend continuation",
+   "sub": "Buy the pullback to the IB mid, not the breakout.",
+   "chart": {
+    "alt": "Break out then retrace to IB mid",
+    "candles": [
+     [
+      50,
+      55
+     ],
+     [
+      55,
+      53
+     ],
+     [
+      53,
+      58
+     ],
+     [
+      58,
+      56
+     ],
+     [
+      56,
+      59
+     ],
+     [
+      59,
+      63
+     ],
+     [
+      63,
+      66
+     ],
+     [
+      66,
+      70
+     ],
+     [
+      70,
+      67
+     ],
+     [
+      67,
+      63
+     ],
+     [
+      63,
+      58
+     ],
+     [
+      58,
+      54
+     ],
+     [
+      54,
+      56,
+      57,
+      52
+     ],
+     [
+      56,
+      60
+     ],
+     [
+      60,
+      65
+     ],
+     [
+      65,
+      70
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 5,
+      "y1": 42,
+      "y2": 60,
+      "label": "Initial Balance"
+     }
+    ],
+    "lines": [
+     {
+      "y": 51,
+      "label": "IB mid / VWAP",
+      "kind": "level"
+     },
+     {
+      "y": 47,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 70,
+      "label": "Target",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 12,
+      "y": 52,
+      "label": "Retrace to mid",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Price breaks the IB and trends.",
+    "It retraces to the IB mid or VWAP.",
+    "Enter the continuation. Skip flat-VWAP chop days and CPI/FOMC/NFP."
+   ]
+  }
+ ]
+}

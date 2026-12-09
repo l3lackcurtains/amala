@@ -1,0 +1,218 @@
+{
+ "slides": [
+  {
+   "title": "The idea",
+   "sub": "Call the regime first, then join momentum.",
+   "steps": [
+    "Before the open: price inside yesterday's range = <b>chop</b>. A break of it = <b>expansion</b>.",
+    "On expansion days, never pick tops or bottoms. Join the move.",
+    "Enter on a <b>retracement rejection at the 14 EMA</b> with an exhaustion wick."
+   ]
+  },
+  {
+   "title": "Read the day type",
+   "sub": "Yesterday's range is the first filter.",
+   "chart": {
+    "alt": "Inside range then breakout",
+    "candles": [
+     [
+      47,
+      50
+     ],
+     [
+      50,
+      46
+     ],
+     [
+      46,
+      52
+     ],
+     [
+      52,
+      48
+     ],
+     [
+      48,
+      51
+     ],
+     [
+      51,
+      47
+     ],
+     [
+      47,
+      50
+     ],
+     [
+      50,
+      49
+     ],
+     [
+      49,
+      57
+     ],
+     [
+      57,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      66
+     ],
+     [
+      66,
+      70
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 7,
+      "y1": 40,
+      "y2": 55,
+      "label": "Inside = chop"
+     }
+    ],
+    "lines": [
+     {
+      "y": 55,
+      "label": "Yesterday high",
+      "kind": "level"
+     },
+     {
+      "y": 40,
+      "label": "Yesterday low",
+      "kind": "level"
+     }
+    ],
+    "marks": [
+     {
+      "x": 8,
+      "y": 57,
+      "label": "Expansion",
+      "kind": "note",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Inside yesterday's range: take the 50 and walk.",
+    "Break of the range: expect expansion and look for pullbacks."
+   ]
+  },
+  {
+   "title": "14 EMA rejection entry",
+   "sub": "Risk 10–20 points to make 50 or more.",
+   "chart": {
+    "alt": "Pullback to EMA with rejection wick",
+    "candles": [
+     [
+      40,
+      45
+     ],
+     [
+      45,
+      50
+     ],
+     [
+      50,
+      48
+     ],
+     [
+      48,
+      52
+     ],
+     [
+      52,
+      57
+     ],
+     [
+      57,
+      54
+     ],
+     [
+      54,
+      57,
+      57.5,
+      49.5
+     ],
+     [
+      57,
+      60
+     ],
+     [
+      60,
+      64
+     ],
+     [
+      64,
+      62
+     ],
+     [
+      62,
+      68
+     ],
+     [
+      68,
+      72
+     ]
+    ],
+    "ma": [
+     {
+      "v": [
+       45.0,
+       46.8,
+       47.2,
+       48.9,
+       51.7,
+       52.5,
+       54.1,
+       56.2,
+       58.9,
+       60.0,
+       62.8,
+       66.0
+      ],
+      "label": "14 EMA",
+      "kind": "ma"
+     }
+    ],
+    "lines": [
+     {
+      "y": 57,
+      "label": "Entry",
+      "kind": "entry"
+     },
+     {
+      "y": 51,
+      "label": "Stop 10–20 pts",
+      "kind": "stop"
+     },
+     {
+      "y": 76,
+      "label": "Target 50+ pts",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 6,
+      "y": 49.5,
+      "label": "Rejection wick",
+      "kind": "note",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Trend is up and price pulls back to the 14 EMA.",
+    "A wick rejects the EMA.",
+    "Enter. Cut early if the trade stops acting right."
+   ]
+  }
+ ]
+}

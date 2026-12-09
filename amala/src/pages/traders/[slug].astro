@@ -4,6 +4,7 @@ import path from 'node:path';
 import { marked } from 'marked';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import VideoCard from '../../components/VideoCard.astro';
+import Deck from '../../components/Deck.astro';
 import { slugify, toText, parseFrontmatter, injectRuleIds } from '../../lib/normalize';
 
 export async function getStaticPaths() {
@@ -55,6 +56,10 @@ function renderSection(file: string, rulePrefix?: string): { title: string; body
   return chunks.length ? chunks : [{ title: '', body: html }];
 }
 
+const deckMods = import.meta.glob('../../data/decks/*.json', { eager: true }) as Record<string, any>;
+const deckMod = Object.entries(deckMods).find(([k]) => k.endsWith(`/${trader.slug}.json`))?.[1];
+const slides: any[] = deckMod ? (deckMod.default ?? deckMod).slides : [];
+const limitsHtml = renderSection('discipline')?.find((c) => /hard limits/i.test(c.title))?.body;
 const videos = trader.videos || [];
 const articles = trader.articles || [];
 const links = trader.links || {};
@@ -93,6 +98,7 @@ const links = trader.links || {};
   <nav class="toc">
     <div class="wrap">
       <a href="#overview">Overview</a>
+      {slides.length > 0 && <a href="#slides">Slides</a>}
       {(trader.sections || []).map((s: any) => (
         <a href={`#${s.id}`}>{s.title}</a>
       ))}
@@ -118,12 +124,20 @@ const links = trader.links || {};
       </div>
       {(trader.highlights || []).length > 0 && (
         <div class="grid">
-          {(trader.highlights || []).map((h: string) => (
+          {(trader.highlights || []).slice(0, 3).map((h: string) => (
             <div class="card"><span class="badge">Key rule</span><p style="margin:10px 0 0">{h}</p></div>
           ))}
         </div>
       )}
     </section>
+
+    {slides.length > 0 && (
+      <section class="block" id="slides">
+        <h2>How to trade it: slides</h2>
+        <p class="lead">The concept in a few slides. Swipe, use the buttons, or the arrow keys.</p>
+        <Deck slides={slides} id={trader.slug} limitsHtml={limitsHtml} />
+      </section>
+    )}
 
     {(trader.sections || []).map((s: any) => {
       const chunks = renderSection(s.file, s.id === 'rules' ? `rules-r` : undefined);
@@ -132,7 +146,9 @@ const links = trader.links || {};
           <h2>{s.title}</h2>
           {s.lead && <p class="lead">{s.lead}</p>}
           {chunks ? (
-            <div class={`md ${s.id === 'rules' ? 'rules-md' : ''}`}>
+            <details class="fold-sec full-notes" open={s.id === 'discipline'}>
+            <summary>{s.id === 'discipline' ? 'Limits and habits' : 'Full notes (long read)'}</summary>
+            <div class={`md fold-body ${s.id === 'rules' ? 'rules-md' : ''}`}>
               {chunks.map((c: any) =>
                 c.title ? (
                   <details class="fold-sec" open id={`${s.id}-${slugify(c.title)}`}>
@@ -144,6 +160,7 @@ const links = trader.links || {};
                 )
               )}
             </div>
+            </details>
           ) : (
             <div class="card"><em>Content coming soon — add <code>src/markdown/traders/{trader.slug}/{s.file}.md</code>.</em></div>
           )}

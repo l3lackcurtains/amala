@@ -1,0 +1,71 @@
+---
+import Chart from './Chart.astro';
+const { slides, id, limitsHtml } = Astro.props as { slides: any[]; id: string; limitsHtml?: string };
+const total = slides.length + (limitsHtml ? 1 : 0);
+---
+<div class="deck" data-deck={id}>
+  <div class="deck-track" tabindex="0" aria-label="Slides">
+    {slides.map((s, i) => (
+      <article class="slide" id={`${id}-s${i + 1}`}>
+        <div class="slide-n">{i + 1} / {total}</div>
+        <h3>{s.title}</h3>
+        {s.sub && <p class="slide-sub">{s.sub}</p>}
+        <div class={`slide-body ${s.chart ? 'has-chart' : ''}`}>
+          {s.chart && <div class="slide-chart"><Chart chart={s.chart} /><p class="chart-note">Schematic, not real prices.</p></div>}
+          {s.steps && (
+            <ol class="steps">{s.steps.map((t: string) => <li set:html={t} />)}</ol>
+          )}
+        </div>
+      </article>
+    ))}
+    {limitsHtml && (
+      <article class="slide" id={`${id}-s${total}`}>
+        <div class="slide-n">{total} / {total}</div>
+        <h3>Daily limits</h3>
+        <p class="slide-sub">The hard stops. Break these and the setup does not matter.</p>
+        <div class="slide-body md" set:html={limitsHtml} />
+      </article>
+    )}
+  </div>
+  <div class="deck-nav no-print">
+    <button type="button" data-dir="-1" aria-label="Previous slide">‹ Prev</button>
+    <span class="deck-dots"></span>
+    <button type="button" data-dir="1" aria-label="Next slide">Next ›</button>
+  </div>
+</div>
+<style>
+  .deck { margin: 8px 0 4px; }
+  .deck-track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; outline: none; scrollbar-width: none; }
+  .deck-track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; scroll-snap-align: start; background: var(--card); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 8px; padding: 18px 20px 20px; box-sizing: border-box; min-height: 220px; }
+  .slide-n { font: 600 11px var(--mono); color: var(--muted); }
+  .slide h3 { margin: 4px 0 4px; font-size: 20px; }
+  .slide-sub { margin: 0 0 12px; color: var(--muted); }
+  .slide-body.has-chart { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+  .chart-note { margin: 4px 0 0; font: 11px var(--mono); color: var(--muted); }
+  .steps { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+  .steps li { line-height: 1.45; }
+  .deck-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; }
+  .deck-nav button { font: 700 12px var(--mono); padding: 7px 14px; border: 1px solid var(--border); background: var(--card); color: var(--accent-text); border-radius: 6px; cursor: pointer; }
+  .deck-nav button:hover { background: var(--accent-soft); }
+  .deck-dots { display: flex; gap: 6px; }
+  .deck-dots :global(i) { width: 8px; height: 8px; border-radius: 50%; background: var(--border); display: block; }
+  .deck-dots :global(i.on) { background: var(--accent); }
+  @media (max-width: 760px) { .slide-body.has-chart { grid-template-columns: 1fr; } }
+  @media print { .deck-track { display: block; overflow: visible; } .slide { break-inside: avoid; margin-bottom: 12pt; } }
+</style>
+<script>
+  document.querySelectorAll<HTMLElement>('.deck').forEach((deck) => {
+    const track = deck.querySelector<HTMLElement>('.deck-track')!;
+    const slides = Array.from(track.children) as HTMLElement[];
+    const dots = deck.querySelector('.deck-dots')!;
+    slides.forEach(() => dots.appendChild(document.createElement('i')));
+    const idx = () => Math.round(track.scrollLeft / (track.clientWidth + 14));
+    const paint = () => dots.querySelectorAll('i').forEach((d, i) => d.classList.toggle('on', i === idx()));
+    const go = (n: number) => slides[Math.max(0, Math.min(slides.length - 1, n))].scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
+    deck.querySelectorAll<HTMLButtonElement>('.deck-nav button').forEach((b) => b.addEventListener('click', () => go(idx() + Number(b.dataset.dir))));
+    track.addEventListener('scroll', paint, { passive: true });
+    track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(idx() + 1); if (e.key === 'ArrowLeft') go(idx() - 1); });
+    paint();
+  });
+</script>
