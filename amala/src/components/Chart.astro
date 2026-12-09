@@ -2,7 +2,7 @@
 // Schematic price chart. Prices use a 0-100 scale; x is candle index.
 // candles: [open, close, high?, low?]
 const { chart } = Astro.props as { chart: any };
-const W = 640, H = 300, PL = 12, PR = 150, PT = 14, PB = 14;
+const W = 640, H = 300, PL = 12, PR = 185, PT = 14, PB = 14;
 const candles: number[][] = chart.candles || [];
 const n = candles.length;
 const step = (W - PL - PR) / n;

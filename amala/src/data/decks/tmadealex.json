@@ -206,6 +206,306 @@
     "Price returns inside.",
     "Trade back to the Bento VWAP."
    ]
+  },
+  {
+   "title": "10 AM continuation",
+   "sub": "No trades before 10:00–10:15. The second trade is the edge.",
+   "chart": {
+    "alt": "Pullback to VWAP after 10 AM move",
+    "candles": [
+     [
+      50,
+      56,
+      57,
+      49.5
+     ],
+     [
+      56,
+      54,
+      57,
+      53
+     ],
+     [
+      54,
+      53.5,
+      55,
+      52.5
+     ],
+     [
+      53.5,
+      57,
+      58,
+      53
+     ],
+     [
+      57,
+      60,
+      61,
+      56.5
+     ],
+     [
+      60,
+      63
+     ],
+     [
+      63,
+      66
+     ],
+     [
+      66,
+      65,
+      67,
+      64
+     ]
+    ],
+    "ma": [
+     {
+      "v": [
+       50,
+       51,
+       52,
+       52.5,
+       53,
+       54,
+       55,
+       56
+      ],
+      "label": "VWAP",
+      "kind": "vwap"
+     }
+    ],
+    "lines": [
+     {
+      "y": 52.5,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 66,
+      "label": "Target",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 2,
+      "y": 53.5,
+      "label": "Pullback to VWAP",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Window is 10 to 11 ET. Skip the open.",
+    "Trade the pullback after the 10 AM candle, in the direction of the move, with VWAP as the bias filter.",
+    "Two trades a day. He calls himself a continuation trader."
+   ]
+  },
+  {
+   "title": "15-minute sweep",
+   "sub": "A 15-minute candle sweeps liquidity, the inversion forms inside its wick.",
+   "chart": {
+    "alt": "Inversion inside the wick of a 15-minute sweep",
+    "candles": [
+     [
+      56,
+      58,
+      59,
+      55
+     ],
+     [
+      58,
+      57,
+      59,
+      55.5
+     ],
+     [
+      57,
+      60,
+      64,
+      56
+     ],
+     [
+      60,
+      58,
+      61,
+      57
+     ],
+     [
+      58,
+      54,
+      59,
+      53
+     ],
+     [
+      54,
+      52
+     ],
+     [
+      52,
+      50
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 4,
+      "x2": 6,
+      "y1": 50,
+      "y2": 54,
+      "label": "15-min gap"
+     }
+    ],
+    "lines": [
+     {
+      "y": 60,
+      "label": "Liquidity",
+      "kind": "level"
+     },
+     {
+      "y": 65,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 54,
+      "label": "Entry",
+      "kind": "entry"
+     }
+    ],
+    "marks": [
+     {
+      "x": 2,
+      "y": 64,
+      "label": "Sweep wick",
+      "kind": "note",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "A 15-minute candle takes a level and prints a long wick.",
+    "Wait for the 15-minute close to confirm.",
+    "Enter on the inversion inside the wick. Target the 15-minute gap."
+   ]
+  },
+  {
+   "title": "Lunch box",
+   "sub": "12:00–1:00 PM ET with a VWAP anchored at 12:00.",
+   "chart": {
+    "alt": "Lunch box high sweep returns to VWAP",
+    "candles": [
+     [
+      52,
+      54,
+      56,
+      50
+     ],
+     [
+      54,
+      53,
+      56,
+      51.5
+     ],
+     [
+      53,
+      56,
+      57,
+      52
+     ],
+     [
+      56,
+      60,
+      61.5,
+      55.5
+     ],
+     [
+      60,
+      57,
+      61,
+      54
+     ],
+     [
+      57,
+      55,
+      58,
+      53
+     ],
+     [
+      55,
+      53
+     ],
+     [
+      53,
+      51.5
+     ],
+     [
+      51.5,
+      50.5
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 5,
+      "y1": 50,
+      "y2": 60,
+      "label": "Lunch box"
+     }
+    ],
+    "ma": [
+     {
+      "v": [
+       54.0,
+       53.8,
+       54.2,
+       55.4,
+       55.7,
+       55.6,
+       55.1,
+       54.3,
+       53.6
+      ],
+      "label": "Lunch VWAP",
+      "kind": "vwap"
+     }
+    ],
+    "lines": [
+     {
+      "y": 55,
+      "label": "50%",
+      "kind": "level"
+     },
+     {
+      "y": 62,
+      "label": "Stop",
+      "kind": "stop"
+     }
+    ],
+    "marks": [
+     {
+      "x": 3,
+      "y": 61.5,
+      "label": "Sweep high",
+      "kind": "note",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Price tags the box high and rejects.",
+    "Trade back into the 50% and the lunch-box VWAP first, before the low. He cites a 70 to 75% return rate.",
+    "Read the last 20 minutes of the box for direction. Compare ES and NQ and pick the stronger index."
+   ]
+  },
+  {
+   "title": "9 AM sweep, 8 PM gold, IB",
+   "sub": "Other named setups.",
+   "steps": [
+    "<b>9 AM sweep:</b> 9:00 sweeps the 8 AM hour high or low, then a 1 or 3-minute inversion the other way.",
+    "<b>Gold at 8 PM:</b> sweep of the previous 15-minute candle, then a 30-second or 1-minute inversion. Target 2R.",
+    "<b>Initial balance:</b> use the 9:30–10:30 high and low as levels and direction, not as a standalone strategy."
+   ]
   }
  ]
 }

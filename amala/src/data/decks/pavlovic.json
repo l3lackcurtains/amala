@@ -207,6 +207,242 @@
     "Higher: look for longs. Lower: look for shorts.",
     "After losses size down, after wins size up."
    ]
+  },
+  {
+   "title": "IVB model",
+   "sub": "Initial balance with volume. Retest, absorption, protection level.",
+   "chart": {
+    "alt": "Opening range breakout, retest and protection level",
+    "candles": [
+     [
+      50,
+      53,
+      55,
+      48
+     ],
+     [
+      53,
+      50,
+      54,
+      47
+     ],
+     [
+      50,
+      54,
+      55,
+      49
+     ],
+     [
+      54,
+      51,
+      55,
+      50
+     ],
+     [
+      51,
+      53,
+      54,
+      50
+     ],
+     [
+      53,
+      52,
+      54,
+      50.5
+     ],
+     [
+      52,
+      60,
+      61,
+      51.5
+     ],
+     [
+      60,
+      58,
+      60.5,
+      57
+     ],
+     [
+      58,
+      56.5,
+      58.5,
+      55.5
+     ],
+     [
+      56.5,
+      58,
+      58.3,
+      54
+     ],
+     [
+      58,
+      63
+     ],
+     [
+      63,
+      66
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 5,
+      "y1": 47,
+      "y2": 55,
+      "label": "Opening range"
+     }
+    ],
+    "lines": [
+     {
+      "y": 55,
+      "label": "Breakout point",
+      "kind": "level"
+     },
+     {
+      "y": 58,
+      "label": "Entry",
+      "kind": "entry"
+     },
+     {
+      "y": 54,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 66,
+      "label": "Protection level (62%)",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 9,
+      "y": 54,
+      "label": "Absorption",
+      "kind": "note",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Wait for the opening range (30 minutes in his model, 15 in the original).",
+    "Wait for a real breakout with aggression, then a retest of the breakout point.",
+    "Enter on absorption at the retest. Target the 62% projection of the range."
+   ]
+  },
+  {
+   "title": "Pav Milker 2.0",
+   "sub": "A pullback model for trend days, built for funded accounts.",
+   "chart": {
+    "alt": "Pullback to IVB edge after breakout",
+    "candles": [
+     [
+      52,
+      58
+     ],
+     [
+      58,
+      64
+     ],
+     [
+      64,
+      70
+     ],
+     [
+      70,
+      66,
+      70.5,
+      65
+     ],
+     [
+      66,
+      62,
+      67,
+      61
+     ],
+     [
+      62,
+      60.2,
+      62.5,
+      59.5
+     ],
+     [
+      60.2,
+      63,
+      63.5,
+      59
+     ],
+     [
+      63,
+      67
+     ],
+     [
+      67,
+      72
+     ]
+    ],
+    "lines": [
+     {
+      "y": 60,
+      "label": "IVB edge",
+      "kind": "level"
+     },
+     {
+      "y": 55,
+      "label": "1st SD band",
+      "kind": "level"
+     },
+     {
+      "y": 50,
+      "label": "VWAP",
+      "kind": "level"
+     },
+     {
+      "y": 57,
+      "label": "Stop (15–20 pts)",
+      "kind": "stop"
+     },
+     {
+      "y": 64,
+      "label": "Target 1:1",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 5,
+      "y": 59.5,
+      "label": "Absorption + CVD",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "IVB breakout first.",
+    "Look for a pullback to the IVB edge, then the first standard deviation band, then VWAP, in that order.",
+    "Enter only on exhaustion or absorption with CVD divergence on the 22-range chart. Max two attempts per zone."
+   ]
+  },
+  {
+   "title": "Premarket profile shapes",
+   "sub": "Classify the premarket profile, then pick the model.",
+   "steps": [
+    "<b>Balanced:</b> fade VAH/VAL with POC as the first target, breakeven at POC.",
+    "<b>P-shaped</b> (pressure up): expect continuation up. Fade VAL, then trade the continuation.",
+    "<b>B-shaped:</b> the mirror image. Acceptance beyond a delta level with aggressive flow warns of a squeeze or a fast move."
+   ]
+  },
+  {
+   "title": "Intraday models",
+   "sub": "Five named patterns.",
+   "steps": [
+    "<b>Range:</b> fade VAH/VAL with absorption, target the other edge or POC.",
+    "<b>Double distribution:</b> break one HVN, retest, continue to the other.",
+    "<b>Momentum:</b> candle closes below seller aggression, enter the retrace into the body, 1:1 then breakeven.",
+    "<b>Reload:</b> after a missed reversal, enter on the retest of the big trade or delta level.",
+    "<b>Gap:</b> stop-limit at the gap-fill price."
+   ]
   }
  ]
 }

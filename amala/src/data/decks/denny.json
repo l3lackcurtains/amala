@@ -231,6 +231,274 @@
     "It fails and closes back through.",
     "Enter the reversal. Stop beyond the sweep, target equal to the risk."
    ]
+  },
+  {
+   "title": "Bear flag (trend continuation)",
+   "sub": "Trade the break of the flag in the trend direction.",
+   "chart": {
+    "alt": "Bear flag break",
+    "candles": [
+     [
+      70,
+      64,
+      71,
+      63.5
+     ],
+     [
+      64,
+      57
+     ],
+     [
+      57,
+      50,
+      58,
+      49
+     ],
+     [
+      50,
+      52
+     ],
+     [
+      52,
+      54
+     ],
+     [
+      54,
+      53
+     ],
+     [
+      53,
+      55
+     ],
+     [
+      55,
+      48,
+      55.5,
+      47.5
+     ],
+     [
+      48,
+      45
+     ],
+     [
+      45,
+      42
+     ],
+     [
+      42,
+      39
+     ]
+    ],
+    "lines": [
+     {
+      "y": 55.5,
+      "label": "Stop above flag",
+      "kind": "stop"
+     },
+     {
+      "y": 48,
+      "label": "Entry",
+      "kind": "entry"
+     },
+     {
+      "y": 36,
+      "label": "Target 10–20 pts",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 7,
+      "y": 47.5,
+      "label": "Break",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Macro trend first (below the 9 EMA, 21 EMA and VWAP).",
+    "Flag forms after an impulse and fails to take out the prior high.",
+    "Enter on the break and close outside the flag. Ride 10–20 points."
+   ]
+  },
+  {
+   "title": "Globex first candle",
+   "sub": "The first 5-minute candle of the Globex session sets direction.",
+   "chart": {
+    "alt": "First Globex candle long with trailing stop",
+    "candles": [
+     [
+      50,
+      54,
+      55,
+      49.5
+     ],
+     [
+      54,
+      56
+     ],
+     [
+      56,
+      58
+     ],
+     [
+      58,
+      57
+     ],
+     [
+      57,
+      61
+     ],
+     [
+      61,
+      64
+     ],
+     [
+      64,
+      63
+     ],
+     [
+      63,
+      67
+     ],
+     [
+      67,
+      70
+     ]
+    ],
+    "lines": [
+     {
+      "y": 54,
+      "label": "Entry",
+      "kind": "entry"
+     },
+     {
+      "y": 49.5,
+      "label": "Hard stop",
+      "kind": "stop"
+     },
+     {
+      "y": 63,
+      "label": "Trail +2R",
+      "kind": "target"
+     },
+     {
+      "y": 58.5,
+      "label": "Trailed stop",
+      "kind": "stop"
+     }
+    ],
+    "marks": [
+     {
+      "x": 0,
+      "y": 54,
+      "label": "Long",
+      "kind": "entry",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "First 5-minute candle closes green: long. Red: short.",
+    "Hard stop on the other side of that candle.",
+    "Trail the stop in steps of <b>2R</b> and let a trend day run."
+   ]
+  },
+  {
+   "title": "Level and liquidity targets",
+   "sub": "Session and prior-day levels act as magnets and stop hiders.",
+   "chart": {
+    "alt": "Price drawn to untagged levels",
+    "candles": [
+     [
+      50,
+      52
+     ],
+     [
+      52,
+      51
+     ],
+     [
+      51,
+      55
+     ],
+     [
+      55,
+      58
+     ],
+     [
+      58,
+      57
+     ],
+     [
+      57,
+      62
+     ],
+     [
+      62,
+      66
+     ],
+     [
+      66,
+      69
+     ],
+     [
+      69,
+      70.5,
+      71,
+      68
+     ],
+     [
+      70.5,
+      67
+     ],
+     [
+      67,
+      64
+     ]
+    ],
+    "lines": [
+     {
+      "y": 46,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 70.5,
+      "label": "London high: tagged",
+      "kind": "target"
+     },
+     {
+      "y": 80,
+      "label": "PDH: next target",
+      "kind": "level"
+     }
+    ],
+    "marks": [
+     {
+      "x": 1,
+      "y": 51,
+      "label": "Entry",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Target the next <b>untagged</b> level (Asia low, London high, PDH/PWH).",
+    "Put the stop just beyond a level that already tagged. If price returns through it, the idea is dead.",
+    "A tagged level is done. Move on to the next one."
+   ]
+  },
+  {
+   "title": "EMA retest, three-bar reversal, MOC",
+   "sub": "Three smaller setups.",
+   "steps": [
+    "<b>EMA retest:</b> in a trend, wait for a pullback to the 9 EMA and enter on the rejection. Flip bias only after a close above both the 21 EMA and VWAP.",
+    "<b>Three-bar reversal:</b> at the bottom of a violent dump, stop just beyond the panic extreme for tiny risk. Not on news candles.",
+    "<b>MOC:</b> read the 3:50 PM candle and mirror the direction of the 9:30 AM opening candle into the close."
+   ]
   }
  ]
 }

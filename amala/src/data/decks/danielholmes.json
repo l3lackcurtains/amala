@@ -224,6 +224,174 @@
     "If the next candles close back inside, the breakout failed.",
     "Skip it. Wait for the next clean zone."
    ]
+  },
+  {
+   "title": "Sell-side version",
+   "sub": "Same sequence, mirrored: break below, retest from below, bearish engulfing.",
+   "chart": {
+    "alt": "Break, retest, bearish engulf",
+    "candles": [
+     [
+      52,
+      48,
+      53.2,
+      46.8
+     ],
+     [
+      48,
+      50,
+      51.2,
+      46.8
+     ],
+     [
+      50,
+      45,
+      51.2,
+      43.8
+     ],
+     [
+      45,
+      47,
+      48.2,
+      43.8
+     ],
+     [
+      47,
+      43,
+      48.2,
+      41.8
+     ],
+     [
+      43,
+      45,
+      46.2,
+      41.8
+     ],
+     [
+      45,
+      42,
+      46.2,
+      40.8
+     ],
+     [
+      42,
+      41,
+      43.2,
+      39.8
+     ],
+     [
+      41,
+      34,
+      42.2,
+      32.8
+     ],
+     [
+      34,
+      36,
+      37.2,
+      32.8
+     ],
+     [
+      36,
+      38,
+      39.2,
+      34.8
+     ],
+     [
+      38,
+      39.2,
+      40.4,
+      37
+     ],
+     [
+      39.5,
+      35,
+      40.2,
+      34.5
+     ],
+     [
+      35,
+      33,
+      36.2,
+      31.799999999999997
+     ],
+     [
+      33,
+      30,
+      34.2,
+      28.799999999999997
+     ],
+     [
+      30,
+      28,
+      31.200000000000003,
+      26.799999999999997
+     ]
+    ],
+    "lines": [
+     {
+      "y": 40,
+      "label": "Support → resistance",
+      "kind": "level"
+     },
+     {
+      "y": 34.400000000000006,
+      "label": "Entry (sell stop)",
+      "kind": "entry"
+     },
+     {
+      "y": 42,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 27,
+      "label": "Target 1:1",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 11,
+      "y": 40.4,
+      "label": "Retest",
+      "kind": "note",
+      "dir": "down"
+     },
+     {
+      "x": 12,
+      "y": 34.5,
+      "label": "Engulfing",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ],
+    "zones": []
+   },
+   "steps": [
+    "Candle closes below the zone.",
+    "Price retests the zone from below.",
+    "Bearish engulfing candle. Sell stop at its low, stop above its high.",
+    "Take profit at 1:1."
+   ]
+  },
+  {
+   "title": "Confirmation layer",
+   "sub": "Engulfing candles turn an idea into an entry.",
+   "steps": [
+    "Wait for timeframes to agree: for example a 15-minute breakout, a 1-hour engulfing candle and a strong 30-minute close.",
+    "Entry is a <b>pending stop</b> order at the engulfing candle extreme, so you only get in if price follows through.",
+    "The close-through, retest, flip sequence is his filter against early entries, chasing and fake confirmation."
+   ]
+  },
+  {
+   "title": "Sessions and news",
+   "sub": "When he trades and what he allows.",
+   "steps": [
+    "<b>London:</b> core Gold breakout window.",
+    "<b>New York:</b> daily live stream window. Gold first, NQ second.",
+    "He trades news live (a full NFP session on stream). His own firm allows news trading, so check your firm's rule before copying this."
+   ]
   }
  ]
 }

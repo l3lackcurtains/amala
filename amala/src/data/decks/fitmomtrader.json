@@ -225,6 +225,236 @@
     "It retraces to the IB mid or VWAP.",
     "Enter the continuation. Skip flat-VWAP chop days and CPI/FOMC/NFP."
    ]
+  },
+  {
+   "title": "15-minute opening range",
+   "sub": "Her secondary range tool, with VWAP.",
+   "chart": {
+    "alt": "15-minute range breakout and retest",
+    "candles": [
+     [
+      50,
+      52,
+      53,
+      49
+     ],
+     [
+      52,
+      51,
+      52.5,
+      49.5
+     ],
+     [
+      51,
+      53,
+      54,
+      50.5
+     ],
+     [
+      53,
+      59,
+      60,
+      52.5
+     ],
+     [
+      59,
+      57,
+      60,
+      56
+     ],
+     [
+      57,
+      56,
+      58,
+      55
+     ],
+     [
+      56,
+      61,
+      62,
+      55.5
+     ],
+     [
+      61,
+      65
+     ],
+     [
+      65,
+      68
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 2,
+      "y1": 49,
+      "y2": 54,
+      "label": "15 min range"
+     }
+    ],
+    "ma": [
+     {
+      "v": [
+       52.0,
+       51.8,
+       52.0,
+       53.4,
+       54.1,
+       54.5,
+       55.8,
+       57.7,
+       59.7
+      ],
+      "label": "VWAP",
+      "kind": "vwap"
+     }
+    ],
+    "lines": [
+     {
+      "y": 54,
+      "label": "Range high",
+      "kind": "level"
+     },
+     {
+      "y": 49,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 68,
+      "label": "Target",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 5,
+      "y": 56,
+      "label": "Retest",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Mark the first 15-minute range.",
+    "Do not trade every breakout. Look for a retest, a liquidity grab or price action confirmation.",
+    "Fake breakouts and chop are the main risk."
+   ]
+  },
+  {
+   "title": "Asia / Tokyo variant",
+   "sub": "Gold and NQ, 18:00–20:00 ET range, trade after 20:00.",
+   "chart": {
+    "alt": "Failed sweep of Asia range",
+    "candles": [
+     [
+      52,
+      54,
+      55,
+      50
+     ],
+     [
+      54,
+      51,
+      56,
+      50
+     ],
+     [
+      51,
+      55,
+      56,
+      50.5
+     ],
+     [
+      55,
+      53,
+      56,
+      52
+     ],
+     [
+      53,
+      49,
+      54,
+      46
+     ],
+     [
+      49,
+      47,
+      50,
+      43
+     ],
+     [
+      47,
+      52,
+      53,
+      46.5
+     ],
+     [
+      52,
+      55
+     ],
+     [
+      55,
+      58
+     ],
+     [
+      58,
+      62
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 3,
+      "y1": 50,
+      "y2": 56,
+      "label": "18:00–20:00 range"
+     }
+    ],
+    "lines": [
+     {
+      "y": 43,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 62,
+      "label": "~3R",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 5,
+      "y": 43,
+      "label": "Failed sweep",
+      "kind": "note",
+      "dir": "up"
+     },
+     {
+      "x": 6,
+      "y": 52,
+      "label": "Back inside",
+      "kind": "entry",
+      "dir": "up"
+     }
+    ]
+   },
+   "steps": [
+    "Mark the range before the Tokyo open.",
+    "After 20:00 trade a failed sweep of the range, or a confirmed breakout then a retest of the broken edge and VWAP.",
+    "Target prior levels or about 3R. Take one or two trades and lock the account."
+   ]
+  },
+  {
+   "title": "Management and no-trade list",
+   "sub": "Fixed risk, simple stops, clear days to skip.",
+   "steps": [
+    "<b>Stops:</b> beyond the recent swing. <b>Targets:</b> failed auction to IB mid, continuation to the opposite IB extreme.",
+    "<b>Skip:</b> choppy or flat-VWAP days, the last NY hour, lunch and holiday chop, CPI, PPI, FOMC and NFP days, and anything after your loss limit.",
+    "Alert-based: if the alert does not fire, there is no trade."
+   ]
   }
  ]
 }

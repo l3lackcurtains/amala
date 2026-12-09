@@ -231,6 +231,168 @@
     "It pulls back into the low-volume node.",
     "Enter there. Average up, never down."
    ]
+  },
+  {
+   "title": "Balance: look below and fail",
+   "sub": "The long mirror of the failed breakout.",
+   "chart": {
+    "alt": "Failed breakdown then reclaim",
+    "candles": [
+     [
+      52,
+      48,
+      53.2,
+      46.8
+     ],
+     [
+      48,
+      51,
+      52.2,
+      46.8
+     ],
+     [
+      51,
+      45,
+      52.2,
+      43.8
+     ],
+     [
+      45,
+      49,
+      50.2,
+      43.8
+     ],
+     [
+      49,
+      43,
+      50.2,
+      41.8
+     ],
+     [
+      43,
+      46,
+      47.2,
+      41.8
+     ],
+     [
+      46,
+      37,
+      46.5,
+      36.5
+     ],
+     [
+      38,
+      41,
+      42,
+      37.5
+     ],
+     [
+      41,
+      45,
+      46.2,
+      39.8
+     ],
+     [
+      45,
+      50,
+      51.2,
+      43.8
+     ],
+     [
+      50,
+      55,
+      56.2,
+      48.8
+     ],
+     [
+      55,
+      58,
+      59.2,
+      53.8
+     ]
+    ],
+    "zones": [
+     {
+      "x1": 0,
+      "x2": 5,
+      "y1": 40,
+      "y2": 60,
+      "label": ""
+     }
+    ],
+    "lines": [
+     {
+      "y": 40,
+      "label": "Value low",
+      "kind": "level"
+     },
+     {
+      "y": 59,
+      "label": "Value high",
+      "kind": "target"
+     },
+     {
+      "y": 35.5,
+      "label": "Stop",
+      "kind": "stop"
+     },
+     {
+      "y": 43.5,
+      "label": "Entry",
+      "kind": "entry"
+     }
+    ],
+    "marks": [
+     {
+      "x": 6,
+      "y": 36.5,
+      "label": "Looked below",
+      "kind": "note",
+      "dir": "up"
+     },
+     {
+      "x": 7,
+      "y": 41,
+      "label": "Reclaim",
+      "kind": "entry",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Price breaks below value and fails.",
+    "It reclaims the value edge.",
+    "Enter long, target the other side of value."
+   ]
+  },
+  {
+   "title": "Area of interest",
+   "sub": "Needs 2 of 4 tools to agree.",
+   "steps": [
+    "Market levels (session highs and lows, prior day levels).",
+    "Volume profile edges and nodes.",
+    "Big trades on the footprint.",
+    "Delta profile levels.",
+    "No return to the level, no trade. Never trade the middle of the range."
+   ]
+  },
+  {
+   "title": "Aggressive vs confirmation entry",
+   "sub": "Pick one before you click.",
+   "steps": [
+    "<b>Aggressive:</b> at the edge on the first absorption. Smaller size, very tight stop, about 3 to 4R.",
+    "<b>Confirmation:</b> after the reclaim, retest or higher low. Normal size, stop beyond structure, about 2R. Use it for counter-trend ideas.",
+    "Average up, never down. Never let a winner go red."
+   ]
+  },
+  {
+   "title": "Pre-market plan and regime filters",
+   "sub": "Built before 9:30.",
+   "steps": [
+    "Read recent RTH ranges. Find the balance range and anchor a volume profile over it.",
+    "ES and NQ must agree. If they diverge, stay out or trade smaller, long the stronger index and short the weaker one.",
+    "Higher timeframe wins. No shorting all-time highs. Grinding markets are not his market."
+   ]
   }
  ]
 }

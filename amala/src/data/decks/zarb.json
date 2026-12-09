@@ -222,6 +222,125 @@
     "Tight stops get hit before the idea plays out.",
     "Wait for the close back inside."
    ]
+  },
+  {
+   "title": "WASL: wide stop loss",
+   "sub": "Give the trade room so it can play out.",
+   "chart": {
+    "alt": "Tight stop hit by wick, wide stop survives",
+    "candles": [
+     [
+      58,
+      62
+     ],
+     [
+      62,
+      60
+     ],
+     [
+      60,
+      65,
+      66,
+      59
+     ],
+     [
+      65,
+      64,
+      66,
+      63
+     ],
+     [
+      64,
+      66.5,
+      67.5,
+      63.5
+     ],
+     [
+      66.5,
+      70,
+      71,
+      66
+     ],
+     [
+      70,
+      67,
+      70.5,
+      66
+     ],
+     [
+      67,
+      66.5,
+      67.8,
+      65.5
+     ],
+     [
+      66.5,
+      62
+     ],
+     [
+      62,
+      58
+     ],
+     [
+      58,
+      55
+     ]
+    ],
+    "lines": [
+     {
+      "y": 67,
+      "label": "Entry (short)",
+      "kind": "entry"
+     },
+     {
+      "y": 68.5,
+      "label": "Tight stop (hit)",
+      "kind": "stop"
+     },
+     {
+      "y": 73,
+      "label": "WASL (survives)",
+      "kind": "stop"
+     },
+     {
+      "y": 58,
+      "label": "Base hit",
+      "kind": "target"
+     }
+    ],
+    "marks": [
+     {
+      "x": 5,
+      "y": 71,
+      "label": "Wick hits tight stop",
+      "kind": "note",
+      "dir": "down"
+     }
+    ]
+   },
+   "steps": [
+    "Tight stops got wicked out of trades that later worked.",
+    "Size the stop so the trade can breathe, then size contracts to fit it.",
+    "Take base hits and let the wide stop do its job."
+   ]
+  },
+  {
+   "title": "Framework",
+   "sub": "Liquidity, market structure and volume profile, ICT style.",
+   "steps": [
+    "Top-down: mark liquidity (equal highs and lows, session levels), FVGs, order blocks and premium/discount.",
+    "Add volume profile for where value sits.",
+    "Then wait for the sweep to confirm. React, do not anticipate."
+   ]
+  },
+  {
+   "title": "Session and payout engine",
+   "sub": "How he runs it.",
+   "steps": [
+    "Focus session is the PM kill zone, 4 hours live a day. Exact clock times are not stated publicly.",
+    "Farm <b>two payouts per account</b> across firms instead of one-and-done.",
+    "Base hits secure payouts. Prop trading is about not blowing up."
+   ]
   }
  ]
 }
